@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Somers_Golden
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASD910
+name: "Somers Golden"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 6.0
+  range_km: 11.7
+
+torpedoes:
+  range_km: 16.5
+  speed_kt: 66
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 7.2
+  air_km: 3.1
+
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Torpedoes do great damage per salvo"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 16.5 km (66 kt, seen at 1.4 km)"
+  - "Spotted at 7.2 km by ships (base)"
+weaknesses:
+  - "Enhanced Smoke Generator consumable available"
+  - "Small HP pool"
+  - "Low damage per minute"

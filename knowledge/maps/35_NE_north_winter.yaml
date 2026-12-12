@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Northern_Lights.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 35_NE_north_winter
+map_id: 20
+name: "Northern Lights"
+size_km: 48
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 5.8
+  cover_pct: 17.8
+  open_pct: 57.3
+  farthest_km: 20.7
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 2.0, open_pct: 86.4, farthest_km: 20.7}
+    N: {land_pct: 1.1, cover_pct: 6.4, open_pct: 71.2, farthest_km: 16.5}
+    NE: {land_pct: 1.7, cover_pct: 13.2, open_pct: 55.5, farthest_km: 15.0}
+    W: {land_pct: 4.3, cover_pct: 8.8, open_pct: 66.8, farthest_km: 15.9}
+    C: {land_pct: 20.2, cover_pct: 62.1, open_pct: 1.1, farthest_km: 5.7}
+    E: {land_pct: 20.8, cover_pct: 52.4, open_pct: 15.3, farthest_km: 7.9}
+    SW: {land_pct: 2.0, cover_pct: 14.6, open_pct: 55.2, farthest_km: 14.4}
+    S: {land_pct: 0.1, cover_pct: 1.8, open_pct: 81.2, farthest_km: 16.7}
+    SE: {land_pct: 2.4, cover_pct: 14.6, open_pct: 64.0, farthest_km: 16.3}

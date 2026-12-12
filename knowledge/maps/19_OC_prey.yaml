@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Trap.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 19_OC_prey
+map_id: 12
+name: "Trap"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 5.8
+  cover_pct: 27.0
+  open_pct: 50.2
+  farthest_km: 23.1
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 98.8, farthest_km: 22.4}
+    N: {land_pct: 6.1, cover_pct: 45.9, open_pct: 22.2, farthest_km: 11.5}
+    NE: {land_pct: 12.0, cover_pct: 48.3, open_pct: 2.1, farthest_km: 6.5}
+    W: {land_pct: 3.0, cover_pct: 13.6, open_pct: 58.6, farthest_km: 14.2}
+    C: {land_pct: 18.2, cover_pct: 87.8, open_pct: 0.0, farthest_km: 3.9}
+    E: {land_pct: 5.7, cover_pct: 36.9, open_pct: 29.3, farthest_km: 11.5}
+    SW: {land_pct: 2.5, cover_pct: 12.2, open_pct: 69.2, farthest_km: 16.5}
+    S: {land_pct: 4.5, cover_pct: 13.4, open_pct: 55.8, farthest_km: 14.1}
+    SE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 98.4, farthest_km: 23.1}

@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Paolo_Emilio
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISD509
+name: "Paolo Emilio"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 20
+  notes: "Belt 60 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 135
+  shells: [HE, SAP]
+  he_pen_mm: 23
+  sap_pen_mm: 38
+  reload_s: 10.7
+  range_km: 11.3
+
+torpedoes:
+  range_km: 6
+  speed_kt: 67
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 8.8
+  air_km: 3.7
+
+consumables:
+  - name: smoke
+    duration_s: 35
+    notes: "Exhaust Smoke Generator: 5 charges, 35.0s action, 140.0s cooldown"
+  - name: engine_boost
+    duration_s: 50
+    notes: "Engine Boost: 5 charges, 50.0s action, 140.0s cooldown"
+
+gimmick: "High top speed"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (67 kt, seen at 1.7 km)"
+  - "Spotted at 8.8 km by ships (base)"
+weaknesses:
+  - "Short range torpedoes"
+  - "Very poor concealment"

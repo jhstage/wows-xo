@@ -1,0 +1,66 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Anchorage
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASC518
+name: "Anchorage"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 27
+  deck_mm: 27
+  notes: "Belt 27 mm; ends overmatched by 386 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 34
+  reload_s: 14.6
+  range_km: 15.6
+  notes: "Secondary range 6.6 km"
+
+torpedoes:
+  range_km: 10.5
+  speed_kt: 66
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 13.2
+  air_km: 8
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 209 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 2 charges, 30.0s action, 160.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Improved AP penetration angles"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10.5 km (66 kt, seen at 1.4 km)"
+  - "Spotted at 13.2 km by ships (base)"
+weaknesses:
+  - "Long main battery reload"
+  - "Does not have access to the Surveillance Radar consumable"

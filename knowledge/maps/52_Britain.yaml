@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Crash_Zone_Alpha.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 52_Britain
+map_id: 32
+name: "Crash Zone Alpha"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 7.4
+  cover_pct: 27.9
+  open_pct: 30.6
+  farthest_km: 10.8
+  regions:
+    NW: {land_pct: 14.8, cover_pct: 16.7, open_pct: 51.8, farthest_km: 9.8}
+    N: {land_pct: 3.3, cover_pct: 22.7, open_pct: 29.8, farthest_km: 9.2}
+    NE: {land_pct: 8.3, cover_pct: 44.5, open_pct: 6.0, farthest_km: 6.5}
+    W: {land_pct: 4.3, cover_pct: 21.8, open_pct: 42.6, farthest_km: 9.9}
+    C: {land_pct: 8.6, cover_pct: 53.5, open_pct: 3.0, farthest_km: 6.3}
+    E: {land_pct: 3.9, cover_pct: 22.1, open_pct: 30.2, farthest_km: 9.9}
+    SW: {land_pct: 4.0, cover_pct: 29.3, open_pct: 17.4, farthest_km: 10.8}
+    S: {land_pct: 3.9, cover_pct: 23.6, open_pct: 43.9, farthest_km: 9.9}
+    SE: {land_pct: 15.5, cover_pct: 16.5, open_pct: 53.4, farthest_km: 10.5}

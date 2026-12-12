@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Klas_Horn
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD104
+name: "Klas Horn"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 10
+  notes: "Belt 10 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP, HE]
+  he_pen_mm: 20
+  reload_s: 7.5
+  range_km: 9.5
+
+torpedoes:
+  range_km: 8
+  speed_kt: 60
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 6.6
+  air_km: 2.6
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "High speed and great maneuverability"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (60 kt, seen at 1.4 km)"
+  - "Spotted at 6.6 km by ships (base)"
+weaknesses:
+  - "Low HP pool"
+  - "Subpar main battery performance"
+  - "Low torpedo damage"

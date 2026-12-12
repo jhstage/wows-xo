@@ -1,0 +1,428 @@
+# Frozen for the 8 Dec regression tests: the operation's learned timeline,
+# without the game's briefing text or replay names.
+scenario: PCVO010_OP_09_s09_LePVE_MEDIUM_LVL
+map: s09_LePVE
+name: Operation Hermes
+goal: Escort the squadron led by flagship Ruan to the designated sector. Make sure
+  the gold is transported safely.
+runs: 2
+spawn:
+- 589
+- -575
+friendly:
+- key: IDS_OP_09_FLAGMAN_NAME
+  ship_id: 4180621136
+  label: Ruan
+  ship: Alsace
+  cls: BB
+  tier: 9
+- key: IDS_OP_09_TM_01
+  ship_id: 3761157968
+  label: Leo
+  ship: Carnot
+  cls: CA
+  tier: 9
+- key: IDS_OP_09_TM_02
+  ship_id: 4180588368
+  label: Gabriel
+  ship: Saint-Louis
+  cls: CA
+  tier: 9
+enemies:
+- key: IDS_ART_KMLC_CRUISER
+  ship_id: 4274960176
+  label: Hyaena
+  ship: Manteuffel
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 72
+  seen_s: 457
+  seen: NW 36 km
+  at:
+  - -17
+  - 456
+- key: IDS_OP_09_01
+  ship_id: 4075697968
+  label: Arnold
+  ship: Felix Schultz
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 110
+  seen_s: 125
+  seen: NW 17 km
+  at:
+  - 339
+  - -47
+- key: IDS_OP_09_02
+  ship_id: 4181636912
+  label: Baldur
+  ship: Admiral Hipper
+  cls: CA
+  tier: 8
+  runs: 2
+  spawn_s: 110
+  seen_s: 115
+  seen: NW 20 km
+  at:
+  - 333
+  - 23
+- key: IDS_OP_09_03
+  ship_id: 4076746544
+  label: Carl
+  ship: Gustav-Julius Maerker
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 110
+  seen_s: 136
+  seen: N 20 km
+  at:
+  - 332
+  - 15
+- key: IDS_OP_09_04
+  ship_id: 3751687984
+  label: August
+  ship: Z-35
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 186
+  seen_s: 234
+  seen: W 15 km
+  at:
+  - 96
+  - -534
+- key: IDS_OP_09_05
+  ship_id: 3750672176
+  label: Bastian
+  ship: Ägir
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 186
+  seen_s: 241
+  seen: W 20 km
+  at:
+  - 16
+  - -553
+- key: IDS_OP_09_06
+  ship_id: 4180555568
+  label: Friedolf
+  ship: Z-46
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 186
+  seen_s: 254
+  seen: W 15 km
+  at:
+  - 109
+  - -523
+- key: IDS_OP_09_07
+  ship_id: 3761190704
+  label: Alfred
+  ship: Pommern
+  cls: BB
+  tier: 9
+  runs: 2
+  spawn_s: 265
+  seen_s: 266
+  seen: W 18 km
+  at:
+  - -22
+  - -611
+- key: IDS_OP_09_08
+  ship_id: 4180621104
+  label: Ferdinand
+  ship: Friedrich der Grosse
+  cls: BB
+  tier: 9
+  runs: 2
+  spawn_s: 265
+  seen_s: 266
+  seen: W 16 km
+  at:
+  - 53
+  - -652
+- key: IDS_OP_09_09
+  ship_id: 4292818736
+  label: Cuno
+  ship: Tirpitz
+  cls: BB
+  tier: 8
+  runs: 2
+  spawn_s: 265
+  seen_s: 266
+  seen: W 17 km
+  at:
+  - 28
+  - -597
+- key: IDS_OP_09_10
+  ship_id: 4181669680
+  label: Dagomar
+  ship: Bismarck
+  cls: BB
+  tier: 8
+  runs: 2
+  spawn_s: 265
+  seen_s: 266
+  seen: W 18 km
+  at:
+  - -2
+  - -658
+- key: IDS_ART_CTBP_BOT_4
+  ship_id: 4287509776
+  label: Alpha 4
+  runs: 1
+  spawn_s: 305
+  seen_s: 494
+  seen: NW 31 km
+  at:
+  - -277
+  - -18
+- key: IDS_ART_CTBP_BOT_3
+  ship_id: 4287509776
+  label: Alpha 3
+  runs: 1
+  spawn_s: 306
+  seen_s: 550
+  seen: NW 31 km
+  at:
+  - -163
+  - 119
+- key: IDS_OP_09_11
+  ship_id: 3750639408
+  label: Curt
+  ship: Z-44
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 423
+  seen_s: 514
+  seen: W 31 km
+  at:
+  - -410
+  - -489
+- key: IDS_OP_09_12
+  ship_id: 3740153648
+  label: Delf
+  ship: ZF-6
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 423
+  seen_s: 506
+  seen: W 32 km
+  at:
+  - -442
+  - -464
+- key: IDS_OP_09_13
+  ship_id: 4179506992
+  label: Elmar
+  ship: Z-52
+  cls: DD
+  tier: 10
+  runs: 2
+  spawn_s: 423
+  seen_s: 499
+  seen: W 30 km
+  at:
+  - -413
+  - -479
+- key: IDS_OP_09_14
+  ship_id: 3762239280
+  label: Felix
+  ship: Odin
+  cls: BB
+  tier: 8
+  runs: 2
+  spawn_s: 423
+  seen_s: 474
+  seen: W 32 km
+  at:
+  - -520
+  - -494
+- key: IDS_ART_GTPT_BOT_1
+  ship_id: 4277057328
+  label: Delta 1
+  ship: Admiral Scheer
+  cls: CA
+  tier: 7
+  runs: 1
+  spawn_s: 571
+  seen_s: 593
+  seen: NW 40 km
+  at:
+  - -343
+  - 399
+- key: IDS_ART_GTPT_BOT_2
+  ship_id: 4182685488
+  label: Delta 2
+  ship: Yorck
+  cls: CA
+  tier: 7
+  runs: 1
+  spawn_s: 571
+  seen_s: 571
+  seen: NW 37 km
+  at:
+  - -349
+  - 220
+- key: IDS_ART_GTPT_BOT_3
+  ship_id: 4077795120
+  label: Delta 3
+  ship: Z-31
+  cls: DD
+  tier: 7
+  runs: 1
+  spawn_s: 571
+  seen_s: 628
+  seen: NW 36 km
+  at:
+  - -401
+  - 75
+- key: IDS_OP_09_15
+  ship_id: 3751786288
+  label: Adler
+  ship: Graf Zeppelin
+  cls: CV
+  tier: 8
+  runs: 2
+  spawn_s: 586
+  seen_s: 687
+  seen: NW 47 km
+  at:
+  - -479
+  - 477
+- key: IDS_OP_09_16
+  ship_id: 4180588336
+  label: Dirk
+  ship: Roon
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 586
+  seen_s: 628
+  seen: NW 48 km
+  at:
+  - -545
+  - 492
+- key: IDS_OP_09_17
+  ship_id: 3530471216
+  label: Erich
+  ship: Blücher
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 586
+  seen_s: 614
+  seen: NW 46 km
+  at:
+  - -496
+  - 477
+- key: IDS_OP_09_FW_01
+  ship_id: 3740186416
+  label: Hans
+  ship: Admiral Schröder
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 695
+  seen_s: 764
+  seen: NW 48 km
+  at:
+  - -556
+  - 542
+- key: IDS_OP_09_18
+  ship_id: 3751720752
+  label: Ditmar
+  ship: Mainz
+  cls: CA
+  tier: 8
+  runs: 2
+  spawn_s: 698
+  seen_s: 703
+  seen: NW 43 km
+  at:
+  - -453
+  - 425
+- key: IDS_OP_09_19
+  ship_id: 4075697968
+  label: Franz
+  ship: Felix Schultz
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 698
+  seen_s: 761
+  seen: NW 45 km
+  at:
+  - -538
+  - 355
+- key: IDS_OP_09_20
+  ship_id: 4181604144
+  label: Birk
+  ship: Z-23
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 698
+  seen_s: 751
+  seen: NW 45 km
+  at:
+  - -564
+  - 340
+- key: IDS_OP_09_21
+  ship_id: 4180555568
+  label: Clemens
+  ship: Z-46
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 698
+  seen_s: 756
+  seen: NW 45 km
+  at:
+  - -552
+  - 346
+- key: IDS_OP_09_FW_04
+  ship_id: 3750672176
+  label: Ander
+  ship: Ägir
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 788
+  seen_s: 810
+  seen: NW 51 km
+  at:
+  - -594
+  - 633
+- key: IDS_OP_09_FW_02
+  ship_id: 3751687984
+  label: Chris
+  ship: Z-35
+  cls: DD
+  tier: 8
+  runs: 1
+  spawn_s: 821
+  seen_s: 876
+  seen: NW 49 km
+  at:
+  - -639
+  - 502
+- key: IDS_OP_09_FW_03
+  ship_id: 3550361392
+  label: Tian
+  ship: Georg Hoffmann
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 852
+  seen_s: 909
+  seen: NW 48 km
+  at:
+  - -598
+  - 518

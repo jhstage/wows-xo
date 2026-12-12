@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Philips_van_Almonde
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PHSD708
+name: "Philips van Almonde"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP, HE]
+  he_pen_mm: 20
+  reload_s: 5.0
+  range_km: 11.7
+
+torpedoes:
+  range_km: 6
+  speed_kt: 64
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 7.4
+  air_km: 2.8
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: reload_booster
+    duration_s: 15
+    notes: "Main Battery Reload Booster: 3 charges, 15.0s action, 100.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Main Battery Reload Booster Consumable available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (64 kt, seen at 1.3 km)"
+  - "Spotted at 7.4 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Low main battery damage per minute"

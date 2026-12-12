@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Austin
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASC810
+name: "Austin"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 95 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [HE, SAP]
+  he_pen_mm: 21
+  sap_pen_mm: 36
+  reload_s: 7.5
+  range_km: 15
+
+torpedoes:
+  range_km: 10.5
+  speed_kt: 66
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 11.5
+  air_km: 7.4
+
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: reload_booster
+    duration_s: 15
+    notes: "Main Battery Reload Booster: 15.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 202.6 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+
+gimmick: "HE and SAP shells available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10.5 km (66 kt, seen at 1.4 km)"
+  - "Spotted at 11.5 km by ships (base)"
+weaknesses:
+  - "Weak Armor"
+  - "Does not have access to the Surveillance Radar consumable"

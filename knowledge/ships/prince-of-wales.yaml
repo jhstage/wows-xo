@@ -1,0 +1,53 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Prince_of_Wales
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB708
+name: "Prince of Wales"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 32
+  notes: "Belt 356 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 356
+  shells: [AP, HE]
+  he_pen_mm: 89
+  reload_s: 23.1
+  range_km: 17.1
+  notes: "Secondary range 6.6 km"
+
+concealment:
+  surface_km: 14.6
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 60
+    notes: "Repair Party: 3 charges, 60.0s action, 120.0s cooldown, 398.6 hp/s"
+  - name: spotter
+    duration_s: 60
+    notes: "Spotting Aircraft: 5 charges, 60.0s action, 10.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 14.6 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Low AP shell damage"

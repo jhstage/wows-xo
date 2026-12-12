@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Leberecht_Maass
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSD107
+name: "Leberecht Maass"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 128
+  shells: [AP, HE]
+  he_pen_mm: 32
+  reload_s: 4.2
+  range_km: 10.8
+
+torpedoes:
+  range_km: 8.5
+  speed_kt: 65
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 7.5
+  air_km: 3.2
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+
+gimmick: "Large HP pool"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8.5 km (65 kt, seen at 1.3 km)"
+  - "Spotted at 7.5 km by ships (base)"
+weaknesses:
+  - "High detectability"
+  - "Low HE shell damage"
+  - "Low main battery damage per minute"

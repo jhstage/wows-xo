@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Storozhevoi
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSD102
+name: "Storozhevoi"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 6
+  deck_mm: 10
+  notes: "Belt 13 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 102
+  shells: [HE]
+  he_pen_mm: 17
+  reload_s: 5.0
+  range_km: 9.7
+
+torpedoes:
+  range_km: 5
+  speed_kt: 51
+  detect_km: 0.8
+  deep_water: false
+
+concealment:
+  surface_km: 5.6
+  air_km: 2.2
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 120.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "High speed"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 5 km (51 kt, seen at 0.8 km)"
+  - "Spotted at 5.6 km by ships (base)"
+weaknesses:
+  - "Short-range torpedoes"
+  - "Low torpedo damage"

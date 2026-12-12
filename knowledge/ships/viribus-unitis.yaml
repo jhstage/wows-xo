@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Viribus_Unitis
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSB504
+name: "Viribus Unitis"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 30
+  notes: "Belt 280 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 51
+  reload_s: 28.6
+  range_km: 16
+  notes: "Secondary range 4.3 km"
+
+concealment:
+  surface_km: 12.1
+  air_km: 6.8
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 178.5 hp/s"
+
+gimmick: "Large quantity of Repair Party Consumable"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 12.1 km by ships (base)"
+weaknesses:
+  - "Low Maximum Speed"
+  - "No torpedo armament"

@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Karlsruhe
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSC104
+name: "Karlsruhe"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 13
+  deck_mm: 16
+  notes: "Belt 60 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 150
+  shells: [AP, HE]
+  he_pen_mm: 38
+  reload_s: 5.2
+  range_km: 11.7
+  notes: "Secondary range 4.8 km"
+
+torpedoes:
+  range_km: 6
+  speed_kt: 57
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 10.3
+  air_km: 5.1
+
+consumables:
+  - name: hydro
+    duration_s: 110
+    notes: "Hydroacoustic Search: 3 charges, 110.0s action, 120.0s cooldown"
+
+gimmick: "High damage output"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (57 kt, seen at 1.4 km)"
+  - "Spotted at 10.3 km by ships (base)"
+weaknesses:
+  - "Low top speed"
+  - "Low main battery firing range"
+  - "Short-range torpedoes"

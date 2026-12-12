@@ -1,0 +1,38 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Hakury%C5%AB
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSA917
+name: "[Hakuryū]"
+class: CV
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 95
+  notes: "Belt 130 mm; ends overmatched by 272 mm+ guns"
+
+concealment:
+  surface_km: 15.2
+  air_km: 10
+
+consumables:
+  - name: fighter
+    duration_s: 600
+    notes: "Patrol Fighter: 4 charges, 600.0s action, 40.0s cooldown"
+
+gimmick: "High aircraft speed"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 15.2 km by ships (base)"
+weaknesses:
+  - "Small HP pool on all squadrons"

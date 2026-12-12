@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Tears_of_the_Desert.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 28_naval_mission
+map_id: 17
+name: "Tears of the Desert"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 4.6
+  cover_pct: 20.2
+  open_pct: 43.0
+  farthest_km: 20.6
+  regions:
+    NW: {land_pct: 1.8, cover_pct: 12.4, open_pct: 32.5, farthest_km: 9.1}
+    N: {land_pct: 4.0, cover_pct: 16.3, open_pct: 55.3, farthest_km: 14.0}
+    NE: {land_pct: 0.0, cover_pct: 0.4, open_pct: 92.3, farthest_km: 20.6}
+    W: {land_pct: 4.5, cover_pct: 23.4, open_pct: 27.5, farthest_km: 8.4}
+    C: {land_pct: 15.8, cover_pct: 63.7, open_pct: 0.0, farthest_km: 4.4}
+    E: {land_pct: 7.6, cover_pct: 27.8, open_pct: 30.9, farthest_km: 9.6}
+    SW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 92.0, farthest_km: 16.8}
+    S: {land_pct: 4.2, cover_pct: 22.5, open_pct: 30.9, farthest_km: 7.4}
+    SE: {land_pct: 4.0, cover_pct: 23.6, open_pct: 15.7, farthest_km: 7.8}

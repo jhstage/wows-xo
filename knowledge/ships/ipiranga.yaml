@@ -1,0 +1,50 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Ipiranga
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PVSB018
+name: "Ipiranga"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 32
+  deck_mm: 51
+  notes: "Belt 305 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 356
+  shells: [AP, HE]
+  he_pen_mm: 59
+  reload_s: 33.3
+  range_km: 18.7
+  notes: "Secondary range 7.6 km"
+
+concealment:
+  surface_km: 15.2
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 60.0s cooldown, 358.2 hp/s"
+
+gimmick: "Secondary-build combat instruction: charged by main-battery hits and potential damage taken; when fired, secondaries +25% damage, +20% range, -15% reload for 30 s (base secondary range 7.6 km, 152 mm secondaries pen 38 mm)."
+playstyle: "Close in behind the bow and let the boosted secondaries work; main guns are 356 mm with a slow 33 s reload."
+threat:
+  DD: 2
+  CA: 3
+  BB: 2
+  SS: 1
+counters:
+  - "Stay outside ~9 km (boosted secondary range) and kite"
+  - "HE spam: 32 mm extremities and 51 mm deck"
+  - "Punish a broadside: the citadel can be exposed at some angles"
+weaknesses:
+  - "356 mm guns are small for tier VIII"
+  - "33 s main-battery reload"

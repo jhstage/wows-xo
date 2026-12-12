@@ -1,0 +1,54 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Admiral_Schr%C3%B6der
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSC529
+name: "Admiral Schröder"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 27
+  deck_mm: 30
+  notes: "Belt 190 mm; ends overmatched by 386 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 76
+  reload_s: 18.2
+  range_km: 18.4
+  notes: "Secondary range 8 km"
+
+concealment:
+  surface_km: 12.6
+  air_km: 10
+
+consumables:
+  - name: hydro
+    duration_s: 120
+    notes: "Hydroacoustic Search: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: engine_boost
+    duration_s: 180
+    notes: "Engine Boost: 3 charges, 180.0s action, 90.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 296.5 hp/s"
+
+gimmick: "Low detectability"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 12.6 km by ships (base)"
+weaknesses:
+  - "Long fire-extinguishing time; takes heavy damage from flooding"
+  - "Low main battery damage per minute"
+  - "No torpedo armament"

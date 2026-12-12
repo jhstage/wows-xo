@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Tiger_%2759
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSC518
+name: "Tiger '59"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 27
+  notes: "Belt 83 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP]
+  reload_s: 3.2
+  range_km: 15.6
+
+concealment:
+  surface_km: 11.4
+  air_km: 8.5
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 662 hp/s"
+  - name: smoke
+    duration_s: 15
+    notes: "Smoke Generator: 3 charges, 15.0s action, 160.0s cooldown"
+  - name: radar
+    range_km: 9
+    duration_s: 30
+    notes: "Surveillance Radar: 9km, 3 charges, 30.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "Access to Surveillance Radar and Smoke Generator in separate slots"
+threat:
+  DD: 3
+  CA: 2
+  BB: 1
+  CV: 1
+  SS: 1
+counters:
+  - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
+  - "Spotted at 11.4 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Only four main guns - even with the fast reload, damage output per salvo is low"
+  - "Short main battery range"

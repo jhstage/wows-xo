@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Los_Andes
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSB019
+name: "Los Andes"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 51
+  notes: "Belt 330 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 381
+  shells: [AP, HE]
+  he_pen_mm: 64
+  reload_s: 33.3
+  range_km: 19.6
+  notes: "Secondary range 8 km"
+
+concealment:
+  surface_km: 15.8
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 60.0s cooldown, 394.8 hp/s"
+
+gimmick: "Combat instruction: Secondary damage +25%; Secondary range +20%; Secondary reload -15%"
+threat:
+  DD: 2
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 15.8 km by ships (base)"
+weaknesses:
+  - "Low Rate of Fire for the main guns"
+  - "Small caliber of main guns for the tier"

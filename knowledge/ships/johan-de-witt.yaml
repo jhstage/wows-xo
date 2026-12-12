@@ -1,0 +1,53 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Johan_de_Witt
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PHSC109
+name: "Johan de Witt"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 40
+  deck_mm: 30
+  notes: "Belt 40 mm; ends overmatched by 572 mm+ guns"
+
+firepower:
+  main_caliber_mm: 240
+  shells: [AP, HE]
+  he_pen_mm: 40
+  reload_s: 15.8
+  range_km: 16
+  notes: "Secondary range 7 km"
+
+concealment:
+  surface_km: 12.3
+  air_km: 8.7
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 40.0s cooldown, 210.5 hp/s"
+
+gimmick: "Easy to shoot accurately at long ranges"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 12.3 km by ships (base)"
+weaknesses:
+  - "Long fire-extinguishing time; takes heavy damage from flooding"
+  - "No Anti-Submarine airstrikes"

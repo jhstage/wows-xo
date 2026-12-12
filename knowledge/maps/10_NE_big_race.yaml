@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Big_Race.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 10_NE_big_race
+map_id: 5
+name: "Big Race"
+size_km: 30
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 22.0
+  cover_pct: 37.0
+  open_pct: 32.7
+  farthest_km: 15.8
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 87.3, farthest_km: 15.5}
+    N: {land_pct: 5.7, cover_pct: 37.0, open_pct: 23.7, farthest_km: 9.3}
+    NE: {land_pct: 11.1, cover_pct: 52.1, open_pct: 4.0, farthest_km: 6.2}
+    W: {land_pct: 34.6, cover_pct: 48.7, open_pct: 5.7, farthest_km: 6.3}
+    C: {land_pct: 17.8, cover_pct: 83.5, open_pct: 0.0, farthest_km: 4.0}
+    E: {land_pct: 4.6, cover_pct: 36.9, open_pct: 14.6, farthest_km: 7.9}
+    SW: {land_pct: 88.9, cover_pct: 100.0, open_pct: 0.0, farthest_km: 1.9}
+    S: {land_pct: 35.1, cover_pct: 49.8, open_pct: 2.8, farthest_km: 5.7}
+    SE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 95.7, farthest_km: 15.8}

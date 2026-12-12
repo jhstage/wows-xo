@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Chung_Mu
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSD109
+name: "Chung Mu"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 3.5
+  range_km: 12.1
+
+torpedoes:
+  range_km: 9.5
+  speed_kt: 59
+  detect_km: 0.7
+  deep_water: false
+
+concealment:
+  surface_km: 7
+  air_km: 3.2
+
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 5 charges, 30.0s action, 100.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 1
+    notes: "Torpedo Reload Booster: 2 charges, 1.0s action, 300.0s cooldown"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 9.5 km (59 kt, seen at 0.7 km)"
+  - "Spotted at 7 km by ships (base)"
+weaknesses:
+  - "Shooting accurately over long ranges is challenging. (Long shell flight time makes it difficult to take an optimal target lead.)"
+  - "Can hit only cruisers, battleships, and aircraft carriers"

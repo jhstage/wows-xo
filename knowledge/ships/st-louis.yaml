@@ -1,0 +1,42 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:St.%C2%A0Louis
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASC004
+name: "St. Louis"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 6
+  notes: "Belt 102 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 7.2
+  range_km: 12.5
+  notes: "Secondary range 3.2 km"
+
+concealment:
+  surface_km: 10.7
+  air_km: 5.1
+
+gimmick: "High health pool"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 10.7 km by ships (base)"
+weaknesses:
+  - "Low speed"
+  - "High detectability"

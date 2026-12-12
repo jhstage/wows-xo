@@ -1,0 +1,38 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# No wiki page found; numbers only.
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSC019
+name: "Tirfing"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: api
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  reload_s: 4.9
+  range_km: 14.3
+
+torpedoes:
+  range_km: 15
+  speed_kt: 86
+  detect_km: 1.8
+  deep_water: false
+
+concealment:
+  surface_km: 11.3
+  air_km: 8.5
+
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 15 km (86 kt, seen at 1.8 km)"
+  - "Spotted at 11.3 km by ships (base)"

@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Umikaze
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSD002
+name: "Umikaze"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 6
+  deck_mm: 13
+  notes: "Belt 25 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [HE]
+  he_pen_mm: 20
+  reload_s: 10.0
+  range_km: 8
+  notes: "Secondary range 2 km"
+
+torpedoes:
+  range_km: 8
+  speed_kt: 48
+  detect_km: 0.8
+  deep_water: false
+
+concealment:
+  surface_km: 5.4
+  air_km: 2.4
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Fast reloading torpedoes"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (48 kt, seen at 0.8 km)"
+  - "Spotted at 5.4 km by ships (base)"
+weaknesses:
+  - "Severely lacking in gun firepower due to low number of guns with a slow turret rotation speed and rate of fire"

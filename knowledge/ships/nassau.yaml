@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Nassau
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSB103
+name: "Nassau"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 25
+  notes: "Belt 270 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 283
+  shells: [AP, HE]
+  he_pen_mm: 71
+  reload_s: 26.1
+  range_km: 11.9
+  notes: "Secondary range 4 km"
+
+concealment:
+  surface_km: 10.1
+  air_km: 6.7
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 165.5 hp/s"
+
+gimmick: "High survivability"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 10.1 km by ships (base)"
+weaknesses:
+  - "High detectability"
+  - "Low maneuverability"

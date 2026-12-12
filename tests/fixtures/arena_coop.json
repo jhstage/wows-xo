@@ -1,0 +1,143 @@
+{
+ "matchGroup": "cooperative",
+ "gameMode": 7,
+ "filtersByShipConfigName": {},
+ "clientVersionFromExe": "15,11,0,13699633",
+ "mapBorder": null,
+ "scenarioUiCategoryId": 2,
+ "eventType": "",
+ "mapDisplayName": "r01_military_navigation",
+ "mapId": 39,
+ "clientVersionFromXml": "15,11,0,13699633",
+ "weatherParams": {
+  "0": [
+   "PCOW008_Morning"
+  ]
+ },
+ "disabledShipClasses": [],
+ "playersPerTeam": 9,
+ "duration": 1200,
+ "gameTypeGameParamId": 0,
+ "name": "9x9",
+ "scenario": "domination_3point_coop",
+ "playerID": 0,
+ "vehicles": [
+  {
+   "shipId": 4182685136,
+   "relation": 1,
+   "id": 1000,
+   "name": "Player0"
+  },
+  {
+   "shipId": 4183701200,
+   "relation": 1,
+   "id": 1001,
+   "name": "Player1"
+  },
+  {
+   "shipId": 4276041040,
+   "relation": 0,
+   "id": 1002,
+   "name": "Me"
+  },
+  {
+   "shipId": 4077860816,
+   "relation": 1,
+   "id": 1003,
+   "name": "Player3"
+  },
+  {
+   "shipId": 3764336336,
+   "relation": 1,
+   "id": 1004,
+   "name": "Player4"
+  },
+  {
+   "shipId": 3762206160,
+   "relation": 1,
+   "id": 1005,
+   "name": "Player5"
+  },
+  {
+   "shipId": 4077828080,
+   "relation": 1,
+   "id": 1006,
+   "name": "Player6"
+  },
+  {
+   "shipId": 4078843184,
+   "relation": 1,
+   "id": 1007,
+   "name": "Player7"
+  },
+  {
+   "shipId": 4183701232,
+   "relation": 1,
+   "id": 1008,
+   "name": "Player8"
+  },
+  {
+   "shipId": 4183701232,
+   "relation": 2,
+   "id": 1009,
+   "name": ":Bot9:"
+  },
+  {
+   "shipId": 4276041040,
+   "relation": 2,
+   "id": 1010,
+   "name": ":Bot10:"
+  },
+  {
+   "shipId": 3762206160,
+   "relation": 2,
+   "id": 1011,
+   "name": ":Bot11:"
+  },
+  {
+   "shipId": 4183701328,
+   "relation": 2,
+   "id": 1012,
+   "name": ":Bot12:"
+  },
+  {
+   "shipId": 4183701200,
+   "relation": 2,
+   "id": 1013,
+   "name": ":Bot13:"
+  },
+  {
+   "shipId": 4078909392,
+   "relation": 2,
+   "id": 1014,
+   "name": ":Bot14:"
+  },
+  {
+   "shipId": 4182685680,
+   "relation": 2,
+   "id": 1015,
+   "name": ":Bot15:"
+  },
+  {
+   "shipId": 4182685680,
+   "relation": 2,
+   "id": 1016,
+   "name": ":Bot16:"
+  },
+  {
+   "shipId": 4077860816,
+   "relation": 2,
+   "id": 1017,
+   "name": ":Bot17:"
+  }
+ ],
+ "gameType": "CooperativeBattle",
+ "dateTime": "06.12.2026 21:36:42",
+ "mapName": "spaces/r01_military_navigation",
+ "playerName": "Me",
+ "scenarioConfigId": 426,
+ "teamsCount": 2,
+ "playerVehicle": "PVSB018-Ipiranga",
+ "battleDuration": 1200,
+ "battleItemTrees": {}
+}

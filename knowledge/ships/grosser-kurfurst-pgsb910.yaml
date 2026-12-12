@@ -1,0 +1,56 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Grosser_Kurf%C3%BCrst
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSB910
+name: "[Grosser Kurfürst]"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 50
+  notes: "Belt 380 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 406
+  shells: [AP, HE]
+  he_pen_mm: 102
+  reload_s: 28.6
+  range_km: 20.6
+  notes: "Secondary range 8.3 km"
+
+concealment:
+  surface_km: 17.6
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 529 hp/s"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: hydro
+    duration_s: 120
+    notes: "Hydroacoustic Search: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "High survivability"
+threat:
+  DD: 2
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 17.6 km by ships (base)"
+weaknesses:
+  - "Very bad firing angles when using all guns"
+  - "Low firing accuracy of the main battery"

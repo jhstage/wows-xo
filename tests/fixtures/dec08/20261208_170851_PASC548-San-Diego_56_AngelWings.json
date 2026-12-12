@@ -1,0 +1,279 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 4074682352,
+    "relation": 1,
+    "id": 402824578,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3321837392,
+    "relation": 1,
+    "id": 268649702,
+    "name": "Player2"
+   },
+   {
+    "shipId": 4180621136,
+    "relation": 1,
+    "id": 268474438,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4281219056,
+    "relation": 1,
+    "id": 268549193,
+    "name": "Player4"
+   },
+   {
+    "shipId": 4179507024,
+    "relation": 1,
+    "id": 268546891,
+    "name": "Player5"
+   },
+   {
+    "shipId": 3720263664,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 3761190640,
+    "relation": 1,
+    "id": 402853335,
+    "name": "Player6"
+   },
+   {
+    "shipId": 3542038256,
+    "relation": 1,
+    "id": 268572894,
+    "name": "Player7"
+   },
+   {
+    "shipId": 3749623504,
+    "relation": 1,
+    "id": 402697279,
+    "name": "Player8"
+   },
+   {
+    "shipId": 4180621136,
+    "relation": 2,
+    "id": 268456548,
+    "name": ":Millo:"
+   },
+   {
+    "shipId": 4074682352,
+    "relation": 2,
+    "id": 268456549,
+    "name": ":Cradock:"
+   },
+   {
+    "shipId": 3761190640,
+    "relation": 2,
+    "id": 268456550,
+    "name": ":Bergamini:"
+   },
+   {
+    "shipId": 3321837392,
+    "relation": 2,
+    "id": 268456551,
+    "name": ":Beatty:"
+   },
+   {
+    "shipId": 3720263664,
+    "relation": 2,
+    "id": 268456552,
+    "name": ":Buckmaster:"
+   },
+   {
+    "shipId": 3749623504,
+    "relation": 2,
+    "id": 268456553,
+    "name": ":Wright:"
+   },
+   {
+    "shipId": 3542038256,
+    "relation": 2,
+    "id": 268456554,
+    "name": ":Pakenham:"
+   },
+   {
+    "shipId": 4179507024,
+    "relation": 2,
+    "id": 268456555,
+    "name": ":Yegorov:"
+   },
+   {
+    "shipId": 4179506992,
+    "relation": 2,
+    "id": 268456556,
+    "name": ":Halgan:"
+   }
+  ],
+  "playerVehicle": "PASC548-San-Diego",
+  "mapDisplayName": "56_AngelWings",
+  "mapName": "spaces/56_AngelWings",
+  "gameType": "CooperativeBattle",
+  "matchGroup": "cooperative",
+  "scenario": "domination_3point_coop",
+  "playersPerTeam": 9,
+  "dateTime": "08.12.2026 17:08:51",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "San Diego",
+  "map": "Sunset Isles",
+  "started": "08.12.2026 17:08:51",
+  "taken": 3549,
+  "hits": 4,
+  "sources": [
+   {
+    "ship": "Marco Polo",
+    "cls": "BB",
+    "enemy": true,
+    "damage": 3549,
+    "types": [
+     {
+      "type": "secondaries",
+      "damage": 2244,
+      "hits": 3
+     },
+     {
+      "type": "406 mm AP",
+      "damage": 1305,
+      "hits": 1
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "BB secondaries",
+    "damage": 2244,
+    "share": 0.63
+   },
+   {
+    "type": "BB AP",
+    "damage": 1305,
+    "share": 0.37
+   }
+  ]
+ },
+ "record": {
+  "ship": "San Diego",
+  "facts": {
+   "our_ship": "San Diego (CA)",
+   "battle": {
+    "map": "Sunset Isles",
+    "mode": "Co-op",
+    "length": "6:08",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "3.5k",
+    "hits": 4,
+    "by_type": [
+     "BB secondaries 63% (2.2k)",
+     "BB AP 37% (1.3k)"
+    ],
+    "by_ship": [
+     "Marco Polo: 3.5k (secondaries 2.2k, 406 mm AP 1.3k)"
+    ]
+   },
+   "big_hits": [
+    "3:25 Marco Polo: secondaries 1.8k (2 hits), we were angled to it (125°) at 3.6 km, at 98% of our top speed, in E"
+   ],
+   "exposure": [
+    "12% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 30% of the time one was within 15 km (4:30 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in NE",
+    "3:13 first damage taken: Marco Polo, secondaries",
+    "3:25 big hit from Marco Polo",
+    "3:27 half of all damage taken by now",
+    "6:08 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 21.6k damage: Marco Polo 18.5k, San Diego 3.1k",
+    "we survived the battle",
+    "no torpedoes damage taken",
+    "no fire damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 78% over your last 2 battles in any ship; goal ≤ 60% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 12% this battle, goal ≤ 60% (met; average was 78%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "attacker_facts": {
+    "Marco Polo": [
+     "You see it first: it's spotted at ~12.8 km, you at ~9 km",
+     "Outranges you by 3.4 km (19 vs your 15.6)",
+     "Its 406 mm AP overmatches your 16 mm bow: angling won't bounce it",
+     "Your 127 mm AP bounces off its 32 mm bow when angled: wait for broadside or use HE"
+    ]
+   },
+   "costs_to_report": []
+  },
+  "meta": {
+   "taken": 3549,
+   "dealt": 21627,
+   "kills": [],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "BB secondaries": 2244,
+    "BB AP": 1305
+   },
+   "length_s": 368,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.12,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 205,
+     "ship": "Marco Polo",
+     "cls": "BB",
+     "kind": "secondaries",
+     "damage": 1815,
+     "n": 2,
+     "aspect": "angled",
+     "km": 3.6,
+     "speed": 98,
+     "region": "E"
+    }
+   ],
+   "classes": {
+    "Worcester": "CA",
+    "Nuit Polaire": "BB",
+    "Alsace": "BB",
+    "Gearing": "DD",
+    "Kléber": "DD",
+    "Marco Polo": "BB",
+    "Marcantonio Colonna": "BB",
+    "Yoshino": "CA",
+    "San Diego": "CA",
+    "Z-52": "DD"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "broadside",
+    "value": 0.12,
+    "target": 0.6,
+    "met": true,
+    "text": "Gun damage taken while broadside to the shooter: 12% this battle, goal ≤ 60% (met; average was 78%)"
+   }
+  ],
+  "started": "08.12.2026 17:08:51",
+  "map": "Sunset Isles",
+  "replay": "20261208_170851_PASC548-San-Diego_56_AngelWings.wowsreplay"
+ }
+}

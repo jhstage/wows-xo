@@ -1,0 +1,399 @@
+# Frozen for the 8 Dec regression tests: the operation's learned timeline,
+# without the game's briefing text or replay names.
+scenario: PCVO003_OP_01_03_s03_Labyrinth_MEDIUM_LVL
+map: s03_Labyrinth
+name: Raptor Rescue
+goal: Escort the support ships to the carrier Raptor. Take out the carrier from the
+  action zone.
+runs: 3
+spawn:
+- 445
+- 451
+friendly:
+- key: IDS_OP_01_03_CARRIER
+  ship_id: 3448747280
+  label: Raptor
+- key: IDS_OP_01_03_TR_CONS
+  ship_id: 4291049456
+  label: Engineer
+- key: IDS_OP_01_03_TR_AMMO
+  ship_id: 4293146608
+  label: Arsenal
+- key: IDS_OP_01_03_TR_AVIA
+  ship_id: 3439605008
+  label: Aviator
+enemies:
+- key: IDS_OP_01_03_EN_11
+  ship_id: 4065212112
+  label: Kado
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 3
+  spawn_s: 0
+  seen_s: 83
+  seen: W 14 km
+  at:
+  - -5
+  - 349
+- key: IDS_OP_01_03_EN_12
+  ship_id: 4285445840
+  label: Kato
+  ship: Mogami
+  cls: CA
+  tier: 8
+  runs: 3
+  spawn_s: 0
+  seen_s: 96
+  seen: NW 9 km
+  at:
+  - 187
+  - 573
+- key: IDS_OP_01_03_EN_13
+  ship_id: 3762239184
+  label: Kimo
+  ship: Kii
+  cls: BB
+  tier: 8
+  runs: 3
+  spawn_s: 0
+  seen_s: 103
+  seen: W 11 km
+  at:
+  - 127
+  - 600
+- key: IDS_OP_01_03_EN_61
+  ship_id: 4181604048
+  label: Dobi
+  ship: Akizuki
+  cls: DD
+  tier: 8
+  runs: 3
+  spawn_s: 0
+  seen_s: 488
+  seen: S 22 km
+  at:
+  - 355
+  - -225
+- key: IDS_OP_01_03_EN_62
+  ship_id: 4255037136
+  label: Demo
+  ship: Atago
+  cls: CA
+  tier: 8
+  runs: 3
+  spawn_s: 0
+  seen_s: 417
+  seen: S 22 km
+  at:
+  - 465
+  - -295
+- key: IDS_OP_01_03_EN_C1
+  ship_id: 3751786192
+  label: Haoto
+  ship: Kaga
+  cls: CV
+  tier: 8
+  runs: 3
+  spawn_s: 0
+  seen_s: 447
+  seen: S 26 km
+  at:
+  - 460
+  - -355
+- key: IDS_OP_01_03_EN_C2
+  ship_id: 3550459600
+  label: Tatsu
+  ship: Shinano
+  cls: CV
+  tier: 10
+  runs: 3
+  spawn_s: 0
+  seen_s: 382
+  seen: W 37 km
+  at:
+  - -690
+  - -7
+- key: IDS_OP_01_03_EN_21
+  ship_id: 4076779216
+  label: Gaki
+  ship: Shimanto
+  cls: CA
+  tier: 8
+  runs: 3
+  spawn_s: 33
+  seen_s: 245
+  seen: S 27 km
+  at:
+  - 78
+  - -88
+- key: IDS_OP_01_03_EN_22
+  ship_id: 4259231440
+  label: Geko
+  ship: Zaō
+  cls: CA
+  tier: 10
+  runs: 3
+  spawn_s: 33
+  seen_s: 293
+  seen: S 24 km
+  at:
+  - 233
+  - -38
+- key: IDS_OP_01_03_EN_23
+  ship_id: 4282300112
+  label: Goro
+  ship: Ibuki
+  cls: CA
+  tier: 9
+  runs: 3
+  spawn_s: 33
+  seen_s: 289
+  seen: S 23 km
+  at:
+  - 209
+  - -17
+- key: IDS_ART_KMLC_CRUISER
+  ship_id: 4276008656
+  label: Hyaena
+  ship: Tone
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 68
+  seen_s: 314
+  seen: SW 31 km
+  at:
+  - -217
+  - -330
+- key: IDS_ART_CAKD_BOT
+  ship_id: 4065212112
+  label: Ambusher
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 287
+  seen_s: 328
+  seen: SW 28 km
+  at:
+  - -326
+  - -153
+- key: IDS_OP_01_03_EN_41
+  ship_id: 4075730640
+  label: Keko
+  ship: Takahashi
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 303
+  seen_s: 487
+  seen: W 23 km
+  at:
+  - -326
+  - 402
+- key: IDS_OP_01_03_EN_42
+  ship_id: 4255037136
+  label: Kiga
+  ship: Atago
+  cls: CA
+  tier: 8
+  runs: 2
+  spawn_s: 303
+  seen_s: 489
+  seen: W 22 km
+  at:
+  - -294
+  - 374
+- key: IDS_OP_01_03_EN_34
+  ship_id: 4076746448
+  label: Fugu
+  ship: Kagerō
+  cls: DD
+  tier: 8
+  runs: 1
+  spawn_s: 368
+  seen_s: 411
+  seen: SW 33 km
+  at:
+  - -533
+  - -24
+- key: IDS_ART_CAKD_SUPPORT_DD_1
+  ship_id: 4077795024
+  label: Beta 2
+  ship: Shiratsuyu
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 374
+  seen_s: 389
+  seen: SW 25 km
+  at:
+  - -323
+  - -18
+- key: IDS_OP_01_03_EN_33
+  ship_id: 4075697872
+  label: Fumi
+  ship: Yūgumo
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 383
+  seen_s: 401
+  seen: W 33 km
+  at:
+  - -626
+  - 147
+- key: IDS_OP_01_03_EN_31
+  ship_id: 4076746448
+  label: Fuwa
+  ship: Kagerō
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 398
+  seen_s: 514
+  seen: W 22 km
+  at:
+  - -311
+  - 227
+- key: IDS_OP_01_03_EN_32
+  ship_id: 4065212112
+  label: Fusa
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 408
+  seen_s: 493
+  seen: W 27 km
+  at:
+  - -404
+  - 110
+- key: IDS_ART_CAKD_SUPPORT_DD_2
+  ship_id: 3540924112
+  label: Beta 3
+  ship: Minegumo
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 442
+  seen_s: 449
+  seen: SW 28 km
+  at:
+  - -388
+  - -2
+- key: IDS_OP_01_03_EN_43
+  ship_id: 4255037136
+  label: Kimi
+  ship: Atago
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 483
+  seen_s: 566
+  seen: W 4 km
+  at:
+  - 321
+  - 483
+- key: IDS_OP_01_03_EN_44
+  ship_id: 3519985360
+  label: Kita
+  ship: Suzuya
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 483
+  seen_s: 567
+  seen: NW 4 km
+  at:
+  - 336
+  - 502
+- key: IDS_OP_01_03_EN_521
+  ship_id: 4259231440
+  label: Misu
+  ship: Zaō
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 533
+  seen_s: 534
+  seen: NW 16 km
+  at:
+  - -38
+  - 672
+- key: IDS_OP_01_03_EN_522
+  ship_id: 4276008656
+  label: Mizo
+  ship: Tone
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 533
+  seen_s: 547
+  seen: NW 17 km
+  at:
+  - -56
+  - 680
+- key: IDS_OP_01_03_EN_511
+  ship_id: 4276008656
+  label: Maku
+  ship: Tone
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 573
+  seen_s: null
+- key: IDS_OP_01_03_EN_512
+  ship_id: 4255037136
+  label: Muri
+  ship: Atago
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 573
+  seen_s: null
+- key: IDS_OP_01_03_EN_513
+  ship_id: 3740219088
+  label: Mato
+  ship: Iwami
+  cls: BB
+  tier: 9
+  runs: 1
+  spawn_s: 573
+  seen_s: null
+- key: IDS_OP_01_03_EN_514
+  ship_id: 3752802000
+  label: Migo
+  ship: Hyūga
+  cls: BB
+  tier: 7
+  runs: 1
+  spawn_s: 573
+  seen_s: null
+- key: IDS_OP_01_03_EN_523
+  ship_id: 4075763408
+  label: Moku
+  ship: Adatara
+  cls: BB
+  tier: 9
+  runs: 2
+  spawn_s: 598
+  seen_s: 603
+  seen: NW 15 km
+  at:
+  - -368
+  - 394
+- key: IDS_OP_01_03_EN_524
+  ship_id: 3752802000
+  label: Miba
+  ship: Hyūga
+  cls: BB
+  tier: 7
+  runs: 2
+  spawn_s: 598
+  seen_s: 604
+  seen: NW 16 km
+  at:
+  - -392
+  - 411

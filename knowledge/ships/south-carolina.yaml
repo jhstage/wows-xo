@@ -1,0 +1,48 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:South_Carolina
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASB001
+name: "South Carolina"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 19
+  notes: "Belt 279 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 51
+  reload_s: 30.0
+  range_km: 15.7
+  notes: "Secondary range 3.2 km"
+
+concealment:
+  surface_km: 13.4
+  air_km: 6
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 191.4 hp/s"
+
+gimmick: "Enhanced repair party consumable. (increase the amount of HP recovered)"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 13.4 km by ships (base)"
+weaknesses:
+  - "Low level of protection against HE shells"
+  - "Low speed"
+  - "Slow turret traverse"

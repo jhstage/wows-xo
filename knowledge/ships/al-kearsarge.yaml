@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:AL_Kearsarge
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASB889
+name: "AL Kearsarge"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 38
+  notes: "Belt 330 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 406
+  shells: [AP, HE]
+  he_pen_mm: 68
+  reload_s: 35.3
+  range_km: 19.6
+  notes: "Secondary range 7 km"
+
+concealment:
+  surface_km: 16.4
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 421.5 hp/s"
+
+gimmick: "Great damage per salvo"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 16.4 km by ships (base)"
+weaknesses:
+  - "Shooting accurately over long ranges is challenging"
+  - "Low maneuverability"

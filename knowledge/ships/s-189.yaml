@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:S-189
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSS508
+name: "S-189"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+torpedoes:
+  range_km: 9
+  speed_kt: 65
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 5.5
+  air_km: 2
+
+consumables:
+  - name: other
+    duration_s: 60
+    notes: "Submarine Surveillance: 60.0s action, 80.0s cooldown"
+
+gimmick: "Pro 1: High alternative torpedo efficiency"
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 9 km (65 kt, seen at 1.7 km)"
+  - "Spotted at 5.5 km by ships (base)"
+weaknesses:
+  - "Con 1: Slow torpedo tube reload"
+  - "Con 2: Slow dive capacity recharge"

@@ -1,0 +1,26 @@
+# Hand-checked 2026-12-07: size is 48 km, not the wiki's 42. Ship tracks from a replay on this map
+# land in water only at 48 km, which is also what its space.settings bounds give. Name: Wargaming API;
+# description: https://wiki.worldofwarships.com/Sunset_Isles. sync-maps leaves this file alone.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 56_AngelWings
+map_id: 36
+name: "Sunset Isles"
+size_km: 48  # space.settings bounds less their 2-chunk border; the wiki's 42 is wrong
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 7.6
+  cover_pct: 37.8
+  open_pct: 21.0
+  farthest_km: 12.2
+  regions:
+    NW: {land_pct: 1.9, cover_pct: 21.4, open_pct: 27.8, farthest_km: 10.1}
+    N: {land_pct: 4.5, cover_pct: 23.9, open_pct: 39.6, farthest_km: 12.2}
+    NE: {land_pct: 2.3, cover_pct: 24.1, open_pct: 35.8, farthest_km: 11.5}
+    W: {land_pct: 18.2, cover_pct: 62.0, open_pct: 0.1, farthest_km: 5.3}
+    C: {land_pct: 21.1, cover_pct: 81.6, open_pct: 0.0, farthest_km: 3.7}
+    E: {land_pct: 10.8, cover_pct: 77.0, open_pct: 0.0, farthest_km: 5.0}
+    SW: {land_pct: 2.7, cover_pct: 19.5, open_pct: 26.2, farthest_km: 9.7}
+    S: {land_pct: 3.6, cover_pct: 20.7, open_pct: 28.9, farthest_km: 9.9}
+    SE: {land_pct: 3.7, cover_pct: 26.1, open_pct: 21.4, farthest_km: 9.7}

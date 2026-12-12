@@ -1,0 +1,51 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Kong%C5%8D
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSB007
+name: "Kongō"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 38
+  notes: "Belt 203 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 356
+  shells: [AP, HE]
+  he_pen_mm: 59
+  reload_s: 30.0
+  range_km: 21.2
+  notes: "Secondary range 4.3 km"
+
+concealment:
+  surface_km: 15.7
+  air_km: 9.4
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 247.5 hp/s"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "High mobility: 30.0 knots top speed. Her rudder shift time and turning radius are both below-average for her tier, but this is easily compensated for"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 15.7 km by ships (base)"
+weaknesses:
+  - "Relatively thin armour: Her main belt of only 203mm thickness renders her vulnerable to large-calibre enemy AP, despite her distributed armour scheme"
+  - "Limited damage output: Only 8 guns with an average reload. Place your shots wisely"
+  - "Poor concealment: Her default detectability by sea is 15.7km. You are again not hiding your vessel’s pagoda mast"

@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Two_Brothers.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 20_NE_two_brothers
+map_id: 13
+name: "Two Brothers"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 8.1
+  cover_pct: 27.5
+  open_pct: 34.8
+  farthest_km: 15.5
+  regions:
+    NW: {land_pct: 0.5, cover_pct: 7.6, open_pct: 69.1, farthest_km: 15.5}
+    N: {land_pct: 0.7, cover_pct: 12.9, open_pct: 49.9, farthest_km: 13.2}
+    NE: {land_pct: 14.4, cover_pct: 28.5, open_pct: 15.3, farthest_km: 7.8}
+    W: {land_pct: 4.2, cover_pct: 55.4, open_pct: 0.1, farthest_km: 5.1}
+    C: {land_pct: 41.6, cover_pct: 82.4, open_pct: 0.0, farthest_km: 3.6}
+    E: {land_pct: 4.5, cover_pct: 42.3, open_pct: 9.2, farthest_km: 9.2}
+    SW: {land_pct: 0.5, cover_pct: 5.9, open_pct: 68.9, farthest_km: 15.5}
+    S: {land_pct: 1.2, cover_pct: 11.6, open_pct: 53.8, farthest_km: 13.0}
+    SE: {land_pct: 6.0, cover_pct: 25.2, open_pct: 27.2, farthest_km: 9.8}

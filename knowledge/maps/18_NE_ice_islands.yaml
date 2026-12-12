@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Islands_of_Ice.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 18_NE_ice_islands
+map_id: 11
+name: "Islands of Ice"
+size_km: 48
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 4.1
+  cover_pct: 21.8
+  open_pct: 48.1
+  farthest_km: 16.4
+  regions:
+    NW: {land_pct: 1.4, cover_pct: 8.0, open_pct: 70.5, farthest_km: 16.2}
+    N: {land_pct: 3.2, cover_pct: 9.8, open_pct: 74.2, farthest_km: 16.4}
+    NE: {land_pct: 1.6, cover_pct: 10.6, open_pct: 54.9, farthest_km: 14.1}
+    W: {land_pct: 4.4, cover_pct: 43.3, open_pct: 12.6, farthest_km: 7.8}
+    C: {land_pct: 12.9, cover_pct: 52.8, open_pct: 7.7, farthest_km: 6.9}
+    E: {land_pct: 8.3, cover_pct: 49.9, open_pct: 5.8, farthest_km: 6.9}
+    SW: {land_pct: 1.1, cover_pct: 8.2, open_pct: 68.3, farthest_km: 16.0}
+    S: {land_pct: 3.2, cover_pct: 10.1, open_pct: 73.3, farthest_km: 16.1}
+    SE: {land_pct: 1.1, cover_pct: 10.3, open_pct: 57.6, farthest_km: 14.4}

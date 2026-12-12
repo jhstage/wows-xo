@@ -1,0 +1,41 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Gelderland
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PHSC102
+name: "Gelderland"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 13
+  notes: "Belt 13 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [HE]
+  he_pen_mm: 20
+  reload_s: 7.2
+  range_km: 12.5
+
+concealment:
+  surface_km: 8
+  air_km: 3.3
+
+gimmick: "Easy to shoot accurately at long ranges"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 8 km by ships (base)"
+weaknesses:
+  - "No Torpedo armament"
+  - "Low survivability"

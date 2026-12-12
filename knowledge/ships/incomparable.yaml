@@ -1,0 +1,66 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Incomparable
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB610
+name: "Incomparable"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 51
+  notes: "Belt 152 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 508
+  shells: [AP, HE]
+  he_pen_mm: 85
+  reload_s: 28.6
+  range_km: 17.6
+  notes: "Secondary range 7 km"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 62
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 13.1
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 2 charges, 20.0s action, 80.0s cooldown, 1400 hp/s"
+  - name: engine_boost
+    duration_s: 180
+    notes: "Engine Boost: 3 charges, 180.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 charges, 180.0s action, 120.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+
+gimmick: "AP Shells do not ricochet off the plating of ships of an equal tier"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 10 km (62 kt, seen at 1.3 km)"
+  - "Spotted at 13.1 km by ships (base)"
+weaknesses:
+  - "Short firing range"
+  - "low survivability"

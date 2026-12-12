@@ -1,0 +1,293 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 4182685008,
+    "relation": 1,
+    "id": 268501280,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3363747792,
+    "relation": 1,
+    "id": 268568225,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3437180720,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4077827792,
+    "relation": 1,
+    "id": 268618508,
+    "name": "Player4"
+   },
+   {
+    "shipId": 4076255216,
+    "relation": 1,
+    "id": 268649807,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4181636432,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 4077795024,
+    "relation": 1,
+    "id": 402824669,
+    "name": "Player6"
+   },
+   {
+    "shipId": 4180621136,
+    "relation": 1,
+    "id": 1,
+    "name": "IDS_OP_09_FLAGMAN_NAME"
+   }
+  ],
+  "playerVehicle": "PVSC108-Ignacio-Allende",
+  "mapDisplayName": "s09_LePVE",
+  "mapName": "spaces/s09_LePVE",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "PCVO010_OP_09_s09_LePVE_MEDIUM_LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 18:55:34",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Ignacio Allende",
+  "map": "Hermes",
+  "started": "08.12.2026 18:55:34",
+  "taken": 26791,
+  "hits": 6,
+  "sources": [
+   {
+    "ship": "Manteuffel",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 26791,
+    "types": [
+     {
+      "type": "torpedoes",
+      "damage": 17673,
+      "hits": 1
+     },
+     {
+      "type": "350 mm HE",
+      "damage": 8429,
+      "hits": 3
+     },
+     {
+      "type": "secondaries",
+      "damage": 689,
+      "hits": 2
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "CA torpedoes",
+    "damage": 17673,
+    "share": 0.66
+   },
+   {
+    "type": "CA HE",
+    "damage": 8429,
+    "share": 0.31
+   },
+   {
+    "type": "CA secondaries",
+    "damage": 689,
+    "share": 0.03
+   }
+  ]
+ },
+ "record": {
+  "ship": "Ignacio Allende",
+  "facts": {
+   "our_ship": "Ignacio Allende (CA)",
+   "battle": {
+    "map": "Hermes",
+    "mode": "Operation",
+    "length": "14:47",
+    "outcome": "sunk at 7:38",
+    "sunk_by": "Manteuffel"
+   },
+   "damage_taken": {
+    "total": "26.8k",
+    "hits": 6,
+    "by_type": [
+     "CA torpedoes 66% (17.7k)",
+     "CA HE 31% (8.4k)",
+     "CA secondaries 3% (689)"
+    ],
+    "by_ship": [
+     "Manteuffel: 26.8k (torpedoes 17.7k, 350 mm HE 8.4k, secondaries 689)"
+    ]
+   },
+   "big_hits": [
+    "7:09 Manteuffel: 350 mm HE 3.7k, we were angled to it (41°) at 3.8 km, at 94% of our top speed, in N",
+    "7:32 Manteuffel: 350 mm HE 4.8k (2 hits), we were angled to it (53°) at 1.0 km, at 83% of our top speed, in N",
+    "7:38 Manteuffel: torpedoes 17.7k, we were broadside to it (77°) at 0.7 km, at 42% of our top speed, in N"
+   ],
+   "exposure": [
+    "0% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 26% of the time one was within 15 km (4:50 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in SE",
+    "7:09 first damage taken: Manteuffel, 350 mm HE",
+    "7:09 big hit from Manteuffel",
+    "7:32 big hit from Manteuffel",
+    "7:36 we sank Manteuffel",
+    "7:38 half of all damage taken by now",
+    "7:38 big hit from Manteuffel",
+    "7:38 we were sunk by Manteuffel (torpedoes)"
+   ],
+   "what_worked": [
+    "we dealt 21.1k damage: Manteuffel 20.8k, Felix Schultz 340",
+    "we sank Manteuffel",
+    "no fire damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 65% over your last 5 battles in any ship; goal ≤ 50% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 0% this battle, goal ≤ 50% (met; average was 65%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "attacker_facts": {
+    "Manteuffel": [
+     "You see it first: it's spotted at ~11.4 km, you at ~9.9 km",
+     "Outranges you by 2.5 km (17.6 vs your 15.1)",
+     "Its 350 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 350 mm AP can citadel you broadside; your 152 mm guns are lighter"
+    ]
+   },
+   "costs_to_report": [
+    "Manteuffel: 26.8k (torpedoes 17.7k, 350 mm HE 8.4k, secondaries 689)"
+   ],
+   "the_most_trouble": {
+    "ship": "Manteuffel",
+    "damage": "26.8k",
+    "weapon": "torpedoes",
+    "type": "area-control cruiser",
+    "how_it_fights": "radar or hydro around islands, fragile in the open",
+    "against_it": "destroyers stay out of its radar, battleships punish its broadside"
+   }
+  },
+  "meta": {
+   "taken": 26791,
+   "dealt": 21096,
+   "kills": [
+    "Manteuffel"
+   ],
+   "sunk": true,
+   "sunk_by": "Manteuffel",
+   "sunk_how": "CA torpedoes",
+   "by_type": {
+    "CA torpedoes": 17673,
+    "CA HE": 8429,
+    "CA secondaries": 689
+   },
+   "length_s": 887,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.0,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 429,
+     "ship": "Manteuffel",
+     "cls": "CA",
+     "kind": "350 mm HE",
+     "damage": 3675,
+     "n": 1,
+     "aspect": "angled",
+     "km": 3.8,
+     "speed": 94,
+     "region": "N"
+    },
+    {
+     "clock": 452,
+     "ship": "Manteuffel",
+     "cls": "CA",
+     "kind": "350 mm HE",
+     "damage": 4754,
+     "n": 2,
+     "aspect": "angled",
+     "km": 1.0,
+     "speed": 83,
+     "region": "N"
+    },
+    {
+     "clock": 458,
+     "ship": "Manteuffel",
+     "cls": "CA",
+     "kind": "torpedoes",
+     "damage": 17673,
+     "n": 1,
+     "aspect": "broadside",
+     "km": 0.7,
+     "speed": 42,
+     "region": "N"
+    }
+   ],
+   "classes": {
+    "Coronel Bolognesi": "CA",
+    "STAR Edinburgh": "CA",
+    "BA Tirpitz": "BB",
+    "Omono": "CA",
+    "Salmon": "SS",
+    "Shiratsuyu": "DD",
+    "Alsace": "BB",
+    "Richelieu": "BB",
+    "Jean Bart": "BB",
+    "Manteuffel": "CA",
+    "Felix Schultz": "DD",
+    "Admiral Hipper": "CA",
+    "Gustav-Julius Maerker": "DD",
+    "Z-35": "DD",
+    "Ägir": "CA",
+    "Z-46": "DD",
+    "Pommern": "BB",
+    "Friedrich der Grosse": "BB",
+    "Tirpitz": "BB",
+    "Bismarck": "BB",
+    "Z-44": "DD",
+    "ZF-6": "DD",
+    "Z-52": "DD",
+    "Odin": "BB",
+    "Blücher": "CA",
+    "Roon": "CA",
+    "Graf Zeppelin": "CV",
+    "Admiral Schröder": "CA",
+    "Mainz": "CA",
+    "Z-23": "DD",
+    "Georg Hoffmann": "DD"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "broadside",
+    "value": 0.0,
+    "target": 0.5,
+    "met": true,
+    "text": "Gun damage taken while broadside to the shooter: 0% this battle, goal ≤ 50% (met; average was 65%)"
+   }
+  ],
+  "started": "08.12.2026 18:55:34",
+  "map": "Hermes",
+  "replay": "20261208_185534_PVSC108-Ignacio-Allende_s09_LePVE.wowsreplay"
+ }
+}

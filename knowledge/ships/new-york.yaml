@@ -1,0 +1,51 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:New_York
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASB006
+name: "New York"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 25 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 356
+  shells: [AP, HE]
+  he_pen_mm: 59
+  reload_s: 30.0
+  range_km: 18
+  notes: "Secondary range 4.3 km"
+
+concealment:
+  surface_km: 15.5
+  air_km: 8.4
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 281.2 hp/s"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Enhanced repair party consumable. (increase the amount of HP recovered)"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 15.5 km by ships (base)"
+weaknesses:
+  - "Low level of protection against HE shells"
+  - "Low speed"
+  - "Slow turret traverse"

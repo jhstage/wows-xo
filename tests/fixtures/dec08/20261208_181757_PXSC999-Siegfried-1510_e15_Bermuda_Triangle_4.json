@@ -1,0 +1,328 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 402707172,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 268594443,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 402723790,
+    "name": "Player3"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 268471951,
+    "name": "Player4"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 268494224,
+    "name": "Player5"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player6"
+   }
+  ],
+  "playerVehicle": "PXSC999-Siegfried-1510",
+  "mapDisplayName": "e15_Bermuda_Triangle_4",
+  "mapName": "spaces/e15_Bermuda_Triangle_4",
+  "gameType": "EventBattle",
+  "matchGroup": "event",
+  "scenario": "BER_Shuffle_2_convoys_SP_2",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 18:17:57",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Siegfried 1510",
+  "map": "e15_Bermuda_Triangle_4",
+  "started": "08.12.2026 18:17:57",
+  "taken": 27951,
+  "hits": 71,
+  "sources": [
+   {
+    "ship": "Spindrift",
+    "cls": null,
+    "enemy": true,
+    "damage": 11117,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 11117,
+      "hits": 43
+     }
+    ]
+   },
+   {
+    "ship": "Overwash",
+    "cls": null,
+    "enemy": true,
+    "damage": 4858,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 4858,
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "ship": "Typhoon",
+    "cls": null,
+    "enemy": true,
+    "damage": 3643,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 3643,
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "ship": "Rogue Wave",
+    "cls": null,
+    "enemy": true,
+    "damage": 3643,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 3643,
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "ship": "Cross Sea",
+    "cls": null,
+    "enemy": true,
+    "damage": 3036,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 3036,
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "ship": "Rogue Wave",
+    "cls": null,
+    "enemy": true,
+    "damage": 1214,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 1214,
+      "hits": 2
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "fire",
+    "damage": 27511,
+    "share": 0.98
+   },
+   {
+    "type": "? AP",
+    "damage": 440,
+    "share": 0.02
+   }
+  ]
+ },
+ "record": {
+  "ship": "Siegfried 1510",
+  "facts": {
+   "our_ship": "Siegfried 1510 (CA)",
+   "battle": {
+    "map": "e15_Bermuda_Triangle_4",
+    "mode": "Event",
+    "length": "14:09",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "28.0k",
+    "hits": 71,
+    "by_type": [
+     "fire 98% (27.5k)",
+     "? AP 2% (440)"
+    ],
+    "by_ship": [
+     "Spindrift: 11.1k (fire 11.1k)",
+     "Overwash: 4.9k (fire 4.9k)",
+     "Typhoon: 3.6k (fire 3.6k)",
+     "Rogue Wave: 3.6k (fire 3.6k)",
+     "Cross Sea: 3.0k (fire 3.0k)",
+     "Rogue Wave: 1.2k (fire 1.2k)"
+    ]
+   },
+   "big_hits": [
+    "8:48 Spindrift: fire 11.1k (43 hits), at 79% of our top speed",
+    "8:50 Cross Sea: fire 2.4k (4 hits), at 82% of our top speed",
+    "11:41 Overwash: fire 2.4k (4 hits), at 74% of our top speed",
+    "14:04 Rogue Wave: fire 2.4k (4 hits), at 85% of our top speed"
+   ],
+   "exposure": [
+    "100% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 34% of the time one was within 15 km (10:26 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts",
+    "4:16 we sank Rogue Wave",
+    "5:47 we sank Overwash",
+    "6:12 we sank Typhoon",
+    "6:22 we sank Deluge",
+    "7:25 we sank Maelstrom",
+    "7:39 we sank Whirlpool",
+    "7:52 first damage taken: Cross Sea, fire",
+    "8:48 big hit from Spindrift",
+    "8:49 we sank Rogue Wave",
+    "8:50 big hit from Cross Sea",
+    "8:54 we sank Cross Sea",
+    "9:07 half of all damage taken by now",
+    "9:09 we sank Spindrift",
+    "11:09 we sank Deluge",
+    "11:41 big hit from Overwash",
+    "11:49 we sank Typhoon",
+    "12:09 we sank Overwash",
+    "13:19 we sank Cross Sea",
+    "13:49 we sank Sea Foam",
+    "13:58 we sank Spindrift",
+    "14:09 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 375.8k damage: Swirl 71.3k, Sea Foam 41.2k",
+    "we sank Rogue Wave, Overwash, Typhoon, Deluge, Maelstrom, Whirlpool, Rogue Wave, Cross Sea, Spindrift, Deluge, Typhoon, Overwash, Cross Sea, Sea Foam, Spindrift",
+    "we survived the battle",
+    "no torpedoes damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 56% over your last 3 battles in any ship; goal ≤ 50% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 100% this battle, goal ≤ 50% (missed; average was 56%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "costs_to_report": [
+    "Spindrift: 11.1k (fire 11.1k)",
+    "Overwash: 4.9k (fire 4.9k)",
+    "Typhoon: 3.6k (fire 3.6k)"
+   ],
+   "the_most_trouble": {
+    "ship": "Spindrift",
+    "damage": "11.1k",
+    "weapon": "fire"
+   }
+  },
+  "meta": {
+   "taken": 27951,
+   "dealt": 375790,
+   "kills": [
+    "Rogue Wave",
+    "Overwash",
+    "Typhoon",
+    "Deluge",
+    "Maelstrom",
+    "Whirlpool",
+    "Rogue Wave",
+    "Cross Sea",
+    "Spindrift",
+    "Deluge",
+    "Typhoon",
+    "Overwash",
+    "Cross Sea",
+    "Sea Foam",
+    "Spindrift"
+   ],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "fire": 27511,
+    "? AP": 440
+   },
+   "length_s": 849,
+   "stopped_s": 0,
+   "broadside_gun_share": 1.0,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 528,
+     "ship": "Spindrift",
+     "cls": null,
+     "kind": "fire",
+     "damage": 11117,
+     "n": 43,
+     "speed": 79
+    },
+    {
+     "clock": 530,
+     "ship": "Cross Sea",
+     "cls": null,
+     "kind": "fire",
+     "damage": 2429,
+     "n": 4,
+     "speed": 82
+    },
+    {
+     "clock": 701,
+     "ship": "Overwash",
+     "cls": null,
+     "kind": "fire",
+     "damage": 2429,
+     "n": 4,
+     "speed": 74
+    },
+    {
+     "clock": 844,
+     "ship": "Rogue Wave",
+     "cls": null,
+     "kind": "fire",
+     "damage": 2429,
+     "n": 4,
+     "speed": 85
+    }
+   ],
+   "classes": {}
+  },
+  "goal_check": [
+   {
+    "key": "broadside",
+    "value": 1.0,
+    "target": 0.5,
+    "met": false,
+    "text": "Gun damage taken while broadside to the shooter: 100% this battle, goal ≤ 50% (missed; average was 56%)"
+   }
+  ],
+  "started": "08.12.2026 18:17:57",
+  "map": "e15_Bermuda_Triangle_4",
+  "replay": "20261208_181757_PXSC999-Siegfried-1510_e15_Bermuda_Triangle_4.wowsreplay"
+ }
+}

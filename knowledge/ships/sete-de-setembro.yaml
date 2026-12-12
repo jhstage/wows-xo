@@ -1,0 +1,56 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Sete_de_Setembro
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSB710
+name: "Sete de Setembro"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 38
+  notes: "Belt 343 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 406
+  shells: [AP, HE]
+  he_pen_mm: 68
+  reload_s: 40.0
+  range_km: 25.3
+  notes: "Secondary range 8.3 km"
+
+concealment:
+  surface_km: 15.7
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 14
+    notes: "Repair Party: 3 charges, 14.0s action, 60.0s cooldown, 1144.5 hp/s"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Combat instruction: Main battery reload -50%; AllConsumableReloadTime ×0.8"
+threat:
+  DD: 2
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 15.7 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Low ship speed"

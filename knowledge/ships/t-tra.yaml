@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:T%C3%A1tra
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD102
+name: "Tátra"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 6
+  deck_mm: 6
+  notes: "Belt 6 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 100
+  shells: [HE]
+  he_pen_mm: 17
+  reload_s: 4.5
+  range_km: 9.1
+
+torpedoes:
+  range_km: 8
+  speed_kt: 55
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 6
+  air_km: 2.4
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Good torpedo range"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (55 kt, seen at 1.2 km)"
+  - "Spotted at 6 km by ships (base)"
+weaknesses:
+  - "Relatively slow torpedo reload"
+  - "High concealment"
+  - "Low torpedo damage"

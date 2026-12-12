@@ -1,0 +1,59 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Annapolis
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASC111
+name: "Annapolis"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 27
+  deck_mm: 30
+  notes: "Belt 170 mm; ends overmatched by 386 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 34
+  reload_s: 5.5
+  range_km: 16.2
+  notes: "Secondary range 7.3 km"
+
+concealment:
+  surface_km: 13.6
+  air_km: 9.6
+
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: radar
+    range_km: 10
+    duration_s: 35
+    notes: "Surveillance Radar: 10km, 3 charges, 35.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 259.5 hp/s"
+
+gimmick: "Incredible main battery firepower: 12 rapidly reloading 203mm guns, AP with improved angles before autobounce and heavier shells with increased penetration, very high DPM for a heavy cruiser"
+threat:
+  DD: 3
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 10 km: a destroyer within that range behind cover can still be spotted"
+  - "Spotted at 13.6 km by ships (base)"
+weaknesses:
+  - "Lower main battery shell velocity: The heavier shells have higher arcs, and her range is limited"
+  - "Limited Survivability: Small HP pool and vulnerable to HE damage and overmatch"
+  - "Unfamiliar layout and ergonomics: Large size and evenly distributed firepower, a bit like Buffalo"

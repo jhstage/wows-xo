@@ -1,0 +1,352 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 4282300112,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3540989744,
+    "relation": 1,
+    "id": 402697223,
+    "name": "Player2"
+   },
+   {
+    "shipId": 4075730640,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 4274992464,
+    "relation": 1,
+    "id": 268480499,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4075730640,
+    "relation": 1,
+    "id": 402671290,
+    "name": "Player4"
+   },
+   {
+    "shipId": 4273911792,
+    "relation": 1,
+    "id": 268508859,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4074682064,
+    "relation": 1,
+    "id": 268594655,
+    "name": "Player6"
+   },
+   {
+    "shipId": 4291049456,
+    "relation": 1,
+    "id": 1,
+    "name": "IDS_OP_10_09_GAMBLE"
+   },
+   {
+    "shipId": 4291049456,
+    "relation": 1,
+    "id": 2,
+    "name": "IDS_OP_10_10_BREEZE"
+   },
+   {
+    "shipId": 4065212112,
+    "relation": 2,
+    "id": 3,
+    "name": "IDS_OP_10_EN_0101"
+   },
+   {
+    "shipId": 4065212112,
+    "relation": 2,
+    "id": 4,
+    "name": "IDS_OP_10_EN_0102"
+   },
+   {
+    "shipId": 4074649296,
+    "relation": 2,
+    "id": 5,
+    "name": "IDS_OP_10_EN_0103"
+   },
+   {
+    "shipId": 4074649296,
+    "relation": 2,
+    "id": 6,
+    "name": "IDS_OP_10_EN_0104"
+   }
+  ],
+  "playerVehicle": "PJSC209-Takahashi",
+  "mapDisplayName": "s10_USS_CL",
+  "mapName": "spaces/s10_USS_CL",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "PCVO011_OP_10_s10_USS_CL_HIGH_LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 19:41:00",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Takahashi",
+  "map": "Empress Augusta Bay",
+  "started": "08.12.2026 19:41:00",
+  "taken": 43826,
+  "hits": 25,
+  "sources": [
+   {
+    "ship": "Harugumo",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 32715,
+    "types": [
+     {
+      "type": "torpedoes",
+      "damage": 20475,
+      "hits": 1
+     },
+     {
+      "type": "100 mm HE",
+      "damage": 12240,
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "ship": "Harugumo",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 9281,
+    "types": [
+     {
+      "type": "100 mm HE",
+      "damage": 8836,
+      "hits": 6
+     },
+     {
+      "type": "fire",
+      "damage": 446,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Kitakaze",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 1829,
+    "types": [
+     {
+      "type": "100 mm HE",
+      "damage": 1829,
+      "hits": 1
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "DD HE",
+    "damage": 22905,
+    "share": 0.52
+   },
+   {
+    "type": "DD torpedoes",
+    "damage": 20475,
+    "share": 0.47
+   },
+   {
+    "type": "fire",
+    "damage": 446,
+    "share": 0.01
+   }
+  ]
+ },
+ "record": {
+  "ship": "Takahashi",
+  "facts": {
+   "our_ship": "Takahashi (CA)",
+   "battle": {
+    "map": "Empress Augusta Bay",
+    "mode": "Operation",
+    "length": "6:11",
+    "outcome": "sunk at 1:35",
+    "sunk_by": "Harugumo"
+   },
+   "damage_taken": {
+    "total": "43.8k",
+    "hits": 25,
+    "by_type": [
+     "DD HE 52% (22.9k)",
+     "DD torpedoes 47% (20.5k)",
+     "fire 1% (446)"
+    ],
+    "by_ship": [
+     "Harugumo: 32.7k (torpedoes 20.5k, 100 mm HE 12.2k)",
+     "Harugumo: 9.3k (100 mm HE 8.8k, fire 446)",
+     "Kitakaze: 1.8k (100 mm HE 1.8k)"
+    ]
+   },
+   "big_hits": [
+    "1:04 Harugumo: 100 mm HE 8.8k (6 hits), we were broadside to it (65°) at 3.3 km, at 85% of our top speed, in S",
+    "1:10 Harugumo: 100 mm HE 11.6k (13 hits), we were broadside to it (69°) at 3.1 km, at 89% of our top speed, in S",
+    "1:35 Harugumo: torpedoes 20.5k, we were stern-on to it (167°) at 1.8 km, at 28% of our top speed, in S"
+   ],
+   "exposure": [
+    "88% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 22% of the time one was within 15 km (1:12 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in S",
+    "1:04 first damage taken: Kitakaze, 100 mm HE",
+    "1:04 big hit from Harugumo",
+    "1:10 big hit from Harugumo",
+    "1:27 half of all damage taken by now",
+    "1:35 big hit from Harugumo",
+    "1:35 we were sunk by Harugumo (torpedoes)"
+   ],
+   "what_worked": [
+    "we dealt 13.9k damage: Harugumo 4.0k, Kitakaze 3.3k",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Battles sunk: 38% over your last 8 battles in any ship; goal ≤ 35% (standard 30%)",
+     "this_battle": "Battles sunk: 100% this battle, goal ≤ 35% (missed; average was 38%)",
+     "drill": "below half health, step back behind the second line and let the ships that out-tank you lead"
+    },
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 49% over your last 8 battles in any ship; goal ≤ 45% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 88% this battle, goal ≤ 45% (missed; average was 49%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "attacker_facts": {
+    "Harugumo": [
+     "Sees you first: you're spotted at ~9.8 km, it only at ~6 km",
+     "You outrange it by 3.9 km (16.5 vs its 12.6)",
+     "Its HE (30 mm pen) gets through your 25 mm ends, every 3 s",
+     "Can torp you unspotted: torps reach 8 km, 76 kt, seen 1.8 km out, ~9 s to react; it's seen at ~6 km"
+    ],
+    "Kitakaze": [
+     "Sees you first: you're spotted at ~9.8 km, it only at ~5.9 km",
+     "You outrange it by 4 km (16.5 vs its 12.5)",
+     "Its HE (30 mm pen) gets through your 25 mm ends, every 3 s",
+     "Can torp you unspotted: torps reach 12 km, 67 kt, seen 1.7 km out, ~10 s to react; it's seen at ~5.9 km"
+    ]
+   },
+   "costs_to_report": [
+    "Harugumo: 32.7k (torpedoes 20.5k, 100 mm HE 12.2k)",
+    "Harugumo: 9.3k (100 mm HE 8.8k, fire 446)"
+   ],
+   "the_most_trouble": {
+    "ship": "Harugumo",
+    "damage": "32.7k",
+    "weapon": "torpedoes",
+    "type": "gunboat destroyer",
+    "how_it_fights": "fast-firing guns that out-damage bigger ships up close, whatever your angle",
+    "against_it": "shoot it first or open the range, never sail at it"
+   }
+  },
+  "meta": {
+   "taken": 43826,
+   "dealt": 13862,
+   "kills": [],
+   "sunk": true,
+   "sunk_by": "Harugumo",
+   "sunk_how": "DD torpedoes",
+   "by_type": {
+    "DD HE": 22905,
+    "DD torpedoes": 20475,
+    "fire": 446
+   },
+   "length_s": 371,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.88,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 64,
+     "ship": "Harugumo",
+     "cls": "DD",
+     "kind": "100 mm HE",
+     "damage": 8836,
+     "n": 6,
+     "aspect": "broadside",
+     "km": 3.3,
+     "speed": 85,
+     "region": "S"
+    },
+    {
+     "clock": 70,
+     "ship": "Harugumo",
+     "cls": "DD",
+     "kind": "100 mm HE",
+     "damage": 11644,
+     "n": 13,
+     "aspect": "broadside",
+     "km": 3.1,
+     "speed": 89,
+     "region": "S"
+    },
+    {
+     "clock": 95,
+     "ship": "Harugumo",
+     "cls": "DD",
+     "kind": "torpedoes",
+     "damage": 20475,
+     "n": 1,
+     "aspect": "stern-on",
+     "km": 1.8,
+     "speed": 28,
+     "region": "S"
+    }
+   ],
+   "classes": {
+    "Ibuki": "CA",
+    "Friedrich Carl": "BB",
+    "Los Andes": "BB",
+    "Takahashi": "CA",
+    "Des Moines": "CA",
+    "Yodo": "CA",
+    "Kitakaze": "DD",
+    "Harugumo": "DD",
+    "Chikuma II": "CA",
+    "Yoshino": "CA",
+    "Zaō": "CA",
+    "Hayate": "DD",
+    "Yūgumo": "DD",
+    "Azuma": "CA",
+    "Midway": "CV",
+    "Lexington": "CV",
+    "Fletcher": "DD",
+    "Shimakaze": "DD"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "sunk",
+    "value": 1.0,
+    "target": 0.35,
+    "met": false,
+    "text": "Battles sunk: 100% this battle, goal ≤ 35% (missed; average was 38%)"
+   },
+   {
+    "key": "broadside",
+    "value": 0.88,
+    "target": 0.45,
+    "met": false,
+    "text": "Gun damage taken while broadside to the shooter: 88% this battle, goal ≤ 45% (missed; average was 49%)"
+   }
+  ],
+  "started": "08.12.2026 19:41:00",
+  "map": "Empress Augusta Bay",
+  "replay": "20261208_194100_PJSC209-Takahashi_s10_USS_CL.wowsreplay"
+ }
+}

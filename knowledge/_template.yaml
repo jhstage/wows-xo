@@ -1,0 +1,60 @@
+# Copy to knowledge/ships/<name>.yaml and fill in what you know. Every field except
+# `ship` and `name` is optional: leave a field out rather than guess.
+# PC World of Warships only (not Legends). Your in-game port is the source of truth.
+# Run `wows-advisor kb-check` after editing.
+
+ship: PXXX000             # game index (the roster's playerVehicle prefix / registry `index`)
+name: Example
+class: CA                 # DD | CA | BB | CV | SS  (readability; the registry is authoritative)
+
+verified:
+  patch: "15.11"          # client version this entry was checked against
+  date: 2026-12-06
+  source: port            # port | wiki | api | experience
+
+armor:
+  citadel: normal         # none | low | normal | high | turtleback | submerged
+  bow_mm: 25              # bow plating; guns of caliber >= 14.3 x this overmatch it
+  midship_mm: 25
+  deck_mm: 25
+  bow_tank: false         # holds up nose-in against same-tier battleships
+  notes: ""
+
+firepower:
+  main_caliber_mm: 203
+  shells: [HE, AP]        # any of HE | AP | SAP
+  he_pen_mm: 34
+  sap_pen_mm:
+  reload_s: 10.0
+  range_km: 16.5
+  effective_range_km: 13  # where it really hurts (dispersion, shell arcs), not max range
+  notes: ""
+
+torpedoes:                # remove the whole block if the ship has none
+  range_km: 8.0
+  speed_kt: 66
+  detect_km: 1.3
+  deep_water: false       # true = cannot hit destroyers
+  notes: ""
+
+concealment:
+  surface_km: 10.5
+  air_km: 6.0
+
+consumables:              # only the ones that change how to play against it
+  - name: radar           # radar | hydro | smoke | heal | super_heal | dfaa | fighter | spotter
+                          # | engine_boost | reload_booster | sonar | other
+    range_km: 10.0
+    duration_s: 30
+    notes: ""
+
+gimmick: ""               # the one mechanic that defines the ship
+playstyle: ""             # how it wants to be played
+threat:                   # how dangerous it is to each class: 0 none, 1 low, 2 real, 3 severe
+  DD: 2
+  CA: 2
+  BB: 1
+  CV: 0
+  SS: 1
+counters: []              # how to beat it, one line each
+weaknesses: []

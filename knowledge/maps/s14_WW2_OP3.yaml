@@ -1,0 +1,23 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/The_Atolls.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: s14_WW2_OP3
+map_id: 49
+name: "The Atolls"
+size_km: 42  # from the space.settings bounds, less their 2-chunk border
+notes: []
+terrain:
+  land_pct: 5.8
+  cover_pct: 33.0
+  open_pct: 32.2
+  farthest_km: 18.4
+  regions:
+    NW: {land_pct: 3.5, cover_pct: 11.7, open_pct: 64.0, farthest_km: 15.2}
+    N: {land_pct: 5.2, cover_pct: 50.6, open_pct: 5.9, farthest_km: 7.1}
+    NE: {land_pct: 10.5, cover_pct: 43.5, open_pct: 6.9, farthest_km: 7.4}
+    W: {land_pct: 4.4, cover_pct: 29.5, open_pct: 32.8, farthest_km: 10.4}
+    C: {land_pct: 10.5, cover_pct: 72.1, open_pct: 0.0, farthest_km: 4.2}
+    E: {land_pct: 8.0, cover_pct: 45.1, open_pct: 3.5, farthest_km: 7.2}
+    SW: {land_pct: 0.2, cover_pct: 4.3, open_pct: 81.6, farthest_km: 18.4}
+    S: {land_pct: 6.2, cover_pct: 29.0, open_pct: 29.6, farthest_km: 10.6}
+    SE: {land_pct: 3.5, cover_pct: 17.2, open_pct: 57.1, farthest_km: 14.9}

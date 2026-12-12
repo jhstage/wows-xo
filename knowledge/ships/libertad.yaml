@@ -1,0 +1,48 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Libertad
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSB010
+name: "Libertad"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 51
+  notes: "Belt 406 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 419
+  shells: [AP, HE]
+  he_pen_mm: 70
+  reload_s: 33.3
+  range_km: 20.5
+  notes: "Secondary range 8.3 km"
+
+concealment:
+  surface_km: 16
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 60.0s cooldown, 513 hp/s"
+
+gimmick: "Combat instruction: Secondary damage +30%; Secondary range +20%; Secondary reload -20%"
+threat:
+  DD: 2
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 16 km by ships (base)"
+weaknesses:
+  - "Low Rate of Fire for the main guns"
+  - "Unconventional turret layout requires exposing more broadside than normal to fire all guns"
+  - "Armor profile has a lot of flat surface areas that may be vulnerable to penetration damage"

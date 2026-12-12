@@ -1,0 +1,55 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Chungking
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PZSC105
+name: "Chungking"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 13
+  deck_mm: 25
+  notes: "Belt 70 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 6.5
+  range_km: 13
+  notes: "Secondary range 4.3 km"
+
+torpedoes:
+  range_km: 9.5
+  speed_kt: 61
+  detect_km: 0.8
+  deep_water: true
+
+concealment:
+  surface_km: 10
+  air_km: 6.4
+
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30.0s action, 110.0s cooldown"
+
+gimmick: "Deep-water torpedoes (can't hit DDs) plus a smoke screen."
+playstyle: "Smoke cruiser with long-range torps."
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+counters:
+  - "As a DD its torps can't hit you"
+  - "Weak armor: AP"
+  - "Low HE pen (25 mm)"
+weaknesses:
+  - "Weak armor"
+  - "Low HE pen"

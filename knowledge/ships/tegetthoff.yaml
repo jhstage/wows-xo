@@ -1,0 +1,57 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Tegetthoff
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PWSB015
+name: "Tegetthoff"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 19
+  deck_mm: 30
+  notes: "Belt 280 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 51
+  reload_s: 27.3
+  range_km: 16.6
+  notes: "Secondary range 4.3 km"
+
+torpedoes:
+  range_km: 8
+  speed_kt: 60
+  detect_km: 1.5
+  deep_water: false
+
+concealment:
+  surface_km: 12.4
+  air_km: 8.2
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 177.7 hp/s"
+  - name: engine_boost
+    notes: "Emergency Engine Power: Total usage time: 90.0s, Minimum usage time: 15s, Maximum speed: +20%"
+
+gimmick: "Emergency Engine Power: +20% max speed, 90 s total use (15 s minimum). Low detectability for a battleship (12.4 km)."
+playstyle: "Sneaky brawler: close distance under concealment, 8 km torpedoes up close."
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+counters:
+  - "Low maneuverability: torps and HE"
+  - "Weak AA"
+  - "Kite it; base speed is low"
+weaknesses:
+  - "Low speed"
+  - "Low AA"

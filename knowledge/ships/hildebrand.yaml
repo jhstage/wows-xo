@@ -1,0 +1,51 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Hildebrand
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSC710
+name: "Hildebrand"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 27
+  deck_mm: 30
+  notes: "Belt 190 mm; ends overmatched by 386 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 76
+  reload_s: 15.0
+  range_km: 18.5
+  notes: "Secondary range 8.3 km"
+
+concealment:
+  surface_km: 15.5
+  air_km: 10
+
+consumables:
+  - name: hydro
+    duration_s: 120
+    notes: "Hydroacoustic Search: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 318.2 hp/s"
+
+gimmick: "Torpedo and HE bomber aircraft available with fast aircraft replenishment"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 15.5 km by ships (base)"
+weaknesses:
+  - "No main battery in the stern"
+  - "Flight deck is weakly armored"
+  - "Burns for an extended period of time"

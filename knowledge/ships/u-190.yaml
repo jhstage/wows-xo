@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:U-190
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSS208
+name: "U-190"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 16
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+torpedoes:
+  range_km: 12.5
+  speed_kt: 77
+  detect_km: 2.1
+  deep_water: false
+
+concealment:
+  surface_km: 5.6
+  air_km: 2.1
+
+consumables:
+  - name: other
+    duration_s: 60
+    notes: "Submarine Surveillance: 60.0s action, 120.0s cooldown"
+
+gimmick: "Long range homing torpedoes"
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 12.5 km (77 kt, seen at 2.1 km)"
+  - "Spotted at 5.6 km by ships (base)"
+weaknesses:
+  - "Low torpedo DPM on both homing & alternate torps"
+  - "Low ping velocity"

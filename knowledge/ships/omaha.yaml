@@ -1,0 +1,57 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Omaha
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PASC005
+name: "Omaha"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 13
+  deck_mm: 16
+  notes: "Belt 76 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 5.6
+  range_km: 15.2
+
+torpedoes:
+  range_km: 5.5
+  speed_kt: 56
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 13.1
+  air_km: 5.4
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+
+gimmick: "Fast-firing 152 mm (5.6 s) with hydro and a patrol fighter."
+playstyle: "Mobile DPS cruiser."
+threat:
+  DD: 2
+  CA: 2
+  BB: 1
+counters:
+  - "AP through the 76 mm belt"
+  - "13.1 km detectability: it's spotted early"
+  - "5.5 km torpedoes only"
+weaknesses:
+  - "AP-vulnerable armor"
+  - "High detectability"

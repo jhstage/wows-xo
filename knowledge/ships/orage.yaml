@@ -1,0 +1,54 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Orage
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PFSD019
+name: "Orage"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 4.0
+  range_km: 12.1
+
+torpedoes:
+  range_km: 12
+  speed_kt: 70
+  detect_km: 1.5
+  deep_water: false
+
+concealment:
+  surface_km: 7.4
+  air_km: 3.8
+
+consumables:
+  - name: engine_boost
+    duration_s: 90
+    notes: "Emergency Engine Power: 5 charges, 90.0s action, 90.0s cooldown"
+
+gimmick: "Access to the Emergency Engine Power consumable"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (70 kt, seen at 1.5 km)"
+  - "Spotted at 7.4 km by ships (base)"
+weaknesses:
+  - "Smoke Generator consumable unavailable"
+  - "Low speed"

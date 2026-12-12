@@ -1,0 +1,54 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Cassard
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PFSD010
+name: "Cassard"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 3.5
+  range_km: 12.6
+
+torpedoes:
+  range_km: 13.5
+  speed_kt: 72
+  detect_km: 1.5
+  deep_water: false
+
+concealment:
+  surface_km: 7.7
+  air_km: 3.9
+
+consumables:
+  - name: engine_boost
+    duration_s: 90
+    notes: "Emergency Engine Power: 5 charges, 90.0s action, 90.0s cooldown"
+
+gimmick: "Access to the Emergency Engine Power consumable"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 13.5 km (72 kt, seen at 1.5 km)"
+  - "Spotted at 7.7 km by ships (base)"
+weaknesses:
+  - "Smoke Generator consumable unavailable"
+  - "Low speed"

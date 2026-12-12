@@ -1,0 +1,66 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Bremen_Golden
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSC920
+name: "Bremen Golden"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 30
+  notes: "Belt 130 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 150
+  shells: [AP, HE]
+  he_pen_mm: 38
+  reload_s: 5.3
+  range_km: 18.1
+  notes: "Secondary range 8.3 km"
+
+torpedoes:
+  range_km: 12
+  speed_kt: 50
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 16.2
+  air_km: 9.9
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 258.5 hp/s"
+  - name: hydro
+    duration_s: 120
+    notes: "Hydroacoustic Search: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+
+gimmick: "High main battery damage per minute and rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (50 kt, seen at 1.2 km)"
+  - "Spotted at 16.2 km by ships (base)"
+weaknesses:
+  - "High detectability"
+  - "Low top speed"

@@ -1,0 +1,41 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Eritrea
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISC101
+name: "Eritrea"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 6
+  notes: "Belt 6 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [HE]
+  he_pen_mm: 20
+  reload_s: 3.5
+  range_km: 9.9
+
+concealment:
+  surface_km: 6.6
+  air_km: 5.1
+
+gimmick: "Excellent HE damage output"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 6.6 km by ships (base)"
+weaknesses:
+  - "Very light armor"
+  - "Average speed"

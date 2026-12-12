@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Sleeping_Giant.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 47_Sleeping_Giant
+map_id: 29
+name: "Sleeping Giant"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 6.0
+  cover_pct: 23.2
+  open_pct: 54.3
+  farthest_km: 19.1
+  regions:
+    NW: {land_pct: 0.1, cover_pct: 2.3, open_pct: 87.6, farthest_km: 19.1}
+    N: {land_pct: 3.6, cover_pct: 18.1, open_pct: 56.8, farthest_km: 13.8}
+    NE: {land_pct: 1.4, cover_pct: 5.3, open_pct: 77.8, farthest_km: 17.7}
+    W: {land_pct: 15.7, cover_pct: 51.8, open_pct: 8.3, farthest_km: 7.4}
+    C: {land_pct: 24.2, cover_pct: 82.1, open_pct: 0.0, farthest_km: 3.7}
+    E: {land_pct: 3.8, cover_pct: 35.0, open_pct: 34.3, farthest_km: 11.9}
+    SW: {land_pct: 0.9, cover_pct: 10.4, open_pct: 65.0, farthest_km: 12.4}
+    S: {land_pct: 3.1, cover_pct: 16.3, open_pct: 57.9, farthest_km: 13.8}
+    SE: {land_pct: 1.8, cover_pct: 6.1, open_pct: 80.1, farthest_km: 17.5}

@@ -1,0 +1,23 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Empress_Augusta_Bay.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: s10_USS_CL
+map_id: 46
+name: "Empress Augusta Bay"
+size_km: 48  # from the space.settings bounds, less their 2-chunk border
+notes: []
+terrain:
+  land_pct: 35.0
+  cover_pct: 22.9
+  open_pct: 44.0
+  farthest_km: 20.8
+  regions:
+    NW: {land_pct: 24.3, cover_pct: 40.7, open_pct: 3.3, farthest_km: 5.6}
+    N: {land_pct: 25.8, cover_pct: 41.1, open_pct: 9.3, farthest_km: 7.3}
+    NE: {land_pct: 77.6, cover_pct: 62.4, open_pct: 3.2, farthest_km: 6.0}
+    W: {land_pct: 35.6, cover_pct: 25.2, open_pct: 24.0, farthest_km: 11.2}
+    C: {land_pct: 1.0, cover_pct: 7.6, open_pct: 73.0, farthest_km: 12.5}
+    E: {land_pct: 15.7, cover_pct: 17.4, open_pct: 47.3, farthest_km: 11.9}
+    SW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 97.9, farthest_km: 20.8}
+    S: {land_pct: 39.5, cover_pct: 24.8, open_pct: 36.5, farthest_km: 11.0}
+    SE: {land_pct: 93.4, cover_pct: 86.0, open_pct: 0.0, farthest_km: 2.8}

@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:T%C5%8Dgasa_Golden
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSB910
+name: "Tōgasa Golden"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  deck_mm: 120
+  notes: "Belt 292 mm"
+
+firepower:
+  main_caliber_mm: 310
+  shells: [AP, HE]
+  he_pen_mm: 52
+  reload_s: 23.1
+  range_km: 21.7
+
+torpedoes:
+  range_km: 12
+  speed_kt: 67
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 15.1
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 0.5% HP/s"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Main battery has high firing accuracy"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 12 km (67 kt, seen at 1.7 km)"
+  - "Spotted at 15.1 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Low survivability"

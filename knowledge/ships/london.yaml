@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:London
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSC516
+name: "London"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 25
+  notes: "Belt 114 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 34
+  reload_s: 14.0
+  range_km: 14.5
+  notes: "Secondary range 5 km"
+
+torpedoes:
+  range_km: 7
+  speed_kt: 59
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 11.7
+  air_km: 6.6
+
+consumables:
+  - name: heal
+    duration_s: 10
+    notes: "Repair Party: 3 charges, 10.0s action, 80.0s cooldown, 346 hp/s"
+  - name: hydro
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 charges, 180.0s action, 120.0s cooldown"
+  - name: smoke
+    duration_s: 15
+    notes: "Smoke Generator: 3 charges, 15.0s action, 160.0s cooldown"
+
+gimmick: "Large-caliber main guns with hard-hitting HE and AP shells"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 7 km (59 kt, seen at 1.2 km)"
+  - "Spotted at 11.7 km by ships (base)"
+weaknesses:
+  - "Very short main battery range"
+  - "Low damage per minute"
+  - "AA defenses are below average"

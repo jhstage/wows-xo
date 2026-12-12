@@ -1,0 +1,380 @@
+# Frozen for the 8 Dec regression tests: the operation's learned timeline,
+# without the game's briefing text or replay names.
+scenario: PCVO004_OP_01_04_s02_Naval_Defense_MEDIUM_LVL
+map: s02_Naval_Defense
+name: Defense of Naval Station Newport
+goal: Defend the base. Prevent the destruction of essential onshore installations
+  and support ships. Hold out until the arrival of the allied attack squadron.
+runs: 1
+spawn:
+- 345
+- -346
+friendly:
+- key: IDS_OP_01_04_HELPME
+  ship_id: 4288952304
+  label: Communications Ship
+- key: IDS_OP_01_04_PROTECTME
+  ship_id: 4291049456
+  label: Maintainer 2
+- key: IDS_OP_01_04_REPAIRSHIP
+  ship_id: 4291049456
+  label: Maintainer 1
+- key: IDS_OP_01_04_ACR_ALLY_2
+  ship_id: 4273911792
+  label: Romeo
+  ship: Des Moines
+  cls: CA
+  tier: 10
+enemies:
+- key: IDS_OP_01_04_ATAKER_CR_23
+  ship_id: 4286494416
+  label: Daki
+  ship: Myōkō
+  cls: CA
+  tier: 7
+  runs: 1
+  spawn_s: 35
+  seen_s: 36
+  seen: NW 18 km
+  at:
+  - 10
+  - 141
+- key: IDS_OP_01_04_ATAKER_CR_24
+  ship_id: 4077827792
+  label: Fugo
+  ship: Omono
+  cls: CA
+  tier: 7
+  runs: 1
+  spawn_s: 35
+  seen_s: 36
+  seen: NW 18 km
+  at:
+  - -127
+  - 27
+- key: IDS_OP_01_04_ATAKER_CR_25
+  ship_id: 4285445840
+  label: Gaku
+  ship: Mogami
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 35
+  seen_s: 36
+  seen: NW 16 km
+  at:
+  - 84
+  - 116
+- key: IDS_OP_01_04_ATAKER_CR_26
+  ship_id: 4287542992
+  label: Kaba
+  ship: Aoba
+  cls: CA
+  tier: 6
+  runs: 1
+  spawn_s: 35
+  seen_s: 36
+  seen: NW 17 km
+  at:
+  - -126
+  - -51
+- key: IDS_OP_01_04_ATAKER_L1
+  ship_id: 4284430032
+  label: Dami
+  ship: Nagato
+  cls: BB
+  tier: 7
+  runs: 1
+  spawn_s: 175
+  seen_s: 176
+  seen: W 24 km
+  at:
+  - -443
+  - -169
+- key: IDS_OP_01_04_ATAKER_L2
+  ship_id: 4181669680
+  label: Bruno
+  ship: Bismarck
+  cls: BB
+  tier: 8
+  runs: 1
+  spawn_s: 175
+  seen_s: 177
+  seen: W 25 km
+  at:
+  - -481
+  - -262
+- key: IDS_OP_01_04_ATAKER_L3
+  ship_id: 4075697968
+  label: Otto
+  ship: Felix Schultz
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 175
+  seen_s: 177
+  seen: W 22 km
+  at:
+  - -371
+  - -150
+- key: IDS_OP_01_04_ATAKER_L4
+  ship_id: 4181604048
+  label: Gama
+  ship: Akizuki
+  cls: DD
+  tier: 8
+  runs: 1
+  spawn_s: 175
+  seen_s: 177
+  seen: W 23 km
+  at:
+  - -412
+  - -239
+- key: IDS_OP_01_04_ATAKER_L5
+  ship_id: 4255037136
+  label: Kagi
+  ship: Atago
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 175
+  seen_s: 195
+  seen: W 26 km
+  at:
+  - -523
+  - -184
+- key: IDS_ART_DTBP_BOT_4
+  ship_id: 4287509776
+  label: Gamma 4
+  runs: 1
+  spawn_s: 186
+  seen_s: 236
+  seen: W 13 km
+  at:
+  - -82
+  - -436
+- key: IDS_ART_DTBP_BOT_1
+  ship_id: 4287509776
+  label: Gamma 1
+  runs: 1
+  spawn_s: 256
+  seen_s: 301
+  seen: W 15 km
+  at:
+  - -130
+  - -479
+- key: IDS_ART_DTBP_BOT_2
+  ship_id: 4287509776
+  label: Gamma 2
+  runs: 2
+  spawn_s: 296
+  seen_s: 320
+  seen: W 17 km
+  at:
+  - -150
+  - -494
+- key: IDS_ART_DTBP_BOT_3
+  ship_id: 4287509776
+  label: Gamma 3
+  runs: 1
+  spawn_s: 336
+  seen_s: 357
+  seen: W 17 km
+  at:
+  - -211
+  - -478
+- key: IDS_OP_01_04_ATAKER_C10
+  ship_id: 3760109264
+  label: Date
+  ship: Azuma
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 356
+  seen_s: 357
+  seen: NW 21 km
+  at:
+  - -134
+  - 173
+- key: IDS_OP_01_04_ATAKER_C6
+  ship_id: 4180588336
+  label: Teodor
+  ship: Roon
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 356
+  seen_s: 357
+  seen: NW 23 km
+  at:
+  - -137
+  - 245
+- key: IDS_OP_01_04_ATAKER_C7
+  ship_id: 4282267344
+  label: Fury
+  ship: Shimakaze
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 356
+  seen_s: 357
+  seen: NW 23 km
+  at:
+  - -210
+  - 175
+- key: IDS_OP_01_04_ATAKER_C8
+  ship_id: 4065212112
+  label: Gara
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 356
+  seen_s: 357
+  seen: NW 21 km
+  at:
+  - -65
+  - 238
+- key: IDS_OP_01_04_ATAKER_C9
+  ship_id: 4076779216
+  label: Tatakai
+  ship: Shimanto
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 356
+  seen_s: 357
+  seen: NW 21 km
+  at:
+  - -216
+  - 88
+- key: IDS_OP_01_04_ATAKER_CR_27
+  ship_id: 4179506992
+  label: Albert
+  ship: Z-52
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 356
+  seen_s: 357
+  seen: NW 25 km
+  at:
+  - -259
+  - 246
+- key: IDS_OP_01_04_ATAKER_L11
+  ship_id: 4282300112
+  label: Goro
+  ship: Ibuki
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 548
+  seen_s: 549
+  seen: SW 19 km
+  at:
+  - -202
+  - -688
+- key: IDS_OP_01_04_ATAKER_R11
+  ship_id: 4179539760
+  label: Fritz
+  ship: Hindenburg
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 548
+  seen_s: 549
+  seen: SW 20 km
+  at:
+  - -222
+  - -688
+- key: IDS_OP_01_04_ATAKER_C11
+  ship_id: 4178458320
+  label: Maki
+  ship: Yamagiri
+  cls: DD
+  tier: 11
+  runs: 1
+  spawn_s: 638
+  seen_s: 669
+  seen: NW 20 km
+  at:
+  - -14
+  - 198
+- key: IDS_OP_01_04_ATAKER_C12
+  ship_id: 3550361392
+  label: Carl
+  ship: Georg Hoffmann
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 638
+  seen_s: 639
+  seen: NW 21 km
+  at:
+  - -216
+  - 88
+- key: IDS_OP_01_04_ATAKER_C13
+  ship_id: 4074714928
+  label: Kousotsu
+  ship: Schlieffen
+  cls: BB
+  tier: 10
+  runs: 1
+  spawn_s: 638
+  seen_s: 639
+  seen: NW 21 km
+  at:
+  - -134
+  - 173
+- key: IDS_OP_01_04_ATAKER_L12
+  ship_id: 4179539760
+  label: Falc
+  ship: Hindenburg
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 638
+  seen_s: 639
+  seen: N 24 km
+  at:
+  - 316
+  - 444
+- key: IDS_OP_01_04_ATAKER_L13
+  ship_id: 3740219088
+  label: Ulrich
+  ship: Iwami
+  cls: BB
+  tier: 9
+  runs: 1
+  spawn_s: 638
+  seen_s: 639
+  seen: N 23 km
+  at:
+  - 222
+  - 408
+- key: IDS_OP_01_04_ATAKER_R12
+  ship_id: 4259231440
+  label: Kumo
+  ship: Zaō
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 638
+  seen_s: 639
+  seen: W 24 km
+  at:
+  - -446
+  - -331
+- key: IDS_OP_01_04_ATAKER_R13
+  ship_id: 3761190704
+  label: Chancellor
+  ship: Pommern
+  cls: BB
+  tier: 9
+  runs: 1
+  spawn_s: 638
+  seen_s: 640
+  seen: W 23 km
+  at:
+  - -414
+  - -238

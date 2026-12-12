@@ -1,0 +1,53 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Amagi
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PJSB013
+name: "Amagi"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 32
+  deck_mm: 32
+  notes: "Belt 254 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 410
+  shells: [AP, HE]
+  he_pen_mm: 68
+  reload_s: 30.0
+  range_km: 19.9
+  notes: "Secondary range 6.6 km"
+
+concealment:
+  surface_km: 16.8
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 296.5 hp/s"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+
+gimmick: "10 × 410 mm guns, 30 kt, 254 mm belt runs to the stern; spotter plane or patrol fighter."
+playstyle: "Long-range all-rounder battleship."
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+counters:
+  - "High detectability (16.8 km)"
+  - "Master of none: match it with a specialist"
+weaknesses:
+  - "High detectability"

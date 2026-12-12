@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Navarin
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSB509
+name: "Navarin"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 35
+  notes: "Belt 340 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 406
+  shells: [AP, HE]
+  he_pen_mm: 68
+  reload_s: 35.3
+  range_km: 20.8
+  notes: "Secondary range 7.5 km"
+
+concealment:
+  surface_km: 14.9
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 347 hp/s"
+
+gimmick: "Low detectability"
+threat:
+  DD: 2
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 14.9 km by ships (base)"
+weaknesses:
+  - "Low firing accuracy"
+  - "Small HP pool"

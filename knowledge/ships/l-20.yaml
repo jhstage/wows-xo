@@ -1,0 +1,48 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:L-20
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSS108
+name: "L-20"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+torpedoes:
+  range_km: 9
+  speed_kt: 68
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 6.2
+  air_km: 2.2
+
+consumables:
+  - name: other
+    duration_s: 40
+    notes: "Submarine Surveillance: 40.0s action, 100.0s cooldown"
+
+gimmick: "High speed on the surface"
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 9 km (68 kt, seen at 1.7 km)"
+  - "Spotted at 6.2 km by ships (base)"
+weaknesses:
+  - "Homing torpedoes have limited range and damage"
+  - "Low speed while submerged"
+  - "Poor maneuverability"

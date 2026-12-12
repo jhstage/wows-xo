@@ -1,0 +1,466 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 3529455600,
+    "relation": 1,
+    "id": 402860897,
+    "name": "Player1"
+   },
+   {
+    "shipId": 4282300112,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player2"
+   },
+   {
+    "shipId": 4284429648,
+    "relation": 1,
+    "id": 268544904,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4179539408,
+    "relation": 1,
+    "id": 402808011,
+    "name": "Player4"
+   },
+   {
+    "shipId": 4181636432,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 3540989136,
+    "relation": 1,
+    "id": 268551576,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4277090288,
+    "relation": 1,
+    "id": 268594427,
+    "name": "Player6"
+   },
+   {
+    "shipId": 3448747280,
+    "relation": 1,
+    "id": 1,
+    "name": "IDS_OP_01_03_CARRIER"
+   },
+   {
+    "shipId": 4291049456,
+    "relation": 1,
+    "id": 2,
+    "name": "IDS_OP_01_03_TR_CONS"
+   },
+   {
+    "shipId": 4293146608,
+    "relation": 1,
+    "id": 3,
+    "name": "IDS_OP_01_03_TR_AMMO"
+   },
+   {
+    "shipId": 3439605008,
+    "relation": 1,
+    "id": 4,
+    "name": "IDS_OP_01_03_TR_AVIA"
+   },
+   {
+    "shipId": 4074649296,
+    "relation": 2,
+    "id": 5,
+    "name": "IDS_OP_01_03_EN_11"
+   },
+   {
+    "shipId": 3760109264,
+    "relation": 2,
+    "id": 6,
+    "name": "IDS_OP_01_03_EN_12"
+   },
+   {
+    "shipId": 3750704848,
+    "relation": 2,
+    "id": 7,
+    "name": "IDS_OP_01_03_EN_13"
+   },
+   {
+    "shipId": 4065212112,
+    "relation": 2,
+    "id": 8,
+    "name": "IDS_OP_01_03_EN_61"
+   },
+   {
+    "shipId": 3760109264,
+    "relation": 2,
+    "id": 9,
+    "name": "IDS_OP_01_03_EN_62"
+   },
+   {
+    "shipId": 4179605200,
+    "relation": 2,
+    "id": 10,
+    "name": "IDS_OP_01_03_EN_C1"
+   },
+   {
+    "shipId": 3550459600,
+    "relation": 2,
+    "id": 11,
+    "name": "IDS_OP_01_03_EN_C2"
+   }
+  ],
+  "playerVehicle": "PVSC108-Ignacio-Allende",
+  "mapDisplayName": "s03_Labyrinth",
+  "mapName": "spaces/s03_Labyrinth",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "PCVO003_OP_01_03_s03_Labyrinth_HIGH_LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 19:16:23",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Ignacio Allende",
+  "map": "Labyrinth ",
+  "started": "08.12.2026 19:16:23",
+  "taken": 55288,
+  "hits": 76,
+  "sources": [
+   {
+    "ship": "Clausewitz",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 18903,
+    "types": [
+     {
+      "type": "210 mm HE",
+      "damage": 8132,
+      "hits": 4
+     },
+     {
+      "type": "210 mm AP",
+      "damage": 4533,
+      "hits": 2
+     },
+     {
+      "type": "secondaries",
+      "damage": 3178,
+      "hits": 7
+     },
+     {
+      "type": "fire",
+      "damage": 3060,
+      "hits": 23
+     }
+    ]
+   },
+   {
+    "ship": "Azuma",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 17451,
+    "types": [
+     {
+      "type": "310 mm HE",
+      "damage": 7822,
+      "hits": 2
+     },
+     {
+      "type": "secondaries",
+      "damage": 7633,
+      "hits": 8
+     },
+     {
+      "type": "fire",
+      "damage": 1996,
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "ship": "an unidentified ship",
+    "cls": null,
+    "enemy": true,
+    "damage": 8572,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 8572,
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "ship": "Yoshino",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 4335,
+    "types": [
+     {
+      "type": "310 mm HE",
+      "damage": 3803,
+      "hits": 1
+     },
+     {
+      "type": "fire",
+      "damage": 532,
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "ship": "Kitakaze",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 3787,
+    "types": [
+     {
+      "type": "100 mm HE",
+      "damage": 3388,
+      "hits": 7
+     },
+     {
+      "type": "fire",
+      "damage": 399,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Chikuma II",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 1264,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 1264,
+      "hits": 1
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "CA HE",
+    "damage": 21997,
+    "share": 0.4
+   },
+   {
+    "type": "fire",
+    "damage": 14559,
+    "share": 0.26
+   },
+   {
+    "type": "CA secondaries",
+    "damage": 10811,
+    "share": 0.2
+   },
+   {
+    "type": "CA AP",
+    "damage": 4533,
+    "share": 0.08
+   },
+   {
+    "type": "DD HE",
+    "damage": 3388,
+    "share": 0.06
+   }
+  ]
+ },
+ "record": {
+  "ship": "Ignacio Allende",
+  "facts": {
+   "our_ship": "Ignacio Allende (CA)",
+   "battle": {
+    "map": "Labyrinth ",
+    "mode": "Operation",
+    "length": "10:58",
+    "outcome": "sunk at 6:15",
+    "sunk_by": "Hakuryū"
+   },
+   "damage_taken": {
+    "total": "55.3k",
+    "hits": 76,
+    "by_type": [
+     "CA HE 40% (22.0k)",
+     "fire 26% (14.6k)",
+     "CA secondaries 20% (10.8k)",
+     "CA AP 8% (4.5k)",
+     "DD HE 6% (3.4k)"
+    ],
+    "by_ship": [
+     "Clausewitz: 18.9k (210 mm HE 8.1k, 210 mm AP 4.5k, secondaries 3.2k)",
+     "Azuma: 17.5k (310 mm HE 7.8k, secondaries 7.6k, fire 2.0k)",
+     "an unidentified ship: 8.6k (fire 8.6k)",
+     "Yoshino: 4.3k (310 mm HE 3.8k, fire 532)",
+     "Kitakaze: 3.8k (100 mm HE 3.4k, fire 399)",
+     "Chikuma II: 1.3k (203 mm HE 1.3k)"
+    ]
+   },
+   "big_hits": [
+    "4:48 an unidentified ship: fire 5.3k, at 99% of our top speed, in C",
+    "4:54 Azuma: 310 mm HE 7.8k (2 hits), we were angled to it (42°) at 4.0 km, at 99% of our top speed, in E",
+    "5:01 Azuma: secondaries 5.0k (5 hits), we were angled to it (56°) at 3.1 km, at 100% of our top speed, in E",
+    "5:05 Clausewitz: 210 mm AP 4.5k (2 hits), we were broadside to it (72°) at 7.3 km, at 99% of our top speed, in E"
+   ],
+   "exposure": [
+    "31% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 37% of the time one was within 15 km (5:58 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in NE",
+    "3:51 first damage taken: Yoshino, 310 mm HE",
+    "4:48 big hit from an unidentified ship",
+    "4:54 big hit from Azuma",
+    "5:01 half of all damage taken by now",
+    "5:01 big hit from Azuma",
+    "5:19 we sank Azuma",
+    "5:27 we sank Clausewitz",
+    "6:15 we were sunk by Hakuryū"
+   ],
+   "what_worked": [
+    "we dealt 86.1k damage: Azuma 38.0k, Clausewitz 26.3k",
+    "we sank Azuma, Clausewitz",
+    "no torpedoes damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 54% over your last 6 battles in any ship; goal ≤ 45% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 31% this battle, goal ≤ 45% (met; average was 54%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "attacker_facts": {
+    "Azuma": [
+     "You see it first: it's spotted at ~11.5 km, you at ~9.9 km",
+     "Outranges you by 4 km (19.1 vs your 15.1)",
+     "Its 310 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 310 mm AP can citadel you broadside; your 152 mm guns are lighter"
+    ]
+   },
+   "costs_to_report": [
+    "Clausewitz: 18.9k (210 mm HE 8.1k, 210 mm AP 4.5k, secondaries 3.2k)",
+    "Azuma: 17.5k (310 mm HE 7.8k, secondaries 7.6k, fire 2.0k)",
+    "an unidentified ship: 8.6k (fire 8.6k)"
+   ],
+   "the_most_trouble": {
+    "ship": "Clausewitz",
+    "damage": "18.9k",
+    "weapon": "210 mm HE",
+    "type": "high-firepower cruiser",
+    "how_it_fights": "pours shells (often HE and fire) at range",
+    "against_it": "angle won't stop HE, so break line of sight or trade only from cover"
+   }
+  },
+  "meta": {
+   "taken": 55288,
+   "dealt": 86138,
+   "kills": [
+    "Azuma",
+    "Clausewitz"
+   ],
+   "sunk": true,
+   "sunk_by": "Hakuryū",
+   "sunk_how": null,
+   "by_type": {
+    "CA HE": 21997,
+    "fire": 14559,
+    "CA secondaries": 10811,
+    "CA AP": 4533,
+    "DD HE": 3388
+   },
+   "length_s": 658,
+   "stopped_s": 3,
+   "broadside_gun_share": 0.31,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 288,
+     "ship": "an unidentified ship",
+     "cls": null,
+     "kind": "fire",
+     "damage": 5317,
+     "n": 1,
+     "speed": 99,
+     "region": "C"
+    },
+    {
+     "clock": 294,
+     "ship": "Azuma",
+     "cls": "CA",
+     "kind": "310 mm HE",
+     "damage": 7822,
+     "n": 2,
+     "aspect": "angled",
+     "km": 4.0,
+     "speed": 99,
+     "region": "E"
+    },
+    {
+     "clock": 301,
+     "ship": "Azuma",
+     "cls": "CA",
+     "kind": "secondaries",
+     "damage": 5029,
+     "n": 5,
+     "aspect": "angled",
+     "km": 3.1,
+     "speed": 100,
+     "region": "E"
+    },
+    {
+     "clock": 305,
+     "ship": "Clausewitz",
+     "cls": "CA",
+     "kind": "210 mm AP",
+     "damage": 4533,
+     "n": 2,
+     "aspect": "broadside",
+     "km": 7.3,
+     "speed": 99,
+     "region": "E"
+    }
+   ],
+   "classes": {
+    "Wisconsin": "BB",
+    "Ibuki": "CA",
+    "Libertad": "BB",
+    "Moskva": "CA",
+    "Yimeng": "BB",
+    "Montana": "BB",
+    "Harugumo": "DD",
+    "Azuma": "CA",
+    "Hizen": "BB",
+    "Kitakaze": "DD",
+    "Hakuryū": "CV",
+    "Shinano": "CV",
+    "Clausewitz": "CA",
+    "Yoshino": "CA",
+    "Chikuma II": "CA",
+    "Minegumo": "DD",
+    "Hayate": "DD",
+    "Suzuya": "CA",
+    "Yodo": "CA",
+    "Zaō": "CA"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "broadside",
+    "value": 0.31,
+    "target": 0.45,
+    "met": true,
+    "text": "Gun damage taken while broadside to the shooter: 31% this battle, goal ≤ 45% (met; average was 54%)"
+   }
+  ],
+  "started": "08.12.2026 19:16:23",
+  "map": "Labyrinth ",
+  "replay": "20261208_191623_PVSC108-Ignacio-Allende_s03_Labyrinth.wowsreplay"
+ }
+}

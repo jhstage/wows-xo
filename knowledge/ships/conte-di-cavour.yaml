@@ -1,0 +1,48 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Conte_di_Cavour
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISB105
+name: "Conte di Cavour"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 85
+  deck_mm: 30
+  notes: "Belt 250 mm; ends overmatched by 1216 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, SAP]
+  sap_pen_mm: 79.2
+  reload_s: 28.6
+  range_km: 16.1
+  notes: "Secondary range 4.3 km"
+
+concealment:
+  surface_km: 12.8
+  air_km: 8.3
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 185 hp/s"
+
+gimmick: "High level of protection against HE shells"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 12.8 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Short firing range"
+  - "Low firing accuracy"

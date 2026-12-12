@@ -1,0 +1,433 @@
+# Frozen for the 8 Dec regression tests: the operation's learned timeline,
+# without the game's briefing text or replay names.
+scenario: WW2_OPERATION_2_89LVL
+map: s13_WW2_OP2
+name: Tokyo Express
+goal: Eliminate cargo-carrying destroyers to sever the supply line.
+runs: 2
+spawn:
+- 273
+- 432
+friendly: []
+enemies:
+- key: IDS_OP_13_ENEMY_WAVE_011
+  ship_id: 4290655952
+  label: Doki 1
+  ship: Minekaze
+  cls: DD
+  tier: 5
+  runs: 2
+  spawn_s: 37
+  seen_s: 180
+  seen: SW 14 km
+  at:
+  - -163
+  - 284
+- key: IDS_OP_13_ENEMY_WAVE_012
+  ship_id: 4290655952
+  label: Doki 2
+  ship: Minekaze
+  cls: DD
+  tier: 5
+  runs: 2
+  spawn_s: 37
+  seen_s: 138
+  seen: S 11 km
+  at:
+  - 93
+  - 79
+- key: IDS_OP_13_ENEMY_WAVE_013
+  ship_id: 4268635856
+  label: Doki 3
+  ship: Kamikaze
+  cls: DD
+  tier: 5
+  runs: 2
+  spawn_s: 37
+  seen_s: 101
+  seen: S 11 km
+  at:
+  - 352
+  - 52
+- key: IDS_OP_13_ENEMY_WAVE_021
+  ship_id: 4289640144
+  label: Fujo 1
+  ship: Furutaka
+  cls: CA
+  tier: 5
+  runs: 2
+  spawn_s: 37
+  seen_s: 198
+  seen: SW 18 km
+  at:
+  - -242
+  - 185
+- key: IDS_OP_13_ENEMY_WAVE_022
+  ship_id: 4287542992
+  label: Fujo 2
+  ship: Aoba
+  cls: CA
+  tier: 6
+  runs: 2
+  spawn_s: 37
+  seen_s: 206
+  seen: SW 15 km
+  at:
+  - -68
+  - -84
+- key: IDS_OP_13_ENEMY_WAVE_023
+  ship_id: 3554555600
+  label: Fujo 3
+  ship: Shinonome
+  cls: DD
+  tier: 6
+  runs: 2
+  spawn_s: 37
+  seen_s: 211
+  seen: S 20 km
+  at:
+  - -24
+  - -120
+- key: IDS_OP_13_KEY_OBJECT_1
+  ship_id: 4076746448
+  label: Cargo Destroyer 1
+  ship: Kagerō
+  cls: DD
+  tier: 8
+  runs: 1
+  spawn_s: 123
+  seen_s: 191
+  seen: W 13 km
+  at:
+  - -126
+  - 258
+- key: IDS_OP_13_KEY_OBJECT_7
+  ship_id: 4076746448
+  label: Cargo Destroyer 7
+  ship: Kagerō
+  cls: DD
+  tier: 8
+  runs: 1
+  spawn_s: 137
+  seen_s: 147
+  seen: SE 14 km
+  at:
+  - 501
+  - 23
+- key: IDS_OP_13_ENEMY_WAVE_11
+  ship_id: 4078843600
+  label: Gimu 1
+  ship: Hatsuharu
+  cls: DD
+  tier: 6
+  runs: 2
+  spawn_s: 173
+  seen_s: 336
+  seen: SW 24 km
+  at:
+  - 38
+  - -333
+- key: IDS_OP_13_ENEMY_WAVE_12
+  ship_id: 4183701200
+  label: Gimu 2
+  ship: Fubuki
+  cls: DD
+  tier: 6
+  runs: 2
+  spawn_s: 173
+  seen_s: 386
+  seen: SW 25 km
+  at:
+  - -288
+  - -41
+- key: IDS_OP_13_ENEMY_WAVE_13
+  ship_id: 4077795024
+  label: Gimu 3
+  ship: Shiratsuyu
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 173
+  seen_s: 358
+  seen: S 25 km
+  at:
+  - 53
+  - -132
+- key: IDS_OP_13_ENEMY_WAVE_14
+  ship_id: 4182652624
+  label: Gimu 4
+  ship: Akatsuki
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 173
+  seen_s: 249
+  seen: SE 25 km
+  at:
+  - 668
+  - -291
+- key: IDS_OP_13_ENEMY_WAVE_15
+  ship_id: 4287542992
+  label: Gimu 5
+  ship: Aoba
+  cls: CA
+  tier: 6
+  runs: 2
+  spawn_s: 173
+  seen_s: 289
+  seen: SE 24 km
+  at:
+  - 197
+  - -130
+- key: IDS_OP_13_ENEMY_WAVE_16
+  ship_id: 4286494416
+  label: Gimu 6
+  ship: Myōkō
+  cls: CA
+  tier: 7
+  runs: 2
+  spawn_s: 173
+  seen_s: 344
+  seen: SW 20 km
+  at:
+  - -16
+  - -142
+- key: IDS_OP_13_KEY_OBJECT_6
+  ship_id: 4184749776
+  label: Cargo Destroyer 6
+  ship: Mutsuki
+  cls: DD
+  tier: 5
+  runs: 1
+  spawn_s: 210
+  seen_s: 210
+  seen: S 16 km
+  at:
+  - 223
+  - -79
+- key: IDS_OP_13_ENEMY_WAVE_21
+  ship_id: 4287542992
+  label: Gimu 7
+  ship: Aoba
+  cls: CA
+  tier: 6
+  runs: 2
+  spawn_s: 310
+  seen_s: 477
+  seen: S 27 km
+  at:
+  - 438
+  - -434
+- key: IDS_OP_13_ENEMY_WAVE_22
+  ship_id: 3752769232
+  label: Gimu 8
+  ship: Maya
+  cls: CA
+  tier: 7
+  runs: 2
+  spawn_s: 310
+  seen_s: 427
+  seen: SE 30 km
+  at:
+  - 581
+  - -365
+- key: IDS_OP_13_ENEMY_WAVE_23
+  ship_id: 4285445840
+  label: Gimu 9
+  ship: Mogami
+  cls: CA
+  tier: 8
+  runs: 2
+  spawn_s: 310
+  seen_s: 432
+  seen: W 27 km
+  at:
+  - -511
+  - 144
+- key: IDS_OP_13_ENEMY_WAVE_24
+  ship_id: 4077795024
+  label: Gimu 10
+  ship: Shiratsuyu
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 310
+  seen_s: 478
+  seen: SW 29 km
+  at:
+  - -293
+  - -406
+- key: IDS_OP_13_ENEMY_WAVE_25
+  ship_id: 3763222224
+  label: Gimu 11
+  ship: Yūdachi
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 310
+  seen_s: 486
+  seen: SW 30 km
+  at:
+  - -327
+  - -426
+- key: IDS_OP_13_ENEMY_WAVE_26
+  ship_id: 4182652624
+  label: Gimu 12
+  ship: Akatsuki
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 310
+  seen_s: 407
+  seen: S 23 km
+  at:
+  - 381
+  - -459
+- key: IDS_OP_13_KEY_OBJECT_2
+  ship_id: 4184749776
+  label: Cargo Destroyer 2
+  ship: Mutsuki
+  cls: DD
+  tier: 5
+  runs: 2
+  spawn_s: 330
+  seen_s: 409
+  seen: SW 20 km
+  at:
+  - -343
+  - 154
+- key: IDS_OP_13_KEY_OBJECT_10
+  ship_id: 4184749776
+  label: Cargo Destroyer 10
+  ship: Mutsuki
+  cls: DD
+  tier: 5
+  runs: 1
+  spawn_s: 349
+  seen_s: 422
+  seen: S 24 km
+  at:
+  - 218
+  - -361
+- key: IDS_OP_13_ENEMY_WAVE_31
+  ship_id: 3763222224
+  label: Gimu 13
+  ship: Yūdachi
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 460
+  seen_s: 533
+  seen: SW 33 km
+  at:
+  - -275
+  - -578
+- key: IDS_OP_13_ENEMY_WAVE_32
+  ship_id: 4077795024
+  label: Gimu 14
+  ship: Shiratsuyu
+  cls: DD
+  tier: 7
+  runs: 2
+  spawn_s: 460
+  seen_s: 553
+  seen: SW 34 km
+  at:
+  - -352
+  - -568
+- key: IDS_OP_13_ENEMY_WAVE_33
+  ship_id: 3751687888
+  label: Gimu 15
+  ship: Asashio
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 460
+  seen_s: 559
+  seen: SW 31 km
+  at:
+  - -577
+  - -85
+- key: IDS_OP_13_ENEMY_WAVE_34
+  ship_id: 4181604048
+  label: Gimu 16
+  ship: Akizuki
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 460
+  seen_s: 593
+  seen: S 30 km
+  at:
+  - 363
+  - -543
+- key: IDS_OP_13_ENEMY_WAVE_35
+  ship_id: 3760109264
+  label: Gimu 17
+  ship: Azuma
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 460
+  seen_s: 598
+  seen: W 28 km
+  at:
+  - -479
+  - 189
+- key: IDS_OP_13_ENEMY_WAVE_36
+  ship_id: 3761190608
+  label: Oka
+  ship: Musashi
+  cls: BB
+  tier: 9
+  runs: 2
+  spawn_s: 460
+  seen_s: 530
+  seen: SW 36 km
+  at:
+  - -268
+  - -690
+- key: IDS_OP_13_KEY_OBJECT_4
+  ship_id: 4184749776
+  label: Cargo Destroyer 4
+  ship: Mutsuki
+  cls: DD
+  tier: 5
+  runs: 1
+  spawn_s: 495
+  seen_s: 534
+  seen: SW 20 km
+  at:
+  - -153
+  - -54
+- key: IDS_OP_13_ENEMY_ADD_WAVE_3
+  ship_id: 4255037136
+  label: Kaji 3
+  ship: Atago
+  cls: CA
+  tier: 8
+  runs: 1
+  spawn_s: 619
+  seen_s: null
+- key: IDS_OP_13_ENEMY_ADD_WAVE_1
+  ship_id: 3751687888
+  label: Kaji 1
+  ship: Asashio
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 650
+  seen_s: 874
+  seen: SW 25 km
+  at:
+  - -410
+  - -26
+- key: IDS_OP_13_ENEMY_ADD_WAVE_2
+  ship_id: 4181604048
+  label: Kaji 2
+  ship: Akizuki
+  cls: DD
+  tier: 8
+  runs: 2
+  spawn_s: 729
+  seen_s: null

@@ -1,0 +1,56 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Murmansk
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSC003
+name: "Murmansk"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 13
+  deck_mm: 16
+  notes: "Belt 76 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 7.0
+  range_km: 14.8
+
+torpedoes:
+  range_km: 8
+  speed_kt: 55
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 12.8
+  air_km: 5.9
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Fast-firing main battery guns with a long range"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (55 kt, seen at 1.1 km)"
+  - "Spotted at 12.8 km by ships (base)"
+weaknesses:
+  - "Long shell flight time at long range"
+  - "Low survivability"

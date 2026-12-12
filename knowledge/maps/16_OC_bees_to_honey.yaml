@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Hotspot.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 16_OC_bees_to_honey
+map_id: 9
+name: "Hotspot"
+size_km: 48
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 5.1
+  cover_pct: 23.3
+  open_pct: 40.7
+  farthest_km: 20.5
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.5, open_pct: 88.4, farthest_km: 20.5}
+    N: {land_pct: 9.0, cover_pct: 40.3, open_pct: 5.9, farthest_km: 7.1}
+    NE: {land_pct: 1.0, cover_pct: 11.4, open_pct: 43.6, farthest_km: 10.4}
+    W: {land_pct: 8.1, cover_pct: 28.5, open_pct: 35.1, farthest_km: 10.6}
+    C: {land_pct: 10.9, cover_pct: 44.8, open_pct: 2.8, farthest_km: 5.8}
+    E: {land_pct: 10.6, cover_pct: 50.2, open_pct: 8.4, farthest_km: 7.7}
+    SW: {land_pct: 2.5, cover_pct: 5.0, open_pct: 77.7, farthest_km: 11.7}
+    S: {land_pct: 3.5, cover_pct: 28.6, open_pct: 37.1, farthest_km: 11.6}
+    SE: {land_pct: 0.7, cover_pct: 7.7, open_pct: 56.6, farthest_km: 13.0}

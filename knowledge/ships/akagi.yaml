@@ -1,0 +1,34 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Akagi
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSA718
+name: "Akagi"
+class: CV
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+concealment:
+  surface_km: 12.7
+  air_km: 10
+
+consumables:
+  - name: fighter
+    duration_s: 600
+    notes: "Patrol Fighter: 4 charges, 600.0s action, 40.0s cooldown"
+
+gimmick: "Pro 1"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 12.7 km by ships (base)"
+weaknesses:
+  - "Con 1"
+  - "Con 2"

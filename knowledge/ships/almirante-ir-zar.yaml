@@ -1,0 +1,56 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Almirante_Ir%C3%ADzar
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSC710
+name: "Almirante Irízar"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 30
+  notes: "Belt 88 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 6.0
+  range_km: 17.8
+  notes: "Secondary range 6.3 km"
+
+concealment:
+  surface_km: 11.8
+  air_km: 8.5
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Specialized Repair Teams: 3 charges, 20.0s action, 80.0s cooldown, 812 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+
+gimmick: "Combat instruction: Main battery AP damage +45% Secondary AP damage +45% Secondary range +32% Main battery AP penetration +100%"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 11.8 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Low ship speed"

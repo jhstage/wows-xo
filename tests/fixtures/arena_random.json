@@ -1,0 +1,179 @@
+{
+ "matchGroup": "pvp",
+ "gameMode": 15,
+ "filtersByShipConfigName": {},
+ "clientVersionFromExe": "15,11,0,13699633",
+ "mapBorder": null,
+ "scenarioUiCategoryId": 0,
+ "eventType": "",
+ "mapDisplayName": "22_tierra_del_fuego",
+ "mapId": 14,
+ "clientVersionFromXml": "15,11,0,13699633",
+ "weatherParams": {
+  "0": [
+   "PCOW001_Sunny"
+  ]
+ },
+ "disabledShipClasses": [],
+ "playersPerTeam": 12,
+ "duration": 1200,
+ "gameTypeGameParamId": 0,
+ "name": "12x12",
+ "scenario": "armsrace",
+ "playerID": 0,
+ "vehicles": [
+  {
+   "shipId": 4077860816,
+   "relation": 2,
+   "id": 1000,
+   "name": "Player0"
+  },
+  {
+   "shipId": 4077795024,
+   "relation": 2,
+   "id": 1001,
+   "name": "Player1"
+  },
+  {
+   "shipId": 4180587728,
+   "relation": 2,
+   "id": 1002,
+   "name": "Player2"
+  },
+  {
+   "shipId": 3540989232,
+   "relation": 1,
+   "id": 1003,
+   "name": "Player3"
+  },
+  {
+   "shipId": 3542071248,
+   "relation": 1,
+   "id": 1004,
+   "name": "Player4"
+  },
+  {
+   "shipId": 3540989936,
+   "relation": 1,
+   "id": 1005,
+   "name": "Player5"
+  },
+  {
+   "shipId": 4076255024,
+   "relation": 1,
+   "id": 1006,
+   "name": "Player6"
+  },
+  {
+   "shipId": 3763222224,
+   "relation": 1,
+   "id": 1007,
+   "name": "Player7"
+  },
+  {
+   "shipId": 4276041488,
+   "relation": 2,
+   "id": 1008,
+   "name": "Player8"
+  },
+  {
+   "shipId": 4286527472,
+   "relation": 1,
+   "id": 1009,
+   "name": "Player9"
+  },
+  {
+   "shipId": 3540989744,
+   "relation": 2,
+   "id": 1010,
+   "name": "Player10"
+  },
+  {
+   "shipId": 4075730928,
+   "relation": 1,
+   "id": 1011,
+   "name": "Player11"
+  },
+  {
+   "shipId": 4180621136,
+   "relation": 2,
+   "id": 1012,
+   "name": "Player12"
+  },
+  {
+   "shipId": 3530437936,
+   "relation": 2,
+   "id": 1013,
+   "name": "Player13"
+  },
+  {
+   "shipId": 4276041040,
+   "relation": 0,
+   "id": 1014,
+   "name": "Me"
+  },
+  {
+   "shipId": 3530470608,
+   "relation": 1,
+   "id": 1015,
+   "name": "Player15"
+  },
+  {
+   "shipId": 3543086896,
+   "relation": 1,
+   "id": 1016,
+   "name": "Player16"
+  },
+  {
+   "shipId": 4181112272,
+   "relation": 2,
+   "id": 1017,
+   "name": "Player17"
+  },
+  {
+   "shipId": 4286527472,
+   "relation": 2,
+   "id": 1018,
+   "name": "Player18"
+  },
+  {
+   "shipId": 3542004944,
+   "relation": 2,
+   "id": 1019,
+   "name": "Player19"
+  },
+  {
+   "shipId": 4274959728,
+   "relation": 2,
+   "id": 1020,
+   "name": "Player20"
+  },
+  {
+   "shipId": 3762271984,
+   "relation": 2,
+   "id": 1021,
+   "name": "Player21"
+  },
+  {
+   "shipId": 4075697872,
+   "relation": 1,
+   "id": 1022,
+   "name": "Player22"
+  },
+  {
+   "shipId": 3552490832,
+   "relation": 1,
+   "id": 1023,
+   "name": "Player23"
+  }
+ ],
+ "gameType": "RandomBattle",
+ "dateTime": "06.12.2026 17:01:22",
+ "mapName": "spaces/22_tierra_del_fuego",
+ "playerName": "Me",
+ "scenarioConfigId": 178,
+ "teamsCount": 2,
+ "playerVehicle": "PVSB018-Ipiranga",
+ "battleDuration": 1200,
+ "battleItemTrees": {}
+}

@@ -1,0 +1,28 @@
+[project]
+name = "wows-advisor"
+version = "0.1.0"
+description = "Local World of Warships match advisor: reads the arena roster when a battle loads and scores the matchup."
+requires-python = ">=3.11"
+dependencies = [
+    "watchdog>=4.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+wows-advisor = "wows_advisor.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+wows_advisor = ["web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,31 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# No wiki page found; numbers only.
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PHSB018
+name: "Prins Maurits"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: api
+
+firepower:
+  main_caliber_mm: 380
+  shells: [AP, HE]
+  reload_s: 28.6
+  range_km: 18.9
+
+concealment:
+  surface_km: 16
+  air_km: 10
+
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 16 km by ships (base)"

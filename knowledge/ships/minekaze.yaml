@@ -1,0 +1,56 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Minekaze
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PJSD004
+name: "Minekaze"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 14
+  notes: "Belt 14 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP, HE]
+  he_pen_mm: 20
+  reload_s: 10.0
+  range_km: 8.9
+
+torpedoes:
+  range_km: 7
+  speed_kt: 57
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 6
+  air_km: 2.5
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Heavy torpedo damage, 6.0 km detectability."
+playstyle: "Stealth torp DD."
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+counters:
+  - "High torpedo detectability"
+  - "Low rate of fire: gunboat it"
+weaknesses:
+  - "High torp detectability"
+  - "Low rate of fire"

@@ -1,0 +1,40 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Hashidate
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSC037
+name: "Hashidate"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 10
+  deck_mm: 10
+  notes: "Belt 10 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [HE]
+  he_pen_mm: 20
+  reload_s: 4.8
+  range_km: 9.1
+
+concealment:
+  surface_km: 7.5
+  air_km: 5.8
+
+gimmick: "Low turning circle radius"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 7.5 km by ships (base)"
+weaknesses:
+  - "Short main battery firing range"

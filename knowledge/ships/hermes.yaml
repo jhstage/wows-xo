@@ -1,0 +1,41 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Hermes
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSA204
+name: "Hermes"
+class: CV
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 25
+  notes: "Belt 76 mm; ends overmatched by 229 mm+ guns"
+
+concealment:
+  surface_km: 11.7
+  air_km: 8.2
+
+consumables:
+  - name: fighter
+    duration_s: 600
+    notes: "Patrol Fighter: 4 charges, 600.0s action, 40.0s cooldown"
+
+gimmick: "Above average ship HP pool"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 11.7 km by ships (base)"
+weaknesses:
+  - "Level bombers with inaccurate, slow falling bombs"
+  - "Above average plane regeneration"
+  - "Below average plane speed"
+  - "Higher than average hull detect"

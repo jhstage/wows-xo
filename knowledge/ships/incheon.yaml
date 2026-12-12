@@ -1,0 +1,62 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Incheon
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSC710
+name: "Incheon"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 30
+  notes: "Belt 152 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 34
+  reload_s: 5.5
+  range_km: 16.1
+  notes: "Secondary range 7.3 km"
+
+torpedoes:
+  range_km: 13.5
+  speed_kt: 69
+  detect_km: 0.8
+  deep_water: false
+
+concealment:
+  surface_km: 13.8
+  air_km: 8
+
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30.0s action, 110.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 1
+    notes: "Torpedo Reload Booster: 2 charges, 1.0s action, 300.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 243 hp/s"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 13.5 km (69 kt, seen at 0.8 km)"
+  - "Spotted at 13.8 km by ships (base)"
+weaknesses:
+  - "Shooting accurately over over long ranges is challenging"

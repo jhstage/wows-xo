@@ -1,0 +1,332 @@
+# Frozen for the 8 Dec regression tests: the operation's learned timeline,
+# without the game's briefing text or replay names.
+scenario: BER_Shuffle_2_convoys_SP_2
+map: e15_Bermuda_Triangle_4
+name: Gathering Interdiction
+goal: Prevent the cultists from reaching the temple.
+runs: 2
+spawn:
+- 35
+- -32
+friendly: []
+enemies:
+- key: IDS_BER_BOT_25
+  ship_id: 4271813904
+  label: Riptide
+  runs: 5
+  spawn_s: 360
+  seen_s: 435
+  seen: NW 30 km
+  at:
+  - -650
+  - 333
+- key: IDS_BER_BOT_26
+  ship_id: 4290000144
+  label: Undertow
+  runs: 5
+  spawn_s: 362
+  seen_s: 376
+  seen: W 20 km
+  at:
+  - -631
+  - 208
+- key: IDS_BER_BOT_9
+  ship_id: 4271813904
+  label: Eyewall
+  runs: 6
+  spawn_s: 385
+  seen_s: 421
+  seen: E 25 km
+  at:
+  - 749
+  - -531
+- key: IDS_BER_BOT_10
+  ship_id: 4290000144
+  label: Rainband
+  runs: 6
+  spawn_s: 387
+  seen_s: 408
+  seen: E 26 km
+  at:
+  - 743
+  - -601
+- key: IDS_BER_BOT_1
+  ship_id: 4271813904
+  label: Hurricane
+  runs: 6
+  spawn_s: 388
+  seen_s: 421
+  seen: NE 34 km
+  at:
+  - 452
+  - 744
+- key: IDS_BER_BOT_2
+  ship_id: 4290000144
+  label: Cyclone
+  runs: 6
+  spawn_s: 390
+  seen_s: 429
+  seen: NE 34 km
+  at:
+  - 492
+  - 749
+- key: IDS_BER_BOT_17
+  ship_id: 4271813904
+  label: Rogue Wave
+  runs: 6
+  spawn_s: 426
+  seen_s: 455
+  seen: SE 24 km
+  at:
+  - -452
+  - -689
+- key: IDS_BER_BOT_21
+  ship_id: 4272895248
+  label: Typhoon
+  runs: 4
+  spawn_s: 426
+  seen_s: 437
+  seen: SE 24 km
+  at:
+  - -377
+  - -805
+- key: IDS_BER_BOT_18
+  ship_id: 4290000144
+  label: Cross Sea
+  runs: 6
+  spawn_s: 428
+  seen_s: 460
+  seen: SE 25 km
+  at:
+  - -472
+  - -717
+- key: IDS_BER_BOT_22
+  ship_id: 4270798096
+  label: Overwash
+  runs: 4
+  spawn_s: 428
+  seen_s: 470
+  seen: SE 23 km
+  at:
+  - -339
+  - -770
+- key: IDS_BER_BOT_23
+  ship_id: 4290000144
+  label: Deluge
+  runs: 4
+  spawn_s: 430
+  seen_s: 455
+  seen: SE 23 km
+  at:
+  - -371
+  - -800
+- key: IDS_BER_BOT_5
+  ship_id: 4272895248
+  label: Gale
+  runs: 5
+  spawn_s: 483
+  seen_s: 531
+  seen: N 23 km
+  at:
+  - 368
+  - 727
+- key: IDS_BER_BOT_6
+  ship_id: 4270798096
+  label: Thunderhead
+  runs: 5
+  spawn_s: 485
+  seen_s: 534
+  seen: N 23 km
+  at:
+  - 405
+  - 720
+- key: IDS_BER_BOT_7
+  ship_id: 4290000144
+  label: Downburst
+  runs: 5
+  spawn_s: 487
+  seen_s: 543
+  seen: N 19 km
+  at:
+  - 350
+  - 727
+- key: IDS_BER_BOT_13
+  ship_id: 4272895248
+  label: Swell
+  runs: 5
+  spawn_s: 494
+  seen_s: 417
+  seen: SE 27 km
+  at:
+  - 804
+  - -536
+- key: IDS_BER_BOT_14
+  ship_id: 4270798096
+  label: Billow
+  runs: 5
+  spawn_s: 496
+  seen_s: 423
+  seen: SE 28 km
+  at:
+  - 818
+  - -538
+- key: IDS_BER_BOT_15
+  ship_id: 4290000144
+  label: Breaker
+  runs: 5
+  spawn_s: 498
+  seen_s: 419
+  seen: SE 27 km
+  at:
+  - 818
+  - -519
+- key: IDS_BER_BOT_29
+  ship_id: 4272895248
+  label: Swirl
+  runs: 4
+  spawn_s: 503
+  seen_s: 420
+  seen: NW 25 km
+  at:
+  - -802
+  - -181
+- key: IDS_BER_BOT_30
+  ship_id: 4271813904
+  label: Whirlpool
+  runs: 4
+  spawn_s: 505
+  seen_s: 435
+  seen: NW 24 km
+  at:
+  - -805
+  - -183
+- key: IDS_BER_BOT_31
+  ship_id: 4271813904
+  label: Maelstrom
+  runs: 4
+  spawn_s: 507
+  seen_s: 436
+  seen: NW 25 km
+  at:
+  - -805
+  - -209
+- key: IDS_BER_BOT_11
+  ship_id: 4272895248
+  label: Storm Front
+  runs: 4
+  spawn_s: 544
+  seen_s: 556
+  seen: E 26 km
+  at:
+  - 779
+  - -499
+- key: IDS_BER_BOT_12
+  ship_id: 4290000144
+  label: Rockslide
+  runs: 4
+  spawn_s: 546
+  seen_s: 574
+  seen: E 27 km
+  at:
+  - 775
+  - -490
+- key: IDS_BER_BOT_3
+  ship_id: 4267586832
+  label: Tempest
+  runs: 4
+  spawn_s: 550
+  seen_s: 591
+  seen: NE 34 km
+  at:
+  - 337
+  - 759
+- key: IDS_BER_BOT_27
+  ship_id: 4271813904
+  label: Backwash
+  runs: 3
+  spawn_s: 551
+  seen_s: 646
+  seen: NW 27 km
+  at:
+  - -670
+  - 448
+- key: IDS_BER_BOT_4
+  ship_id: 4290000144
+  label: Squall
+  runs: 4
+  spawn_s: 552
+  seen_s: 590
+  seen: NE 34 km
+  at:
+  - 340
+  - 788
+- key: IDS_BER_BOT_28
+  ship_id: 4290000144
+  label: Current
+  runs: 3
+  spawn_s: 553
+  seen_s: 635
+  seen: NW 30 km
+  at:
+  - -704
+  - 508
+- key: IDS_BER_BOT_24
+  ship_id: 4290000144
+  label: Flood Tide
+  runs: 2
+  spawn_s: 583
+  seen_s: 610
+  seen: SE 24 km
+  at:
+  - -149
+  - -814
+- key: IDS_BER_BOT_19
+  ship_id: 4267586832
+  label: Spindrift
+  runs: 4
+  spawn_s: 604
+  seen_s: 633
+  seen: SE 23 km
+  at:
+  - -302
+  - -797
+- key: IDS_BER_BOT_20
+  ship_id: 4290000144
+  label: Sea Foam
+  runs: 4
+  spawn_s: 606
+  seen_s: 610
+  seen: SE 26 km
+  at:
+  - -328
+  - -845
+- key: IDS_BER_BOT_32
+  ship_id: 4290000144
+  label: Vortex
+  runs: 3
+  spawn_s: 616
+  seen_s: 513
+  seen: NW 26 km
+  at:
+  - -818
+  - -129
+- key: IDS_BER_BOT_16
+  ship_id: 4290000144
+  label: Whitecap
+  runs: 3
+  spawn_s: 649
+  seen_s: 587
+  seen: SE 28 km
+  at:
+  - 811
+  - -472
+- key: IDS_BER_BOT_8
+  ship_id: 4290000144
+  label: Lightning
+  runs: 3
+  spawn_s: 656
+  seen_s: 623
+  seen: N 23 km
+  at:
+  - 227
+  - 773

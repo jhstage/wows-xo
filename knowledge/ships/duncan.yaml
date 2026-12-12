@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Duncan
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB209
+name: "Duncan"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 32
+  notes: "Belt 32 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 419
+  shells: [AP, HE]
+  he_pen_mm: 70
+  reload_s: 30.0
+  range_km: 19.7
+  notes: "Secondary range 7 km"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 67
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 14.9
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 100.0s cooldown, 1338 hp/s"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "Access to Specialized Repair Teams consumable"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 10 km (67 kt, seen at 1.7 km)"
+  - "Spotted at 14.9 km by ships (base)"
+weaknesses:
+  - "Thin, easily overmatched bow and stern plating"
+  - "Large turning radius with an average rudder shift"

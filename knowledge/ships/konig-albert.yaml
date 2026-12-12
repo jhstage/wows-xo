@@ -1,0 +1,48 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:K%C3%B6nig_Albert
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSB503
+name: "König Albert"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 30
+  notes: "Belt 350 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 76
+  reload_s: 30.0
+  range_km: 11.9
+  notes: "Secondary range 4 km"
+
+concealment:
+  surface_km: 11.2
+  air_km: 7.9
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 206.5 hp/s"
+
+gimmick: "Large HP pool with a dependable belt armor scheme"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 11.2 km by ships (base)"
+weaknesses:
+  - "Mediocre reload speed"
+  - "Slow turret traverse"
+  - "Short main armament range"

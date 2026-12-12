@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Dalian
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSC509
+name: "Dalian"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 100 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 130
+  shells: [AP, HE]
+  he_pen_mm: 22
+  reload_s: 4.5
+  range_km: 14.1
+
+torpedoes:
+  range_km: 10
+  speed_kt: 60
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 11
+  air_km: 7.4
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 137 hp/s"
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 4 charges, 30.0s action, 110.0s cooldown"
+
+gimmick: "High damage per minute"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 10 km (60 kt, seen at 1.2 km)"
+  - "Spotted at 11 km by ships (base)"
+weaknesses:
+  - "Low survivability"
+  - "Main battery shells have low armor penetration capabilities"
+  - "Short firing range"

@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Solomon_Islands.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 01_solomon_islands
+map_id: 1
+name: "Solomon Islands"
+size_km: 30
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 13.2
+  cover_pct: 32.7
+  open_pct: 18.2
+  farthest_km: 11.2
+  regions:
+    NW: {land_pct: 2.0, cover_pct: 29.3, open_pct: 15.7, farthest_km: 7.0}
+    N: {land_pct: 12.3, cover_pct: 37.3, open_pct: 1.2, farthest_km: 5.5}
+    NE: {land_pct: 30.3, cover_pct: 54.4, open_pct: 0.0, farthest_km: 4.4}
+    W: {land_pct: 11.6, cover_pct: 19.4, open_pct: 29.1, farthest_km: 8.4}
+    C: {land_pct: 47.4, cover_pct: 83.3, open_pct: 0.0, farthest_km: 3.9}
+    E: {land_pct: 2.7, cover_pct: 20.6, open_pct: 10.4, farthest_km: 6.1}
+    SW: {land_pct: 6.4, cover_pct: 13.7, open_pct: 54.0, farthest_km: 11.2}
+    S: {land_pct: 4.0, cover_pct: 31.7, open_pct: 22.6, farthest_km: 8.9}
+    SE: {land_pct: 2.7, cover_pct: 32.9, open_pct: 17.8, farthest_km: 8.3}

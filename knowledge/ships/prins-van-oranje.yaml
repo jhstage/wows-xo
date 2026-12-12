@@ -1,0 +1,53 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Prins_van%C2%A0Oranje
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PHSC710
+name: "Prins van Oranje"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 40
+  deck_mm: 30
+  notes: "Belt 225 mm; ends overmatched by 572 mm+ guns"
+
+firepower:
+  main_caliber_mm: 234
+  shells: [AP, HE]
+  he_pen_mm: 39
+  reload_s: 15.8
+  range_km: 18.1
+  notes: "Secondary range 7.3 km"
+
+concealment:
+  surface_km: 13.3
+  air_km: 9.7
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: dfaa
+    duration_s: 40
+    notes: "Defensive AA Fire: 3 charges, 40.0s action, 80.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 259.5 hp/s"
+
+gimmick: "High level of armor protection"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 13.3 km by ships (base)"
+weaknesses:
+  - "Long rudder-shift time"
+  - "Long Airstrike preparation time"

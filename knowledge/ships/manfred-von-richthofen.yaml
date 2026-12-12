@@ -1,0 +1,39 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Manfred_von_Richthofen
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSA110
+name: "Manfred von Richthofen"
+class: CV
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 50
+  notes: "Belt 145 mm; ends overmatched by 272 mm+ guns"
+
+concealment:
+  surface_km: 13.6
+  air_km: 10
+
+consumables:
+  - name: fighter
+    duration_s: 600
+    notes: "Patrol Fighter: 4 charges, 600.0s action, 40.0s cooldown"
+
+gimmick: "Evasive Maneuvers consumable available on dive bomb and torpedo planes"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 13.6 km by ships (base)"
+weaknesses:
+  - "AP only rockets and dive bombs"
+  - "Planes have a small HP pool"

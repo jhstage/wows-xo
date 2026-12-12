@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Tonijn
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PHSS710
+name: "Tonijn"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 16
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+torpedoes:
+  range_km: 12
+  speed_kt: 85
+  detect_km: 2.3
+  deep_water: false
+
+concealment:
+  surface_km: 5.8
+  air_km: 2.1
+
+consumables:
+  - name: other
+    range_km: 8
+    duration_s: 1
+    notes: "Hydrophone: 8km, 1.0s action, 80.0s cooldown"
+  - name: other
+    range_km: 9
+    duration_s: 60
+    notes: "Submarine Surveillance: 9km, 60.0s action, 330.0s preparation, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Enhanced Rudder Gears: 2 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "Airstrike armament available"
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 12 km (85 kt, seen at 2.3 km)"
+  - "Spotted at 5.8 km by ships (base)"
+weaknesses:
+  - "Each torpedo deals low damage"
+  - "Slow torpedo tube reload"

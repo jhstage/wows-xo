@@ -1,0 +1,23 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Raider's_Bay.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 57_RioDeJaneiro
+map_id: 37
+name: "Raider's Bay"
+size_km: 42  # from the space.settings bounds, less their 2-chunk border
+notes: []
+terrain:
+  land_pct: 22.1
+  cover_pct: 52.8
+  open_pct: 11.4
+  farthest_km: 9.0
+  regions:
+    NW: {land_pct: 14.3, cover_pct: 53.0, open_pct: 13.6, farthest_km: 9.0}
+    N: {land_pct: 6.6, cover_pct: 35.2, open_pct: 16.2, farthest_km: 7.5}
+    NE: {land_pct: 64.0, cover_pct: 88.9, open_pct: 0.0, farthest_km: 3.1}
+    W: {land_pct: 5.1, cover_pct: 37.7, open_pct: 13.1, farthest_km: 8.2}
+    C: {land_pct: 43.8, cover_pct: 93.8, open_pct: 0.0, farthest_km: 3.3}
+    E: {land_pct: 2.2, cover_pct: 26.3, open_pct: 21.4, farthest_km: 8.9}
+    SW: {land_pct: 47.0, cover_pct: 85.1, open_pct: 0.0, farthest_km: 3.6}
+    S: {land_pct: 4.0, cover_pct: 29.4, open_pct: 20.6, farthest_km: 8.8}
+    SE: {land_pct: 11.8, cover_pct: 81.1, open_pct: 0.0, farthest_km: 4.4}

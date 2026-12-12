@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Provorny
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSD718
+name: "Provorny"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 25
+  notes: "Belt 25 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 150
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 4.8
+  range_km: 11.6
+
+torpedoes:
+  range_km: 10
+  speed_kt: 60
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 7.9
+  air_km: 4
+
+consumables:
+  - name: heal
+    duration_s: 10
+    notes: "Repair Party: 2 charges, 10.0s action, 80.0s cooldown, 196 hp/s"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Large HP Pool"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10 km (60 kt, seen at 1.2 km)"
+  - "Spotted at 7.9 km by ships (base)"
+weaknesses:
+  - "High Detectability"
+  - "Smoke Generator consumable unavailable"
+  - "High rudder shift time"

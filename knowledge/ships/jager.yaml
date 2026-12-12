@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:J%C3%A4ger
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD519
+name: "Jäger"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 150
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 4.3
+  range_km: 9.5
+
+torpedoes:
+  range_km: 12
+  speed_kt: 86
+  detect_km: 1.8
+  deep_water: false
+
+concealment:
+  surface_km: 6.7
+  air_km: 3.5
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 14
+    notes: "Repair Party: 3 charges, 14.0s action, 80.0s cooldown, 159 hp/s"
+
+gimmick: "High speed, long-range torpedoes"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (86 kt, seen at 1.8 km)"
+  - "Spotted at 6.7 km by ships (base)"
+weaknesses:
+  - "Each torpedo deals low damage"
+  - "Smoke generator consumable unavailable"
+  - "Low main battery damage per minute"

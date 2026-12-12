@@ -1,0 +1,41 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Diana_Lima
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSC010
+name: "Diana Lima"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 6
+  notes: "Belt 9 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [HE]
+  he_pen_mm: 25
+  reload_s: 6.9
+  range_km: 11.8
+  notes: "Secondary range 3.2 km"
+
+concealment:
+  surface_km: 10.5
+  air_km: 4.4
+
+gimmick: "Pro 1: Large HP pool"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 10.5 km by ships (base)"
+weaknesses:
+  - "Con 1: Low speed"

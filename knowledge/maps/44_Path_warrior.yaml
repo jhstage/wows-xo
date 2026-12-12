@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Warrior's_Path.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 44_Path_warrior
+map_id: 26
+name: "Warrior's Path"
+size_km: 48
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 4.2
+  cover_pct: 17.1
+  open_pct: 64.2
+  farthest_km: 23.8
+  regions:
+    NW: {land_pct: 0.4, cover_pct: 5.6, open_pct: 76.5, farthest_km: 18.7}
+    N: {land_pct: 0.0, cover_pct: 3.5, open_pct: 79.1, farthest_km: 18.7}
+    NE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 97.2, farthest_km: 23.5}
+    W: {land_pct: 6.2, cover_pct: 43.6, open_pct: 24.1, farthest_km: 9.6}
+    C: {land_pct: 17.5, cover_pct: 71.2, open_pct: 0.0, farthest_km: 4.9}
+    E: {land_pct: 13.4, cover_pct: 38.7, open_pct: 16.8, farthest_km: 7.8}
+    SW: {land_pct: 0.0, cover_pct: 4.2, open_pct: 78.7, farthest_km: 19.3}
+    S: {land_pct: 0.0, cover_pct: 2.0, open_pct: 86.0, farthest_km: 20.0}
+    SE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 97.9, farthest_km: 23.8}

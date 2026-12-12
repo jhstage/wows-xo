@@ -1,0 +1,54 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Z-57
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSD111
+name: "Z-57"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+firepower:
+  main_caliber_mm: 128
+  shells: [AP, HE]
+  he_pen_mm: 32
+  reload_s: 4.6
+  range_km: 12.8
+
+torpedoes:
+  range_km: 12
+  speed_kt: 69
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 7.5
+  air_km: 3.7
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 120
+    notes: "Hydroacoustic Search: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Pro 1"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (69 kt, seen at 1.4 km)"
+  - "Spotted at 7.5 km by ships (base)"
+weaknesses:
+  - "Con 1"
+  - "Con 2"

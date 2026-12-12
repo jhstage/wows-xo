@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:L%C3%BCshun_B
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSD910
+name: "Lüshun B"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 130
+  shells: [AP, HE]
+  he_pen_mm: 22
+  reload_s: 1.7
+  range_km: 12.8
+
+torpedoes:
+  range_km: 11
+  speed_kt: 65
+  detect_km: 0.8
+  deep_water: false
+
+concealment:
+  surface_km: 7.2
+  air_km: 3.5
+
+consumables:
+  - name: heal
+    duration_s: 60
+    notes: "Repair Party: 3 charges, 60.0s action, 120.0s cooldown, 102.5 hp/s"
+  - name: hydro
+    duration_s: 110
+    notes: "Hydroacoustic Search: 3 charges, 110.0s action, 120.0s cooldown"
+
+gimmick: "Four fast-firing 130 mm guns provide some of the highest sustained damage"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 11 km (65 kt, seen at 0.8 km)"
+  - "Spotted at 7.2 km by ships (base)"
+weaknesses:
+  - "No Smoke Generator"
+  - "No Engine Boost"

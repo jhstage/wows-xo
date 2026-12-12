@@ -1,0 +1,69 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Ibuki
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSC012
+name: "Ibuki"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 32
+  notes: "Belt 100 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 34
+  reload_s: 13.0
+  range_km: 16.5
+  notes: "Secondary range 7 km"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 67
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 12.2
+  air_km: 7.2
+
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+  - name: other
+    duration_s: 20
+    notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 175.5 hp/s"
+
+gimmick: "High firing accuracy of the main battery"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10 km (67 kt, seen at 1.7 km)"
+  - "Spotted at 12.2 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Limited torpedo launch angles"

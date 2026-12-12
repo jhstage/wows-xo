@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Z-46
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSD109
+name: "Z-46"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 128
+  shells: [AP, HE]
+  he_pen_mm: 32
+  reload_s: 4.0
+  range_km: 11
+
+torpedoes:
+  range_km: 10
+  speed_kt: 67
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 7.3
+  air_km: 3.5
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+
+gimmick: "HE shells have high armor penetration capability"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10 km (67 kt, seen at 1.4 km)"
+  - "Spotted at 7.3 km by ships (base)"
+weaknesses:
+  - "Low HE shell damage"
+  - "Low torpedo damage"

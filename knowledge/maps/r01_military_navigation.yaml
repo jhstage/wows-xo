@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Riposte.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: r01_military_navigation
+map_id: 39
+name: "Riposte"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 2.2
+  cover_pct: 16.3
+  open_pct: 66.0
+  farthest_km: 21.5
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 94.3, farthest_km: 21.2}
+    N: {land_pct: 4.1, cover_pct: 32.1, open_pct: 25.7, farthest_km: 10.1}
+    NE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 99.0, farthest_km: 21.5}
+    W: {land_pct: 0.3, cover_pct: 4.7, open_pct: 72.6, farthest_km: 16.8}
+    C: {land_pct: 11.0, cover_pct: 81.1, open_pct: 0.0, farthest_km: 3.6}
+    E: {land_pct: 0.5, cover_pct: 5.2, open_pct: 71.8, farthest_km: 16.9}
+    SW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 99.1, farthest_km: 21.5}
+    S: {land_pct: 4.1, cover_pct: 32.8, open_pct: 25.6, farthest_km: 9.9}
+    SE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 93.5, farthest_km: 21.2}

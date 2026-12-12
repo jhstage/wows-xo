@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Almirante_Cochrane
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSC106
+name: "Almirante Cochrane"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 25
+  notes: "Belt 70 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP]
+  reload_s: 7.4
+  range_km: 14.5
+  notes: "Secondary range 5.6 km"
+
+torpedoes:
+  range_km: 8
+  speed_kt: 61
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 9.9
+  air_km: 6.1
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 4 charges, 20.0s action, 180.0s cooldown, 334.8 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 4 charges, 100.0s action, 180.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 4 charges, 60.0s action, 180.0s cooldown"
+
+gimmick: "Combat instruction: AllConsumableReloadTime ×0.25"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (61 kt, seen at 1.3 km)"
+  - "Spotted at 9.9 km by ships (base)"
+weaknesses:
+  - "Weak armor"
+  - "High consumable cooldown time"
+  - "Only AP shells are available"

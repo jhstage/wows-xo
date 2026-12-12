@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Jervis
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSD107
+name: "Jervis"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP, HE]
+  he_pen_mm: 20
+  reload_s: 5.0
+  range_km: 12.1
+
+torpedoes:
+  range_km: 7
+  speed_kt: 59
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 7.1
+  air_km: 3
+
+consumables:
+  - name: smoke
+    duration_s: 10
+    notes: "Short-Burst Smoke Generator: 6 charges, 10.0s action, 70.0s cooldown"
+  - name: hydro
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 charges, 180.0s action, 120.0s cooldown"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 7 km (59 kt, seen at 1.2 km)"
+  - "Spotted at 7.1 km by ships (base)"
+weaknesses:
+  - "Low Speed"
+  - "Shooting accurately over long ranges is challenging"
+  - "Engine Boost consumable unavailable"

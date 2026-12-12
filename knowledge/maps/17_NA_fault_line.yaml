@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Fault_Line.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 17_NA_fault_line
+map_id: 10
+name: "Fault Line"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 8.1
+  cover_pct: 30.6
+  open_pct: 35.1
+  farthest_km: 17.9
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 4.8, open_pct: 72.8, farthest_km: 17.9}
+    N: {land_pct: 2.7, cover_pct: 19.6, open_pct: 28.9, farthest_km: 9.6}
+    NE: {land_pct: 5.3, cover_pct: 24.5, open_pct: 26.9, farthest_km: 11.1}
+    W: {land_pct: 12.5, cover_pct: 51.5, open_pct: 15.8, farthest_km: 8.0}
+    C: {land_pct: 14.6, cover_pct: 72.4, open_pct: 0.0, farthest_km: 3.8}
+    E: {land_pct: 30.3, cover_pct: 81.7, open_pct: 0.0, farthest_km: 3.9}
+    SW: {land_pct: 1.2, cover_pct: 7.9, open_pct: 66.0, farthest_km: 16.6}
+    S: {land_pct: 4.5, cover_pct: 29.2, open_pct: 22.2, farthest_km: 9.5}
+    SE: {land_pct: 1.7, cover_pct: 7.4, open_pct: 64.3, farthest_km: 16.4}

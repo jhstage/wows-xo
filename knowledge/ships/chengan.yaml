@@ -1,0 +1,41 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Chengan
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSC101
+name: "Chengan"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 10
+  notes: "Belt 13 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [HE]
+  he_pen_mm: 21
+  reload_s: 5.5
+  range_km: 8.5
+
+concealment:
+  surface_km: 5.9
+  air_km: 6.4
+
+gimmick: "Small target for the tier"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 5.9 km by ships (base)"
+weaknesses:
+  - "Low Health pool for the tier"
+  - "Low main battery range for the tier"

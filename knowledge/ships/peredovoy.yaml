@@ -1,0 +1,38 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Peredovoy
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSD710
+name: "Peredovoy"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+firepower:
+  main_caliber_mm: 130
+  shells: [AP, HE]
+  reload_s: 5.3
+  range_km: 12.9
+
+torpedoes:
+  range_km: 6
+  speed_kt: 75
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 7.6
+  air_km: 3.3
+
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (75 kt, seen at 1.6 km)"
+  - "Spotted at 7.6 km by ships (base)"

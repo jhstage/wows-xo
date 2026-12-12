@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Shinonome
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSD706
+name: "Shinonome"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 9.0
+  range_km: 9
+
+torpedoes:
+  range_km: 8
+  speed_kt: 63
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 6.8
+  air_km: 3
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Powerful torpedo armament"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (63 kt, seen at 1.6 km)"
+  - "Spotted at 6.8 km by ships (base)"
+weaknesses:
+  - "Low speed"
+  - "Weak AA suite"

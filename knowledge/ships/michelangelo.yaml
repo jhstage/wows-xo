@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Michelangelo
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISC519
+name: "Michelangelo"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 40
+  notes: "Belt 100 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 320
+  shells: [AP, SAP]
+  sap_pen_mm: 82.7
+  reload_s: 24.0
+  range_km: 17
+  notes: "Secondary range 7 km"
+
+torpedoes:
+  range_km: 8
+  speed_kt: 72
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 13.5
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 330.5 hp/s"
+  - name: smoke
+    duration_s: 40
+    notes: "{ Exhaust Smoke Generator: 2 charges, 40.0s action, 150.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+
+gimmick: "Access to the Exhaust Smoke Generator"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (72 kt, seen at 1.7 km)"
+  - "Spotted at 13.5 km by ships (base)"
+weaknesses:
+  - "Low speed"
+  - "Low main battery firing rate"
+  - "Limited main battery firing angles"

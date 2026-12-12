@@ -1,0 +1,230 @@
+# Frozen for the 8 Dec regression tests: the operation's learned timeline,
+# without the game's briefing text or replay names.
+scenario: PCVO011_OP_10_s10_USS_CL_HIGH_LVL
+map: s10_USS_CL
+name: Operation Cherry Blossom
+goal: Defend the marine regiments that have just disembarked. Locate and destroy enemy
+  aerodromes.
+runs: 1
+spawn:
+- -74
+- -365
+friendly:
+- key: IDS_OP_10_09_GAMBLE
+  ship_id: 4291049456
+  label: Papa
+- key: IDS_OP_10_10_BREEZE
+  ship_id: 4291049456
+  label: Victor
+- key: IDS_OP_10_06_ESS
+  ship_id: 4179605488
+  label: Bunker Hill
+  ship: Midway
+  cls: CV
+  tier: 10
+- key: IDS_OP_10_05_LEX
+  ship_id: 4181702640
+  label: Saratoga
+  ship: Lexington
+  cls: CV
+  tier: 8
+- key: IDS_OP_10_07_FLETCHER
+  ship_id: 4272830448
+  label: Bullard
+  ship: Fletcher
+  cls: DD
+  tier: 9
+- key: IDS_OP_10_08_FLETCHER
+  ship_id: 4272830448
+  label: Kidd
+  ship: Fletcher
+  cls: DD
+  tier: 9
+enemies:
+- key: IDS_OP_10_EN_0101
+  ship_id: 4065212112
+  label: Demo
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 0
+  seen_s: 81
+  seen: N 6 km
+  at:
+  - -24
+  - -166
+- key: IDS_OP_10_EN_0102
+  ship_id: 4065212112
+  label: Doba
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 0
+  seen_s: 79
+  seen: N 6 km
+  at:
+  - -44
+  - -164
+- key: IDS_OP_10_EN_0103
+  ship_id: 4074649296
+  label: Dosu
+  ship: Harugumo
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 0
+  seen_s: 87
+  seen: N 8 km
+  at:
+  - 26
+  - -104
+- key: IDS_OP_10_EN_0104
+  ship_id: 4074649296
+  label: Dako
+  ship: Harugumo
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 0
+  seen_s: 86
+  seen: N 8 km
+  at:
+  - 7
+  - -114
+- key: IDS_ART_KMLC_CRUISER
+  ship_id: 3540956880
+  label: Hyaena
+  ship: Chikuma II
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 132
+  seen_s: 314
+  seen: N 29 km
+  at:
+  - 228
+  - 545
+- key: IDS_OP_10_EN_0110
+  ship_id: 3749623504
+  label: Miji
+  ship: Yoshino
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 132
+  seen_s: 152
+  seen: NE 24 km
+  at:
+  - 539
+  - 147
+- key: IDS_OP_10_EN_0111
+  ship_id: 4259231440
+  label: Mita
+  ship: Zaō
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 132
+  seen_s: 150
+  seen: NE 21 km
+  at:
+  - 527
+  - 2
+- key: IDS_OP_10_EN_0118
+  ship_id: 3760076496
+  label: Fuju
+  ship: Hayate
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 182
+  seen_s: 295
+  seen: NE 27 km
+  at:
+  - 607
+  - 239
+- key: IDS_OP_10_EN_0119
+  ship_id: 4075697872
+  label: Fujo
+  ship: Yūgumo
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 183
+  seen_s: 334
+  seen: NE 27 km
+  at:
+  - 600
+  - 235
+- key: IDS_OP_10_EN_0112
+  ship_id: 4074649296
+  label: Fuwa
+  ship: Harugumo
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 186
+  seen_s: 283
+  seen: NE 20 km
+  at:
+  - 435
+  - 57
+- key: IDS_OP_10_EN_0113
+  ship_id: 4065212112
+  label: Futa
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 187
+  seen_s: 275
+  seen: NE 21 km
+  at:
+  - 444
+  - 101
+- key: IDS_OP_10_EN_0114
+  ship_id: 3760109264
+  label: Fusa
+  ship: Azuma
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 188
+  seen_s: 209
+  seen: N 18 km
+  at:
+  - 99
+  - 206
+- key: IDS_OP_10_EN_0115
+  ship_id: 4282300112
+  label: Furo
+  ship: Ibuki
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 189
+  seen_s: 203
+  seen: N 21 km
+  at:
+  - -52
+  - 334
+- key: IDS_OP_10_EN_0122
+  ship_id: 4075697872
+  label: Fugi
+  ship: Yūgumo
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 350
+  seen_s: null
+- key: IDS_OP_10_EN_0123
+  ship_id: 4282267344
+  label: Fuda
+  ship: Shimakaze
+  cls: DD
+  tier: 10
+  runs: 1
+  spawn_s: 350
+  seen_s: null

@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Shards.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 23_Shards
+map_id: 15
+name: "Shards"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 9.3
+  cover_pct: 32.6
+  open_pct: 28.6
+  farthest_km: 14.0
+  regions:
+    NW: {land_pct: 5.2, cover_pct: 13.9, open_pct: 54.7, farthest_km: 12.7}
+    N: {land_pct: 5.2, cover_pct: 29.3, open_pct: 25.1, farthest_km: 9.8}
+    NE: {land_pct: 23.1, cover_pct: 71.2, open_pct: 2.6, farthest_km: 6.8}
+    W: {land_pct: 4.4, cover_pct: 26.2, open_pct: 29.2, farthest_km: 12.4}
+    C: {land_pct: 10.9, cover_pct: 49.2, open_pct: 0.0, farthest_km: 5.0}
+    E: {land_pct: 4.0, cover_pct: 19.3, open_pct: 46.1, farthest_km: 14.0}
+    SW: {land_pct: 22.4, cover_pct: 55.2, open_pct: 3.2, farthest_km: 6.2}
+    S: {land_pct: 5.3, cover_pct: 29.1, open_pct: 23.0, farthest_km: 9.6}
+    SE: {land_pct: 3.3, cover_pct: 12.8, open_pct: 61.0, farthest_km: 14.0}

@@ -1,0 +1,67 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Santander
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSC109
+name: "Santander"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 27
+  notes: "Belt 102 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP]
+  reload_s: 6.2
+  range_km: 15.2
+
+torpedoes:
+  range_km: 10.5
+  speed_kt: 66
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 12.7
+  air_km: 8.5
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 4 charges, 20.0s action, 180.0s cooldown, 482.4 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 4 charges, 100.0s action, 180.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 180.0s cooldown"
+  - name: radar
+    range_km: 9
+    duration_s: 25
+    notes: "Surveillance Radar: 9km, 3 charges, 25.0s action, 180.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Combat instruction: AllConsumableReloadTime ×0.2"
+threat:
+  DD: 3
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 10.5 km (66 kt, seen at 1.3 km)"
+  - "Spotted at 12.7 km by ships (base)"
+weaknesses:
+  - "Weak armor"
+  - "High consumable cooldown time"
+  - "Only AP shells are available"

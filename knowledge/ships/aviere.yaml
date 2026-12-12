@@ -1,0 +1,58 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Aviere
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PISD106
+name: "Aviere"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [HE, SAP]
+  he_pen_mm: 20
+  sap_pen_mm: 34
+  reload_s: 7.1
+  range_km: 6.9
+
+torpedoes:
+  range_km: 8
+  speed_kt: 56
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 7.1
+  air_km: 2.9
+
+consumables:
+  - name: smoke
+    duration_s: 25
+    notes: "Exhaust Smoke Generator: 3 charges, 25.0s action, 90.0s cooldown"
+  - name: engine_boost
+    duration_s: 20
+    notes: "Engine Boost: 4 charges, 20.0s action, 160.0s cooldown"
+
+gimmick: "HE and SAP shells (no AP); exhaust smoke; Engine Boost."
+playstyle: "Fast SAP gunboat with exhaust smoke."
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+counters:
+  - "High detectability (7.1 km)"
+  - "Long reload (7.1 s)"
+  - "Only 6.9 km gun range"
+weaknesses:
+  - "High detectability"
+  - "No AP"

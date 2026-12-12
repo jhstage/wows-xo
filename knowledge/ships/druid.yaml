@@ -1,0 +1,54 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Druid
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSD510
+name: "Druid"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP]
+  reload_s: 1.9
+  range_km: 12.1
+
+concealment:
+  surface_km: 8.2
+  air_km: 4.1
+
+consumables:
+  - name: smoke
+    duration_s: 10
+    notes: "Smoke Generator: 6 charges, 10.0s action, 70.0s cooldown"
+  - name: hydro
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 charges, 180.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 10
+    notes: "Repair Party: 2 charges, 10.0s action, 80.0s cooldown, 253 hp/s"
+
+gimmick: "Large HP pool"
+threat:
+  DD: 2
+  CA: 1
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 8.2 km by ships (base)"
+weaknesses:
+  - "Only AP shells available"
+  - "No torpedo armament"
+  - "Engine Boost unavailable"
+  - "High detectability"

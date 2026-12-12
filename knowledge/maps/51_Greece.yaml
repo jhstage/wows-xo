@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Greece.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 51_Greece
+map_id: 31
+name: "Greece"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 5.1
+  cover_pct: 28.9
+  open_pct: 33.1
+  farthest_km: 13.4
+  regions:
+    NW: {land_pct: 1.2, cover_pct: 13.6, open_pct: 45.3, farthest_km: 10.9}
+    N: {land_pct: 0.1, cover_pct: 4.3, open_pct: 64.7, farthest_km: 13.4}
+    NE: {land_pct: 4.2, cover_pct: 22.8, open_pct: 29.1, farthest_km: 10.7}
+    W: {land_pct: 11.0, cover_pct: 54.5, open_pct: 2.3, farthest_km: 6.2}
+    C: {land_pct: 12.9, cover_pct: 67.1, open_pct: 0.0, farthest_km: 4.9}
+    E: {land_pct: 10.5, cover_pct: 67.9, open_pct: 0.0, farthest_km: 4.0}
+    SW: {land_pct: 1.1, cover_pct: 11.5, open_pct: 42.8, farthest_km: 9.5}
+    S: {land_pct: 0.0, cover_pct: 3.3, open_pct: 72.8, farthest_km: 13.4}
+    SE: {land_pct: 4.6, cover_pct: 27.0, open_pct: 29.5, farthest_km: 12.2}

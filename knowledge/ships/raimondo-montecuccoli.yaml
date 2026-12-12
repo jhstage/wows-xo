@@ -1,0 +1,65 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Raimondo_Montecuccoli
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PISC105
+name: "Raimondo Montecuccoli"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 13
+  deck_mm: 16
+  notes: "Belt 60 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, SAP]
+  sap_pen_mm: 42.3
+  reload_s: 12.8
+  range_km: 14.9
+  notes: "Secondary range 4.3 km"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 51
+  detect_km: 1
+  deep_water: false
+
+concealment:
+  surface_km: 11.3
+  air_km: 6.1
+
+consumables:
+  - name: smoke
+    duration_s: 25
+    notes: "Exhaust Smoke Generator: 2 charges, 25.0s action, 180.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+  - name: other
+    duration_s: 20
+    notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
+
+gimmick: "SAP shells (42 mm pen) and AP, no HE; exhaust smoke; 12.8 s reload."
+playstyle: "Fast SAP sniper; uses exhaust smoke to disengage."
+threat:
+  DD: 2
+  CA: 3
+  BB: 1
+  SS: 2
+counters:
+  - "Slow reload: push between salvos"
+  - "No hydro, so smoke-DD torps aren't seen early"
+  - "AP into the 60 mm belt"
+weaknesses:
+  - "Low rate of fire"
+  - "No hydro"

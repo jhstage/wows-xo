@@ -1,0 +1,50 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Hood
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB507
+name: "Hood"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 26
+  deck_mm: 51
+  notes: "Belt 178 mm; ends overmatched by 372 mm+ guns"
+
+firepower:
+  main_caliber_mm: 381
+  shells: [AP, HE]
+  he_pen_mm: 64
+  reload_s: 30.0
+  range_km: 18.6
+  notes: "Secondary range 5.6 km"
+
+concealment:
+  surface_km: 15.7
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 338.5 hp/s"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "AP shells have reduced chances of ricocheting"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 15.7 km by ships (base)"
+weaknesses:
+  - "Weak Armor protection"
+  - "Low damage per minute "

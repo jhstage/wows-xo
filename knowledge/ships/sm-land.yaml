@@ -1,0 +1,62 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Sm%C3%A5land
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD610
+name: "Småland"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP, HE]
+  he_pen_mm: 20
+  reload_s: 1.7
+  range_km: 11.4
+
+torpedoes:
+  range_km: 12
+  speed_kt: 76
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 7.6
+  air_km: 3.5
+
+consumables:
+  - name: engine_boost
+    duration_s: 60
+    notes: "Engine Boost: 4 charges, 60.0s action, 100.0s cooldown"
+  - name: heal
+    duration_s: 14
+    notes: "Repair Party: 3 charges, 14.0s action, 80.0s cooldown, 192 hp/s"
+  - name: radar
+    range_km: 7.5
+    duration_s: 20
+    notes: "Surveillance Radar: 7.5km, 3 charges, 20.0s action, 120.0s cooldown"
+
+gimmick: "High main battery damage per minute"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 7.5 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 12 km (76 kt, seen at 1.6 km)"
+  - "Spotted at 7.6 km by ships (base)"
+weaknesses:
+  - "Low torpedo damage"
+  - "Smoke Generator consumable unavailable"

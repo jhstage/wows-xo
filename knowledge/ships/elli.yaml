@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Elli
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSC506
+name: "Elli"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 25
+  notes: "Belt 70 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 8.0
+  range_km: 16.5
+  notes: "Secondary range 5 km"
+
+torpedoes:
+  range_km: 6
+  speed_kt: 72
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 11.7
+  air_km: 6.7
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 148.5 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "High Speed torpedoes"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (72 kt, seen at 1.6 km)"
+  - "Spotted at 11.7 km by ships (base)"
+weaknesses:
+  - "Short Range torpedoes"
+  - "Depth Charges only"
+  - "Low torpedo damage"

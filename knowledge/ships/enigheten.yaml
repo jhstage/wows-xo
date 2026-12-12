@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Enigheten
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSB018
+name: "Enigheten"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 40
+  notes: "Belt 220 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 381
+  shells: [AP, HE]
+  he_pen_mm: 64
+  reload_s: 26.1
+  range_km: 19.9
+  notes: "Secondary range 6.6 km"
+
+torpedoes:
+  range_km: 12
+  speed_kt: 65
+  detect_km: 1.5
+  deep_water: false
+
+concealment:
+  surface_km: 13.8
+  air_km: 9.6
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 274.0 hp/s"
+  - name: radar
+    range_km: 10
+    duration_s: 25
+    notes: "Surveillance Radar: 10km, 2 charges, 25.0s action, 150.0s cooldown"
+  - name: engine_boost
+    notes: "Emergency Engine Power: Total usage time: 105.0s, Minimum usage time: 15s, Maximum speed: +25%"
+
+gimmick: "High torpedo range and damage"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Radar 10 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 12 km (65 kt, seen at 1.5 km)"
+  - "Spotted at 13.8 km by ships (base)"
+weaknesses:
+  - "Low survivability"

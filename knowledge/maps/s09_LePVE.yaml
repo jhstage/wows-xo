@@ -1,0 +1,23 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Hermes.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: s09_LePVE
+map_id: 45
+name: "Hermes"
+size_km: 42  # from the space.settings bounds, less their 2-chunk border
+notes: []
+terrain:
+  land_pct: 4.4
+  cover_pct: 27.8
+  open_pct: 34.3
+  farthest_km: 21.3
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 4.4, open_pct: 65.4, farthest_km: 16.2}
+    N: {land_pct: 9.4, cover_pct: 70.4, open_pct: 0.0, farthest_km: 4.3}
+    NE: {land_pct: 4.6, cover_pct: 16.5, open_pct: 56.3, farthest_km: 12.8}
+    W: {land_pct: 7.8, cover_pct: 44.1, open_pct: 10.0, farthest_km: 8.5}
+    C: {land_pct: 5.5, cover_pct: 43.3, open_pct: 7.4, farthest_km: 7.2}
+    E: {land_pct: 4.9, cover_pct: 25.5, open_pct: 23.7, farthest_km: 8.6}
+    SW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 94.2, farthest_km: 21.3}
+    S: {land_pct: 3.5, cover_pct: 30.7, open_pct: 20.1, farthest_km: 9.3}
+    SE: {land_pct: 4.0, cover_pct: 21.5, open_pct: 24.4, farthest_km: 8.5}

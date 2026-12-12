@@ -1,0 +1,59 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Sims
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASD029
+name: "Sims"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 3.3
+  range_km: 12.9
+
+torpedoes:
+  range_km: 7
+  speed_kt: 65
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 7.3
+  air_km: 2.9
+
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 7 km (65 kt, seen at 1.3 km)"
+  - "Spotted at 7.3 km by ships (base)"
+weaknesses:
+  - "Shooting accurately over long ranges is challenging"

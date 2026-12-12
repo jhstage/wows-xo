@@ -1,0 +1,38 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# No wiki page found; numbers only.
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSC017
+name: "Hel"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: api
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  reload_s: 6.5
+  range_km: 13.7
+
+torpedoes:
+  range_km: 12
+  speed_kt: 76
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 10.5
+  air_km: 6.4
+
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 12 km (76 kt, seen at 1.6 km)"
+  - "Spotted at 10.5 km by ships (base)"

@@ -1,0 +1,369 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 268480163,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 268575432,
+    "name": "Player3"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 402757673,
+    "name": "Player4"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 402851629,
+    "name": "Player5"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 3247355152,
+    "relation": 1,
+    "id": 402707172,
+    "name": "Player6"
+   }
+  ],
+  "playerVehicle": "PXSC999-Siegfried-1510",
+  "mapDisplayName": "e15_Bermuda_Triangle_4",
+  "mapName": "spaces/e15_Bermuda_Triangle_4",
+  "gameType": "EventBattle",
+  "matchGroup": "event",
+  "scenario": "BER_Shuffle_2_convoys_SP_2",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 18:34:12",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Siegfried 1510",
+  "map": "e15_Bermuda_Triangle_4",
+  "started": "08.12.2026 18:34:12",
+  "taken": 92783,
+  "hits": 83,
+  "sources": [
+   {
+    "ship": "Deluge",
+    "cls": null,
+    "enemy": true,
+    "damage": 40000,
+    "types": [
+     {
+      "type": "305 mm SAP",
+      "damage": 35697,
+      "hits": 11
+     },
+     {
+      "type": "fire",
+      "damage": 3928,
+      "hits": 1
+     },
+     {
+      "type": "secondaries",
+      "damage": 375,
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "ship": "Overwash",
+    "cls": null,
+    "enemy": true,
+    "damage": 27726,
+    "types": [
+     {
+      "type": "305 mm SAP",
+      "damage": 27351,
+      "hits": 8
+     },
+     {
+      "type": "secondaries",
+      "damage": 375,
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "ship": "Cross Sea",
+    "cls": null,
+    "enemy": true,
+    "damage": 9108,
+    "types": [
+     {
+      "type": "fire",
+      "damage": 9108,
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "ship": "Typhoon",
+    "cls": null,
+    "enemy": true,
+    "damage": 8208,
+    "types": [
+     {
+      "type": "380 mm AP",
+      "damage": 7128,
+      "hits": 4
+     },
+     {
+      "type": "secondaries",
+      "damage": 1080,
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "ship": "Typhoon",
+    "cls": null,
+    "enemy": true,
+    "damage": 4397,
+    "types": [
+     {
+      "type": "380 mm AP",
+      "damage": 2328,
+      "hits": 4
+     },
+     {
+      "type": "fire",
+      "damage": 1670,
+      "hits": 26
+     },
+     {
+      "type": "secondaries",
+      "damage": 399,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Overwash",
+    "cls": null,
+    "enemy": true,
+    "damage": 3344,
+    "types": [
+     {
+      "type": "380 mm AP",
+      "damage": 3344,
+      "hits": 2
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "? SAP",
+    "damage": 63048,
+    "share": 0.68
+   },
+   {
+    "type": "fire",
+    "damage": 14706,
+    "share": 0.16
+   },
+   {
+    "type": "? AP",
+    "damage": 12800,
+    "share": 0.14
+   },
+   {
+    "type": "? secondaries",
+    "damage": 2228,
+    "share": 0.02
+   }
+  ]
+ },
+ "record": {
+  "ship": "Siegfried 1510",
+  "facts": {
+   "our_ship": "Siegfried 1510 (CA)",
+   "battle": {
+    "map": "e15_Bermuda_Triangle_4",
+    "mode": "Event",
+    "length": "13:23",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "92.8k",
+    "hits": 83,
+    "by_type": [
+     "? SAP 68% (63.0k)",
+     "fire 16% (14.7k)",
+     "? AP 14% (12.8k)",
+     "? secondaries 2% (2.2k)"
+    ],
+    "by_ship": [
+     "Deluge: 40.0k (305 mm SAP 35.7k, fire 3.9k, secondaries 375)",
+     "Overwash: 27.7k (305 mm SAP 27.4k, secondaries 375)",
+     "Cross Sea: 9.1k (fire 9.1k)",
+     "Typhoon: 8.2k (380 mm AP 7.1k, secondaries 1.1k)",
+     "Typhoon: 4.4k (380 mm AP 2.3k, fire 1.7k, secondaries 399)",
+     "Overwash: 3.3k (380 mm AP 3.3k)"
+    ]
+   },
+   "big_hits": [
+    "9:24 Deluge: 305 mm SAP 9.7k, we were broadside to it (96°) at 8.6 km, at 73% of our top speed",
+    "10:12 Deluge: 305 mm SAP 8.6k (3 hits), we were broadside to it (80°) at 3.5 km, at 77% of our top speed",
+    "10:24 Deluge: 305 mm SAP 7.9k (3 hits), we were broadside to it (91°) at 2.7 km, at 70% of our top speed"
+   ],
+   "exposure": [
+    "58% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 38% of the time one was within 15 km (11:47 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts",
+    "1:48 we sank Rogue Wave",
+    "2:13 we sank Cross Sea",
+    "3:37 first damage taken: Overwash, 380 mm AP",
+    "4:22 we sank Overwash",
+    "4:58 we sank Deluge",
+    "6:20 we sank Rogue Wave",
+    "6:35 we sank Spindrift",
+    "6:59 we sank Cross Sea",
+    "7:23 we sank Sea Foam",
+    "9:24 big hit from Deluge",
+    "9:48 half of all damage taken by now",
+    "10:12 we sank Typhoon",
+    "10:12 big hit from Deluge",
+    "10:24 big hit from Deluge",
+    "10:30 we sank Deluge",
+    "10:48 we sank Overwash",
+    "12:46 we sank Rogue Wave",
+    "13:02 we sank Cross Sea",
+    "13:20 we sank Spindrift",
+    "13:23 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 621.5k damage: Swirl 104.9k, Overwash 102.2k",
+    "we sank Rogue Wave, Cross Sea, Overwash, Deluge, Rogue Wave, Spindrift, Cross Sea, Sea Foam, Typhoon, Deluge, Overwash, Rogue Wave, Cross Sea, Spindrift",
+    "we survived the battle",
+    "no torpedoes damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 67% over your last 4 battles in any ship; goal ≤ 55% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 58% this battle, goal ≤ 55% (missed; average was 67%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "these_enemies_before": [
+    "Cross Sea last time (e15_Bermuda_Triangle_4, 8:50): fire 2.4k (4 hits), at 82% of our top speed",
+    "Overwash last time (e15_Bermuda_Triangle_4, 11:41): fire 2.4k (4 hits), at 74% of our top speed"
+   ],
+   "costs_to_report": [
+    "Deluge: 40.0k (305 mm SAP 35.7k, fire 3.9k, secondaries 375)",
+    "Overwash: 27.7k (305 mm SAP 27.4k, secondaries 375)"
+   ],
+   "the_most_trouble": {
+    "ship": "Deluge",
+    "damage": "40.0k",
+    "weapon": "305 mm SAP"
+   }
+  },
+  "meta": {
+   "taken": 92783,
+   "dealt": 621452,
+   "kills": [
+    "Rogue Wave",
+    "Cross Sea",
+    "Overwash",
+    "Deluge",
+    "Rogue Wave",
+    "Spindrift",
+    "Cross Sea",
+    "Sea Foam",
+    "Typhoon",
+    "Deluge",
+    "Overwash",
+    "Rogue Wave",
+    "Cross Sea",
+    "Spindrift"
+   ],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "? SAP": 63048,
+    "fire": 14706,
+    "? AP": 12800,
+    "? secondaries": 2228
+   },
+   "length_s": 803,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.58,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 564,
+     "ship": "Deluge",
+     "cls": null,
+     "kind": "305 mm SAP",
+     "damage": 9651,
+     "n": 1,
+     "aspect": "broadside",
+     "km": 8.6,
+     "speed": 73
+    },
+    {
+     "clock": 612,
+     "ship": "Deluge",
+     "cls": null,
+     "kind": "305 mm SAP",
+     "damage": 8586,
+     "n": 3,
+     "aspect": "broadside",
+     "km": 3.5,
+     "speed": 77
+    },
+    {
+     "clock": 624,
+     "ship": "Deluge",
+     "cls": null,
+     "kind": "305 mm SAP",
+     "damage": 7921,
+     "n": 3,
+     "aspect": "broadside",
+     "km": 2.7,
+     "speed": 70
+    }
+   ],
+   "classes": {}
+  },
+  "goal_check": [
+   {
+    "key": "broadside",
+    "value": 0.58,
+    "target": 0.55,
+    "met": false,
+    "text": "Gun damage taken while broadside to the shooter: 58% this battle, goal ≤ 55% (missed; average was 67%)"
+   }
+  ],
+  "started": "08.12.2026 18:34:12",
+  "map": "e15_Bermuda_Triangle_4",
+  "replay": "20261208_183412_PXSC999-Siegfried-1510_e15_Bermuda_Triangle_4.wowsreplay"
+ }
+}

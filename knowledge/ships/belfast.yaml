@@ -1,0 +1,59 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Belfast
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSC507
+name: "Belfast"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 13
+  deck_mm: 19
+  notes: "Belt 114 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 7.5
+  range_km: 15.4
+  notes: "Secondary range 5.6 km"
+
+concealment:
+  surface_km: 11
+  air_km: 7.2
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: smoke
+    duration_s: 15
+    notes: "Smoke Generator: 3 charges, 15.0s action, 160.0s cooldown"
+  - name: radar
+    range_km: 8.5
+    duration_s: 25
+    notes: "Surveillance Radar: 8.5km, 3 charges, 25.0s action, 120.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+
+gimmick: "Surveillance Radar and Smoke Generator consumable available"
+threat:
+  DD: 3
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 8.5 km: a destroyer within that range behind cover can still be spotted"
+  - "Spotted at 11 km by ships (base)"
+weaknesses:
+  - "Long shell flight time and arcing shell trajectory"
+  - "No torpedo armament"
+  - "Poor survivability: No access to Repair Party, thin armor"

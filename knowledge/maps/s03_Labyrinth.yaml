@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Labyrinth .
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: s03_Labyrinth
+map_id: 42
+name: "Labyrinth "
+size_km: 42  # from the space.settings bounds, less their 2-chunk border
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 9.4
+  cover_pct: 41.3
+  open_pct: 20.0
+  farthest_km: 17.2
+  regions:
+    NW: {land_pct: 10.0, cover_pct: 53.5, open_pct: 0.6, farthest_km: 5.5}
+    N: {land_pct: 9.3, cover_pct: 39.3, open_pct: 11.0, farthest_km: 7.0}
+    NE: {land_pct: 12.9, cover_pct: 26.6, open_pct: 26.9, farthest_km: 10.7}
+    W: {land_pct: 12.5, cover_pct: 71.3, open_pct: 0.0, farthest_km: 3.7}
+    C: {land_pct: 7.0, cover_pct: 52.2, open_pct: 0.0, farthest_km: 4.5}
+    E: {land_pct: 14.8, cover_pct: 61.8, open_pct: 3.3, farthest_km: 6.9}
+    SW: {land_pct: 8.2, cover_pct: 27.8, open_pct: 30.9, farthest_km: 12.6}
+    S: {land_pct: 8.6, cover_pct: 39.0, open_pct: 19.6, farthest_km: 9.4}
+    SE: {land_pct: 1.9, cover_pct: 6.0, open_pct: 79.1, farthest_km: 17.2}

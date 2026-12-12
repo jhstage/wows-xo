@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Killer_Whale.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: s01_NavalBase
+map_id: 40
+name: "Killer Whale"
+size_km: 36  # from the space.settings bounds, less their 2-chunk border
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 24.9
+  cover_pct: 38.4
+  open_pct: 27.3
+  farthest_km: 21.4
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 21.4}
+    N: {land_pct: 12.9, cover_pct: 19.0, open_pct: 45.2, farthest_km: 11.9}
+    NE: {land_pct: 30.9, cover_pct: 50.7, open_pct: 0.0, farthest_km: 4.9}
+    W: {land_pct: 8.6, cover_pct: 14.7, open_pct: 52.0, farthest_km: 13.2}
+    C: {land_pct: 10.1, cover_pct: 55.1, open_pct: 0.0, farthest_km: 4.8}
+    E: {land_pct: 12.5, cover_pct: 58.8, open_pct: 0.0, farthest_km: 4.7}
+    SW: {land_pct: 64.6, cover_pct: 54.8, open_pct: 0.0, farthest_km: 4.8}
+    S: {land_pct: 24.6, cover_pct: 63.5, open_pct: 0.0, farthest_km: 3.6}
+    SE: {land_pct: 57.9, cover_pct: 62.2, open_pct: 0.0, farthest_km: 3.6}

@@ -1,0 +1,48 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Nelson
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB517
+name: "Nelson"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 26
+  deck_mm: 32
+  notes: "Belt 32 mm; ends overmatched by 372 mm+ guns"
+
+firepower:
+  main_caliber_mm: 406
+  shells: [AP, HE]
+  he_pen_mm: 102
+  reload_s: 30.0
+  range_km: 18.2
+  notes: "Secondary range 5.6 km"
+
+concealment:
+  surface_km: 14.8
+  air_km: 9.9
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 1188 hp/s"
+
+gimmick: "Great main battery accuracy"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 14.8 km by ships (base)"
+weaknesses:
+  - "Weak armor protection"
+  - "Poor maneuverability"
+  - "Large vulnerable citadel"

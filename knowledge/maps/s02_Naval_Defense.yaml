@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Naval_Station_Newport.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: s02_Naval_Defense
+map_id: 41
+name: "Naval Station Newport"
+size_km: 42  # from the space.settings bounds, less their 2-chunk border
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 10.3
+  cover_pct: 37.6
+  open_pct: 16.4
+  farthest_km: 17.6
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 91.7, farthest_km: 17.6}
+    N: {land_pct: 9.4, cover_pct: 33.6, open_pct: 10.9, farthest_km: 7.1}
+    NE: {land_pct: 12.5, cover_pct: 32.6, open_pct: 5.8, farthest_km: 5.9}
+    W: {land_pct: 5.0, cover_pct: 25.7, open_pct: 7.8, farthest_km: 7.1}
+    C: {land_pct: 8.8, cover_pct: 48.6, open_pct: 0.0, farthest_km: 5.1}
+    E: {land_pct: 9.8, cover_pct: 62.9, open_pct: 0.0, farthest_km: 4.7}
+    SW: {land_pct: 23.1, cover_pct: 23.0, open_pct: 24.7, farthest_km: 8.6}
+    S: {land_pct: 6.5, cover_pct: 64.0, open_pct: 0.1, farthest_km: 5.1}
+    SE: {land_pct: 17.6, cover_pct: 49.3, open_pct: 0.0, farthest_km: 4.8}

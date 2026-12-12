@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Ragnar
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD710
+name: "Ragnar"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 25 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 3.4
+  range_km: 13
+
+concealment:
+  surface_km: 9.3
+  air_km: 4.7
+
+consumables:
+  - name: heal
+    duration_s: 14
+    notes: "Repair Party: 2 charges, 14.0s action, 80.0s cooldown, 265 hp/s"
+  - name: engine_boost
+    duration_s: 60
+    notes: "Engine Boost: 2 charges, 60.0s action, 180.0s cooldown"
+  - name: radar
+    range_km: 7.5
+    duration_s: 30
+    notes: "Surveillance Radar: 7.5km, 2 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "Emergency Engine Power consumable available"
+threat:
+  DD: 2
+  CA: 1
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 7.5 km: a destroyer within that range behind cover can still be spotted"
+  - "Spotted at 9.3 km by ships (base)"
+weaknesses:
+  - "High detectability"
+  - "No torpedo armament"

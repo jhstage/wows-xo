@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Renown_%2744
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB547
+name: "Renown '44"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 26
+  deck_mm: 29
+  notes: "Belt 38 mm; ends overmatched by 372 mm+ guns"
+
+firepower:
+  main_caliber_mm: 381
+  shells: [AP, HE]
+  he_pen_mm: 64
+  reload_s: 25.0
+  range_km: 16.9
+  notes: "Secondary range 5.6 km"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 61
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 12.8
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 40.0s cooldown, 276 hp/s"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 2 charges, 100.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "Heavy HE shells damage"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 10 km (61 kt, seen at 1.3 km)"
+  - "Spotted at 12.8 km by ships (base)"
+weaknesses:
+  - "Weak torpedo protection"
+  - "Weak AA"

@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Irian
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSC508
+name: "Irian"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 27
+  notes: "Belt 100 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 8.0
+  range_km: 17.5
+  notes: "Secondary range 6.6 km"
+
+torpedoes:
+  range_km: 13.5
+  speed_kt: 69
+  detect_km: 0.8
+  deep_water: false
+
+concealment:
+  surface_km: 13.3
+  air_km: 7.4
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 206 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 1
+    notes: "Torpedo Reload Booster: 3 charges, 1.0s action, 240.0s cooldown"
+
+gimmick: "Long firing range"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 13.5 km (69 kt, seen at 0.8 km)"
+  - "Spotted at 13.3 km by ships (base)"
+weaknesses:
+  - "Low survivability"
+  - "Main battery shells have low armor penetration capability"
+  - "Low maneuverability"

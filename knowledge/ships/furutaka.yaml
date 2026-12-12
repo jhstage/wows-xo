@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Furutaka
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSC005
+name: "Furutaka"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 13
+  deck_mm: 48
+  notes: "Belt 76 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 33
+  reload_s: 15.0
+  range_km: 13.9
+  notes: "Secondary range 4.3 km"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 59
+  detect_km: 1.5
+  deep_water: false
+
+concealment:
+  surface_km: 11.9
+  air_km: 5.8
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: other
+    duration_s: 20
+    notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
+
+gimmick: "High firing accuracy of the main battery"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10 km (59 kt, seen at 1.5 km)"
+  - "Spotted at 11.9 km by ships (base)"
+weaknesses:
+  - "Low AA defense efficiency"
+  - "Low maneuverability"
+  - "Limited torpedo launch angles"

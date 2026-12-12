@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Northern_Waters.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 53_Shoreside
+map_id: 33
+name: "Northern Waters"
+size_km: 42
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 3.9
+  cover_pct: 26.2
+  open_pct: 45.0
+  farthest_km: 16.4
+  regions:
+    NW: {land_pct: 2.1, cover_pct: 13.4, open_pct: 53.0, farthest_km: 13.6}
+    N: {land_pct: 0.6, cover_pct: 6.5, open_pct: 70.4, farthest_km: 15.6}
+    NE: {land_pct: 0.0, cover_pct: 5.5, open_pct: 71.1, farthest_km: 15.6}
+    W: {land_pct: 9.4, cover_pct: 40.6, open_pct: 0.5, farthest_km: 5.4}
+    C: {land_pct: 11.8, cover_pct: 68.6, open_pct: 0.0, farthest_km: 3.8}
+    E: {land_pct: 8.1, cover_pct: 88.2, open_pct: 0.0, farthest_km: 3.6}
+    SW: {land_pct: 2.4, cover_pct: 13.8, open_pct: 50.9, farthest_km: 13.2}
+    S: {land_pct: 0.6, cover_pct: 5.8, open_pct: 71.4, farthest_km: 16.0}
+    SE: {land_pct: 0.1, cover_pct: 4.3, open_pct: 74.3, farthest_km: 16.4}

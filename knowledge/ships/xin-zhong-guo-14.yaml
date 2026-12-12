@@ -1,0 +1,50 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Xin_Zhong_Guo%C2%A014
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSS716
+name: "Xin Zhong Guo 14"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 13
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+torpedoes:
+  range_km: 9
+  speed_kt: 75
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 6.4
+  air_km: 2.3
+
+consumables:
+  - name: other
+    duration_s: 1
+    notes: "Hydrophone: 1.0s action, 60.0s cooldown"
+  - name: other
+    duration_s: 60
+    notes: "Submarine Surveillance: 2 charges, 60.0s action, 120.0s cooldown"
+
+gimmick: "High top speed"
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 9 km (75 kt, seen at 1.7 km)"
+  - "Spotted at 6.4 km by ships (base)"
+weaknesses:
+  - "Slow dive capacity recharge"
+  - "Short-range acoustic homing torpedoes inflict low damage"

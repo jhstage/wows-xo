@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Bellerophon
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB103
+name: "Bellerophon"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 19
+  notes: "Belt 254 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 76
+  reload_s: 30.0
+  range_km: 15
+  notes: "Secondary range 3.2 km"
+
+concealment:
+  surface_km: 13.3
+  air_km: 6.8
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 167 hp/s"
+
+gimmick: "HE shells with high armor penetration capabilities and high maximum damage"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 13.3 km by ships (base)"
+weaknesses:
+  - "Thin deck and plating that can be overmatched by the same tier BBs’ AP shells"
+  - "High detectability"

@@ -1,0 +1,50 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Cachalot
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PASS206
+name: "Cachalot"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 13
+  notes: "Belt 19 mm; ends overmatched by 229 mm+ guns"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 82
+  detect_km: 2.2
+  deep_water: false
+
+concealment:
+  surface_km: 6.4
+  air_km: 2.3
+
+consumables:
+  - name: other
+    duration_s: 60
+    notes: "Submarine Surveillance: 60.0s action, 330.0s preparation time, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Enhanced Rudder Gears: 2 charges, 30.0s action, 120.0s cooldown"
+
+gimmick: "Fast 82 kt torpedoes (10 km) and fast dive recharge; enhanced rudder gears."
+playstyle: "Submarine: fast-ping homing torps at mid range."
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  SS: 2
+counters:
+  - "Low dive capacity: force it to surface"
+  - "Hydro and depth charges"
+weaknesses:
+  - "Low dive capacity"
+  - "Few loaders"

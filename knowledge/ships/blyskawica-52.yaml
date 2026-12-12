@@ -1,0 +1,62 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:B%C5%82yskawica_%2752
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD719
+name: "Błyskawica '52"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 100
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 4.2
+  range_km: 12.7
+
+torpedoes:
+  range_km: 10.5
+  speed_kt: 66
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 8.3
+  air_km: 3.4
+
+consumables:
+  - name: heal
+    duration_s: 14
+    notes: "Repair Party: 2 charges, 14.0s action, 80.0s cooldown, 162 hp/s"
+  - name: radar
+    range_km: 10
+    duration_s: 10
+    notes: "Surveillance Radar: 10km, 2 charges, 10.0s action, 60.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "High damage per minute with HE shells"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 10 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 10.5 km (66 kt, seen at 1.4 km)"
+  - "Spotted at 8.3 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "High detectability"

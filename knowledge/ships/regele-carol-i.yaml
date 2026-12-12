@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Regele_Carol_I
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSC718
+name: "Regele Carol I"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 28
+  notes: "Belt 102 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 280
+  shells: [AP, HE]
+  he_pen_mm: 47
+  reload_s: 12.5
+  range_km: 16.2
+  notes: "Secondary range 6.6 km"
+
+torpedoes:
+  range_km: 12
+  speed_kt: 86
+  detect_km: 1.8
+  deep_water: false
+
+concealment:
+  surface_km: 12.6
+  air_km: 5.4
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 60.0s cooldown, 462 hp/s"
+  - name: engine_boost
+    duration_s: 50
+    notes: "Engine Boost: 3 charges, 50.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Large-Caliber main guns"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (86 kt, seen at 1.8 km)"
+  - "Spotted at 12.6 km by ships (base)"
+weaknesses:
+  - "Few main battery guns"
+  - "Long fire-extinguishing time; takes heavy damage from flooding"

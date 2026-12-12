@@ -1,0 +1,65 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Black
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASD709
+name: "Black"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 3.3
+  range_km: 12.8
+
+torpedoes:
+  range_km: 13.7
+  speed_kt: 43
+  detect_km: 0.9
+  deep_water: false
+
+concealment:
+  surface_km: 7.2
+  air_km: 3.2
+
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: radar
+    range_km: 7.5
+    duration_s: 19
+    notes: "Surveillance Radar: 7.5km, 19.0s action, 120.0s cooldown"
+
+gimmick: "Surveillance Radar consumable available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 7.5 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 13.7 km (43 kt, seen at 0.9 km)"
+  - "Spotted at 7.2 km by ships (base)"
+weaknesses:
+  - "Low speed"
+  - "Low torpedo speed"

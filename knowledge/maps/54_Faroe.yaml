@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/The_Faroe_Islands.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 54_Faroe
+map_id: 34
+name: "The Faroe Islands"
+size_km: 48
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 21.9
+  cover_pct: 35.0
+  open_pct: 17.9
+  farthest_km: 9.3
+  regions:
+    NW: {land_pct: 64.0, cover_pct: 70.5, open_pct: 0.0, farthest_km: 4.2}
+    N: {land_pct: 7.1, cover_pct: 39.1, open_pct: 4.4, farthest_km: 7.0}
+    NE: {land_pct: 26.7, cover_pct: 27.7, open_pct: 35.1, farthest_km: 8.9}
+    W: {land_pct: 5.2, cover_pct: 30.4, open_pct: 11.8, farthest_km: 8.1}
+    C: {land_pct: 18.1, cover_pct: 72.1, open_pct: 0.1, farthest_km: 5.3}
+    E: {land_pct: 1.9, cover_pct: 18.4, open_pct: 24.5, farthest_km: 9.1}
+    SW: {land_pct: 32.2, cover_pct: 23.2, open_pct: 40.7, farthest_km: 9.3}
+    S: {land_pct: 2.2, cover_pct: 16.6, open_pct: 31.6, farthest_km: 9.1}
+    SE: {land_pct: 39.7, cover_pct: 44.5, open_pct: 2.6, farthest_km: 6.1}

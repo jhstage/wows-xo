@@ -1,0 +1,56 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Colbert
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PFSC510
+name: "Colbert"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 50
+  notes: "Belt 80 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 3.4
+  range_km: 15
+
+concealment:
+  surface_km: 12.1
+  air_km: 7.4
+
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: engine_boost
+    duration_s: 180
+    notes: "Engine Boost: 3 charges, 180.0s action, 90.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 238.3 hp/s"
+
+gimmick: "High damage per minute"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 12.1 km by ships (base)"
+weaknesses:
+  - "Poor main battery ballistic properties"
+  - "Main battery shells have low armor penetration capabilities"
+  - "Low survivability"

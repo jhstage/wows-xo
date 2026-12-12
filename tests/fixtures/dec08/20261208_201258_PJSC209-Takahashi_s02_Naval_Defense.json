@@ -1,0 +1,408 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 4274992464,
+    "relation": 1,
+    "id": 402705506,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3529455312,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3761190192,
+    "relation": 1,
+    "id": 402743846,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4075730640,
+    "relation": 0,
+    "id": 268554093,
+    "name": "Captain"
+   },
+   {
+    "shipId": 4074682192,
+    "relation": 1,
+    "id": 402688053,
+    "name": "Player4"
+   },
+   {
+    "shipId": 4274959728,
+    "relation": 1,
+    "id": 268501528,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4180587952,
+    "relation": 1,
+    "id": 268477978,
+    "name": "Player6"
+   }
+  ],
+  "playerVehicle": "PJSC209-Takahashi",
+  "mapDisplayName": "s02_Naval_Defense",
+  "mapName": "spaces/s02_Naval_Defense",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "PCVO004_OP_01_04_s02_Naval_Defense_HIGH_LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 20:12:58",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Takahashi",
+  "map": "Naval Station Newport",
+  "started": "08.12.2026 20:12:58",
+  "taken": 60748,
+  "hits": 54,
+  "sources": [
+   {
+    "ship": "Hindenburg",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 16121,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 7319,
+      "hits": 5
+     },
+     {
+      "type": "203 mm AP",
+      "damage": 7035,
+      "hits": 1
+     },
+     {
+      "type": "secondaries",
+      "damage": 963,
+      "hits": 2
+     },
+     {
+      "type": "fire",
+      "damage": 803,
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "ship": "Yoshino",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 10034,
+    "types": [
+     {
+      "type": "310 mm HE",
+      "damage": 10034,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Hayate",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 8905,
+    "types": [
+     {
+      "type": "127 mm HE",
+      "damage": 7781,
+      "hits": 12
+     },
+     {
+      "type": "fire",
+      "damage": 1125,
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "ship": "Zaō",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 8773,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 8165,
+      "hits": 4
+     },
+     {
+      "type": "secondaries",
+      "damage": 608,
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "ship": "Yodo",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 7137,
+    "types": [
+     {
+      "type": "150 mm HE",
+      "damage": 7137,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Z-52",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 5535,
+    "types": [
+     {
+      "type": "128 mm HE",
+      "damage": 5535,
+      "hits": 8
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "CA HE",
+    "damage": 32655,
+    "share": 0.54
+   },
+   {
+    "type": "DD HE",
+    "damage": 17558,
+    "share": 0.29
+   },
+   {
+    "type": "CA AP",
+    "damage": 7035,
+    "share": 0.12
+   },
+   {
+    "type": "fire",
+    "damage": 1928,
+    "share": 0.03
+   },
+   {
+    "type": "CA secondaries",
+    "damage": 1571,
+    "share": 0.03
+   }
+  ]
+ },
+ "record": {
+  "ship": "Takahashi",
+  "facts": {
+   "our_ship": "Takahashi (CA)",
+   "battle": {
+    "map": "Naval Station Newport",
+    "mode": "Operation",
+    "length": "16:39",
+    "outcome": "sunk at 6:59",
+    "sunk_by": "Zaō"
+   },
+   "damage_taken": {
+    "total": "60.7k",
+    "hits": 54,
+    "by_type": [
+     "CA HE 54% (32.7k)",
+     "DD HE 29% (17.6k)",
+     "CA AP 12% (7.0k)",
+     "fire 3% (1.9k)",
+     "CA secondaries 3% (1.6k)"
+    ],
+    "by_ship": [
+     "Hindenburg: 16.1k (203 mm HE 7.3k, 203 mm AP 7.0k, secondaries 963)",
+     "Yoshino: 10.0k (310 mm HE 10.0k)",
+     "Hayate: 8.9k (127 mm HE 7.8k, fire 1.1k)",
+     "Zaō: 8.8k (203 mm HE 8.2k, secondaries 608)",
+     "Yodo: 7.1k (150 mm HE 7.1k)",
+     "Z-52: 5.5k (128 mm HE 5.5k)"
+    ]
+   },
+   "big_hits": [
+    "4:27 Yodo: 150 mm HE 7.1k (3 hits), we were angled to it (138°) at 11.6 km, at 99% of our top speed, in E",
+    "6:37 Hindenburg: 203 mm AP 7.0k, we were broadside to it (116°) at 7.9 km, at 94% of our top speed, in E",
+    "6:50 Yoshino: 310 mm HE 6.4k (2 hits), we were angled to it (124°) at 5.0 km, at 89% of our top speed, in E"
+   ],
+   "exposure": [
+    "33% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 57% of the time one was within 15 km (6:34 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in SE",
+    "1:18 we sank Mogami",
+    "4:05 first damage taken: Elbing, 150 mm HE",
+    "4:27 big hit from Yodo",
+    "5:41 we sank Elbing",
+    "6:37 half of all damage taken by now",
+    "6:37 big hit from Hindenburg",
+    "6:50 big hit from Yoshino",
+    "6:59 we were sunk by Zaō (203 mm HE)"
+   ],
+   "what_worked": [
+    "we dealt 51.0k damage: Elbing 13.5k, Ibuki 9.8k",
+    "we sank Mogami, Elbing",
+    "no torpedoes damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Battles sunk: 50% over your last 8 battles in any ship; goal ≤ 40% (standard 30%)",
+     "this_battle": "Battles sunk: 100% this battle, goal ≤ 40% (missed; average was 50%)",
+     "drill": "below half health, step back behind the second line and let the ships that out-tank you lead"
+    },
+    {
+     "goal": "Damage taken from torpedoes: 20% over your last 8 battles in any ship; goal ≤ 20% (standard 15%)",
+     "this_battle": "Damage taken from torpedoes: 0% this battle, goal ≤ 20% (met; average was 20%)",
+     "drill": "inside a DD's or cruiser's torpedo range while it is unspotted, change course or speed within its reaction time; never sail straight toward its last known position"
+    }
+   ],
+   "attacker_facts": {
+    "Hindenburg": [
+     "You see it first: it's spotted at ~12.2 km, you at ~9.8 km",
+     "Its 203 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 203 mm AP can citadel you broadside; your 150 mm guns are lighter",
+     "You can torp it unspotted: your torps reach 15 km, you're seen at ~9.8 km"
+    ],
+    "Yoshino": [
+     "You see it first: it's spotted at ~11.5 km, you at ~9.8 km",
+     "Outranges you by 4.8 km (21.3 vs your 16.5)",
+     "Its 310 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 310 mm AP can citadel you broadside; your 150 mm guns are lighter"
+    ],
+    "Hayate": [
+     "Sees you first: you're spotted at ~9.8 km, it only at ~5.9 km",
+     "You outrange it by 4.9 km (16.5 vs its 11.6)",
+     "Its HE (21 mm pen) can't get through your 25 mm ends: only fires and superstructure",
+     "Can torp you unspotted: torps reach 12 km, 67 kt, seen 1.7 km out, ~10 s to react; it's seen at ~5.9 km"
+    ]
+   },
+   "costs_to_report": [
+    "Hindenburg: 16.1k (203 mm HE 7.3k, 203 mm AP 7.0k, secondaries 963)",
+    "Yoshino: 10.0k (310 mm HE 10.0k)",
+    "Hayate: 8.9k (127 mm HE 7.8k, fire 1.1k)"
+   ],
+   "the_most_trouble": {
+    "ship": "Hindenburg",
+    "damage": "16.1k",
+    "weapon": "203 mm HE",
+    "type": "high-firepower cruiser",
+    "how_it_fights": "pours shells (often HE and fire) at range",
+    "against_it": "angle won't stop HE, so break line of sight or trade only from cover"
+   }
+  },
+  "meta": {
+   "taken": 60748,
+   "dealt": 51043,
+   "kills": [
+    "Mogami",
+    "Elbing"
+   ],
+   "sunk": true,
+   "sunk_by": "Zaō",
+   "sunk_how": "CA HE",
+   "by_type": {
+    "CA HE": 32655,
+    "DD HE": 17558,
+    "CA AP": 7035,
+    "fire": 1928,
+    "CA secondaries": 1571
+   },
+   "length_s": 999,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.33,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 267,
+     "ship": "Yodo",
+     "cls": "CA",
+     "kind": "150 mm HE",
+     "damage": 7137,
+     "n": 3,
+     "aspect": "angled",
+     "km": 11.6,
+     "speed": 99,
+     "region": "E"
+    },
+    {
+     "clock": 397,
+     "ship": "Hindenburg",
+     "cls": "CA",
+     "kind": "203 mm AP",
+     "damage": 7035,
+     "n": 1,
+     "aspect": "broadside",
+     "km": 7.9,
+     "speed": 94,
+     "region": "E"
+    },
+    {
+     "clock": 410,
+     "ship": "Yoshino",
+     "cls": "CA",
+     "kind": "310 mm HE",
+     "damage": 6385,
+     "n": 2,
+     "aspect": "angled",
+     "km": 5.0,
+     "speed": 89,
+     "region": "E"
+    }
+   ],
+   "classes": {
+    "Los Andes": "BB",
+    "Tōgasa": "BB",
+    "Karl XIV Johan": "BB",
+    "Marseille": "CA",
+    "Encounter": "CA",
+    "Andalucía": "CA",
+    "Suzuya": "CA",
+    "Ibuki": "CA",
+    "Zaō": "CA",
+    "Mogami": "CA",
+    "Musashi": "BB",
+    "Friedrich der Grosse": "BB",
+    "Elbing": "DD",
+    "Harugumo": "DD",
+    "Yodo": "CA",
+    "Hindenburg": "CA",
+    "Yamagiri": "DD",
+    "Z-52": "DD",
+    "Hayate": "DD",
+    "Yoshino": "CA",
+    "Des Moines": "CA",
+    "Clausewitz": "CA",
+    "Bungo": "BB",
+    "Hannover": "BB",
+    "Preussen": "BB"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "sunk",
+    "value": 1.0,
+    "target": 0.4,
+    "met": false,
+    "text": "Battles sunk: 100% this battle, goal ≤ 40% (missed; average was 50%)"
+   },
+   {
+    "key": "torpedoes",
+    "value": 0.0,
+    "target": 0.2,
+    "met": true,
+    "text": "Damage taken from torpedoes: 0% this battle, goal ≤ 20% (met; average was 20%)"
+   }
+  ],
+  "started": "08.12.2026 20:12:58",
+  "map": "Naval Station Newport",
+  "replay": "20261208_201258_PJSC209-Takahashi_s02_Naval_Defense.wowsreplay"
+ }
+}

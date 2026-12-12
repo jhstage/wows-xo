@@ -1,0 +1,53 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Royal_Sovereign
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB737
+name: "Royal Sovereign"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 26
+  deck_mm: 26
+  notes: "Belt 152 mm; ends overmatched by 372 mm+ guns"
+
+firepower:
+  main_caliber_mm: 381
+  shells: [AP, HE]
+  he_pen_mm: 95
+  reload_s: 30.0
+  range_km: 18.6
+  notes: "Secondary range 6.3 km"
+
+concealment:
+  surface_km: 13.4
+  air_km: 7.8
+
+consumables:
+  - name: heal
+    duration_s: 14
+    notes: "Repair Party: 3 charges, 14.0s action, 60.0s cooldown, 730.5 hp/s"
+  - name: hydro
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 charges, 180.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 20
+    notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
+
+gimmick: "Large HP pool"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 13.4 km by ships (base)"
+weaknesses:
+  - "Low speed"
+  - "Low maneuverability"

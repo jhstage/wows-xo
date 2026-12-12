@@ -1,0 +1,382 @@
+# Frozen for the 8 Dec regression tests: the operation's learned timeline,
+# without the game's briefing text or replay names.
+scenario: PCVO003_OP_01_03_s03_Labyrinth_HIGH_LVL
+map: s03_Labyrinth
+name: Raptor Rescue
+goal: Escort the support ships to the carrier Raptor. Take out the carrier from the
+  action zone.
+runs: 2
+spawn:
+- 446
+- 450
+friendly:
+- key: IDS_OP_01_03_CARRIER
+  ship_id: 3448747280
+  label: Raptor
+- key: IDS_OP_01_03_TR_CONS
+  ship_id: 4291049456
+  label: Engineer
+- key: IDS_OP_01_03_TR_AMMO
+  ship_id: 4293146608
+  label: Arsenal
+- key: IDS_OP_01_03_TR_AVIA
+  ship_id: 3439605008
+  label: Aviator
+enemies:
+- key: IDS_OP_01_03_EN_11
+  ship_id: 4074649296
+  label: Kado
+  ship: Harugumo
+  cls: DD
+  tier: 10
+  runs: 2
+  spawn_s: 0
+  seen_s: 82
+  seen: W 15 km
+  at:
+  - -10
+  - 348
+- key: IDS_OP_01_03_EN_12
+  ship_id: 3760109264
+  label: Kato
+  ship: Azuma
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 0
+  seen_s: 101
+  seen: W 8 km
+  at:
+  - 184
+  - 567
+- key: IDS_OP_01_03_EN_13
+  ship_id: 3750704848
+  label: Kimo
+  ship: Hizen
+  cls: BB
+  tier: 9
+  runs: 2
+  spawn_s: 0
+  seen_s: 98
+  seen: NW 11 km
+  at:
+  - 137
+  - 617
+- key: IDS_OP_01_03_EN_61
+  ship_id: 4065212112
+  label: Dobi
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 0
+  seen_s: 434
+  seen: S 22 km
+  at:
+  - 365
+  - -309
+- key: IDS_OP_01_03_EN_62
+  ship_id: 3760109264
+  label: Demo
+  ship: Azuma
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 0
+  seen_s: 344
+  seen: S 25 km
+  at:
+  - 550
+  - -382
+- key: IDS_OP_01_03_EN_C1
+  ship_id: 4179605200
+  label: Haoto
+  ship: Hakuryū
+  cls: CV
+  tier: 10
+  runs: 2
+  spawn_s: 0
+  seen_s: 390
+  seen: S 23 km
+  at:
+  - 465
+  - -306
+- key: IDS_OP_01_03_EN_C2
+  ship_id: 3550459600
+  label: Tatsu
+  ship: Shinano
+  cls: CV
+  tier: 10
+  runs: 2
+  spawn_s: 0
+  seen_s: 489
+  seen: W 36 km
+  at:
+  - -690
+  - 67
+- key: IDS_OP_01_03_EN_21
+  ship_id: 3760109264
+  label: Gaki
+  ship: Azuma
+  cls: CA
+  tier: 9
+  runs: 2
+  spawn_s: 32
+  seen_s: 269
+  seen: S 22 km
+  at:
+  - 201
+  - -331
+- key: IDS_OP_01_03_EN_22
+  ship_id: 4178491184
+  label: Geko
+  ship: Clausewitz
+  cls: CA
+  tier: 11
+  runs: 2
+  spawn_s: 32
+  seen_s: 247
+  seen: S 28 km
+  at:
+  - 258
+  - -452
+- key: IDS_OP_01_03_EN_23
+  ship_id: 3749623504
+  label: Goro
+  ship: Yoshino
+  cls: CA
+  tier: 10
+  runs: 2
+  spawn_s: 32
+  seen_s: 257
+  seen: S 28 km
+  at:
+  - 229
+  - -371
+- key: IDS_ART_KMLC_CRUISER
+  ship_id: 3540956880
+  label: Hyaena
+  ship: Chikuma II
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 67
+  seen_s: 287
+  seen: SW 31 km
+  at:
+  - -228
+  - -333
+- key: IDS_OP_01_03_EN_41
+  ship_id: 3749623504
+  label: Keko
+  ship: Yoshino
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 274
+  seen_s: 439
+  seen: SW 36 km
+  at:
+  - -395
+  - -419
+- key: IDS_OP_01_03_EN_42
+  ship_id: 4282300112
+  label: Kiga
+  ship: Ibuki
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 274
+  seen_s: 447
+  seen: SW 33 km
+  at:
+  - -322
+  - -329
+- key: IDS_ART_CTBP_BOT_2
+  ship_id: 3540924112
+  label: Alpha 2
+  ship: Minegumo
+  cls: DD
+  tier: 9
+  runs: 1
+  spawn_s: 286
+  seen_s: 476
+  seen: W 30 km
+  at:
+  - -537
+  - 527
+- key: IDS_ART_CTBP_BOT_3
+  ship_id: 4287509776
+  label: Alpha 3
+  runs: 1
+  spawn_s: 287
+  seen_s: 561
+  seen: W 24 km
+  at:
+  - -340
+  - 414
+- key: IDS_OP_01_03_EN_522
+  ship_id: 3760142032
+  label: Mizo
+  ship: Shikishima
+  cls: BB
+  tier: 10
+  runs: 1
+  spawn_s: 334
+  seen_s: 452
+  seen: SW 40 km
+  at:
+  - -434
+  - -549
+- key: IDS_OP_01_03_EN_523
+  ship_id: 4076811984
+  label: Moku
+  ship: Yumihari
+  cls: BB
+  tier: 8
+  runs: 1
+  spawn_s: 334
+  seen_s: 517
+  seen: SW 38 km
+  at:
+  - -412
+  - -465
+- key: IDS_OP_01_03_EN_524
+  ship_id: 4272895696
+  label: Miba
+  ship: Izumo
+  cls: BB
+  tier: 9
+  runs: 1
+  spawn_s: 334
+  seen_s: 519
+  seen: SW 38 km
+  at:
+  - -407
+  - -482
+- key: IDS_OP_01_03_EN_34
+  ship_id: 4065212112
+  label: Fugu
+  ship: Kitakaze
+  cls: DD
+  tier: 9
+  runs: 2
+  spawn_s: 368
+  seen_s: 451
+  seen: SW 29 km
+  at:
+  - -399
+  - -41
+- key: IDS_OP_01_03_EN_33
+  ship_id: 3760076496
+  label: Fumi
+  ship: Hayate
+  cls: DD
+  tier: 10
+  runs: 2
+  spawn_s: 383
+  seen_s: 429
+  seen: W 32 km
+  at:
+  - -525
+  - 130
+- key: IDS_OP_01_03_EN_43
+  ship_id: 3519985360
+  label: Kimi
+  ship: Suzuya
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 482
+  seen_s: 622
+  seen: W 7 km
+  at:
+  - 220
+  - 445
+- key: IDS_OP_01_03_EN_44
+  ship_id: 4074682064
+  label: Kita
+  ship: Yodo
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 482
+  seen_s: 550
+  seen: NW 4 km
+  at:
+  - 349
+  - 544
+- key: IDS_OP_01_03_EN_521
+  ship_id: 4075730640
+  label: Misu
+  ship: Takahashi
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 554
+  seen_s: 615
+  seen: SW 36 km
+  at:
+  - -183
+  - -561
+- key: IDS_OP_01_03_EN_511
+  ship_id: 4259231440
+  label: Maku
+  ship: Zaō
+  cls: CA
+  tier: 10
+  runs: 1
+  spawn_s: 622
+  seen_s: 623
+  seen: S 16 km
+  at:
+  - 462
+  - -70
+- key: IDS_OP_01_03_EN_512
+  ship_id: 4178491184
+  label: Muri
+  ship: Clausewitz
+  cls: CA
+  tier: 11
+  runs: 1
+  spawn_s: 622
+  seen_s: 646
+  seen: S 16 km
+  at:
+  - 455
+  - -79
+- key: IDS_OP_01_03_EN_513
+  ship_id: 3760109264
+  label: Mato
+  ship: Azuma
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 622
+  seen_s: 649
+  seen: S 16 km
+  at:
+  - 490
+  - -69
+- key: IDS_OP_01_03_EN_514
+  ship_id: 3519985360
+  label: Migo
+  ship: Suzuya
+  cls: CA
+  tier: 9
+  runs: 1
+  spawn_s: 622
+  seen_s: null
+- key: IDS_OP_01_03_EN_71
+  ship_id: 4178491184
+  label: Desu
+  ship: Clausewitz
+  cls: CA
+  tier: 11
+  runs: 1
+  spawn_s: 897
+  seen_s: 899
+  seen: SW 32 km
+  at:
+  - -301
+  - -324

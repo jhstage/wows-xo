@@ -1,0 +1,54 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Bourrasque
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PFSD104
+name: "Bourrasque"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 10
+  notes: "Belt 10 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 130
+  shells: [AP, HE]
+  he_pen_mm: 22
+  reload_s: 6.6
+  range_km: 11.8
+
+torpedoes:
+  range_km: 7.5
+  speed_kt: 57
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 6.6
+  air_km: 2.7
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "High torpedo damage"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 7.5 km (57 kt, seen at 1.2 km)"
+  - "Spotted at 6.6 km by ships (base)"
+weaknesses:
+  - "Smoke Generator consumable unavailable"
+  - "High detectability"

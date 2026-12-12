@@ -1,0 +1,48 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:S-1
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PRSS106
+name: "S-1"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+torpedoes:
+  range_km: 7
+  speed_kt: 66
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 6.1
+  air_km: 2.2
+
+consumables:
+  - name: other
+    duration_s: 40
+    notes: "Submarine Surveillance: 40.0s action, 110.0s cooldown"
+
+gimmick: "Alternative straight torps 13.6k damage, 11 km; homing torps only 7 km."
+playstyle: "Submarine: alpha-strike straight torps."
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  SS: 1
+counters:
+  - "Homing torps are short-range"
+  - "Slow when submerged"
+  - "Poor maneuverability"
+weaknesses:
+  - "Slow submerged"
+  - "Short homing range"

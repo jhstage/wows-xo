@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Harbin
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSC108
+name: "Harbin"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 100 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 130
+  shells: [AP, HE]
+  he_pen_mm: 22
+  reload_s: 5.2
+  range_km: 14.5
+
+torpedoes:
+  range_km: 11
+  speed_kt: 62
+  detect_km: 0.8
+  deep_water: true
+
+concealment:
+  surface_km: 11.7
+  air_km: 7.4
+
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30.0s action, 110.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 119 hp/s"
+  - name: other
+    duration_s: 1
+    notes: "Torpedo Reload Booster: 2 charges, 1.0s action, 300.0s cooldown"
+
+gimmick: "Great damage and long range Deepwater torpedoes"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 11 km (62 kt, seen at 0.8 km); deep-water, they can't hit destroyers"
+  - "Spotted at 11.7 km by ships (base)"
+weaknesses:
+  - "Weak armor plating"
+  - "Low main battery range"
+  - "HE shells do low damage and have low armor penetration"

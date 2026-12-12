@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Khabarovsk
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSD110
+name: "Khabarovsk"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 25
+  notes: "Belt 50 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 130
+  shells: [AP, HE]
+  he_pen_mm: 22
+  reload_s: 5.0
+  range_km: 11.2
+
+torpedoes:
+  range_km: 6
+  speed_kt: 53
+  detect_km: 0.6
+  deep_water: false
+
+concealment:
+  surface_km: 9.7
+  air_km: 4
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 225 hp/s"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Main battery guns are effective at all ranges"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (53 kt, seen at 0.6 km)"
+  - "Spotted at 9.7 km by ships (base)"
+weaknesses:
+  - "Low maneuverability"
+  - "High detectability"

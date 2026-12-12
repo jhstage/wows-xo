@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Kremlin
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSB110
+name: "Kremlin"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 60
+  notes: "Belt 430 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 457
+  shells: [AP, HE]
+  he_pen_mm: 76
+  reload_s: 33.3
+  range_km: 20.7
+  notes: "Secondary range 7.3 km"
+
+concealment:
+  surface_km: 16.5
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 541.5 hp/s"
+
+gimmick: "High level of protection against HE shells"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 16.5 km by ships (base)"
+weaknesses:
+  - "Low maneuverability"
+  - "Low rate of fire"

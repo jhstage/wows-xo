@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Chikuma%C2%A0II
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSC719
+name: "Chikuma II"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 27
+  notes: "Belt 100 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 34
+  reload_s: 15.8
+  range_km: 15.7
+  notes: "Secondary range 7 km"
+
+torpedoes:
+  range_km: 15
+  speed_kt: 60
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 10.8
+  air_km: 7.2
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: dfaa
+    duration_s: 40
+    notes: "Defensive AA Fire: 3 charges, 40.0s action, 80.0s cooldown"
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 194.5 hp/s"
+
+gimmick: "Low detectability"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 15 km (60 kt, seen at 1.7 km)"
+  - "Spotted at 10.8 km by ships (base)"
+weaknesses:
+  - "Low main battery firing rate"
+  - "Low gun traverse speed"

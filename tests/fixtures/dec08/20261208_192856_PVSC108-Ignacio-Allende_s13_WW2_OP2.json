@@ -1,0 +1,355 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 4181669872,
+    "relation": 1,
+    "id": 402860964,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3720263664,
+    "relation": 1,
+    "id": 268688296,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3552491216,
+    "relation": 1,
+    "id": 268496975,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4181636432,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 3552491504,
+    "relation": 1,
+    "id": 402695766,
+    "name": "Player4"
+   },
+   {
+    "shipId": 3540989136,
+    "relation": 1,
+    "id": 268551576,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4282300112,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player6"
+   }
+  ],
+  "playerVehicle": "PVSC108-Ignacio-Allende",
+  "mapDisplayName": "s13_WW2_OP2",
+  "mapName": "spaces/s13_WW2_OP2",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "WW2_OPERATION_2_89LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 19:28:56",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Ignacio Allende",
+  "map": "The Solomons",
+  "started": "08.12.2026 19:28:56",
+  "taken": 57335,
+  "hits": 30,
+  "sources": [
+   {
+    "ship": "Shiratsuyu",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 30435,
+    "types": [
+     {
+      "type": "torpedoes",
+      "damage": 28792,
+      "hits": 3
+     },
+     {
+      "type": "127 mm HE",
+      "damage": 667,
+      "hits": 1
+     },
+     {
+      "type": "fire",
+      "damage": 532,
+      "hits": 4
+     },
+     {
+      "type": "flooding",
+      "damage": 444,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Aoba",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 16535,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 16535,
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "ship": "Aoba",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 6658,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 6658,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Maya",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 2372,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 2372,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Akatsuki",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 1334,
+    "types": [
+     {
+      "type": "127 mm HE",
+      "damage": 1334,
+      "hits": 2
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "DD torpedoes",
+    "damage": 28792,
+    "share": 0.5
+   },
+   {
+    "type": "CA HE",
+    "damage": 25565,
+    "share": 0.45
+   },
+   {
+    "type": "DD HE",
+    "damage": 2001,
+    "share": 0.03
+   },
+   {
+    "type": "fire",
+    "damage": 532,
+    "share": 0.01
+   },
+   {
+    "type": "flooding",
+    "damage": 444,
+    "share": 0.01
+   }
+  ]
+ },
+ "record": {
+  "ship": "Ignacio Allende",
+  "facts": {
+   "our_ship": "Ignacio Allende (CA)",
+   "battle": {
+    "map": "The Solomons",
+    "mode": "Operation",
+    "length": "10:04",
+    "outcome": "sunk at 5:27",
+    "sunk_by": "Aoba"
+   },
+   "damage_taken": {
+    "total": "57.3k",
+    "hits": 30,
+    "by_type": [
+     "DD torpedoes 50% (28.8k)",
+     "CA HE 45% (25.6k)",
+     "DD HE 3% (2.0k)",
+     "fire 1% (532)",
+     "flooding 1% (444)"
+    ],
+    "by_ship": [
+     "Shiratsuyu: 30.4k (torpedoes 28.8k, 127 mm HE 667, fire 532)",
+     "Aoba: 16.5k (203 mm HE 16.5k)",
+     "Aoba: 6.7k (203 mm HE 6.7k)",
+     "Maya: 2.4k (203 mm HE 2.4k)",
+     "Akatsuki: 1.3k (127 mm HE 1.3k)"
+    ]
+   },
+   "big_hits": [
+    "2:55 Aoba: 203 mm HE 4.6k (3 hits), we were angled to it (54°) at 5.7 km, at 85% of our top speed, in E",
+    "5:23 Shiratsuyu: torpedoes 28.8k (3 hits), we were angled to it (54°) at 2.9 km, at 50% of our top speed, in E"
+   ],
+   "exposure": [
+    "33% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 63% of the time one was within 15 km (4:46 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in NE",
+    "1:56 first damage taken: Aoba, 203 mm HE",
+    "2:35 we sank Kagerō",
+    "2:55 big hit from Aoba",
+    "2:59 we sank Aoba",
+    "4:01 we sank Akatsuki",
+    "5:15 we sank Shiratsuyu",
+    "5:23 half of all damage taken by now",
+    "5:23 big hit from Shiratsuyu",
+    "5:27 we were sunk by Aoba (203 mm HE)"
+   ],
+   "what_worked": [
+    "we dealt 59.0k damage: Aoba 30.1k, Shiratsuyu 10.6k",
+    "we sank Kagerō, Aoba, Akatsuki, Shiratsuyu"
+   ],
+   "goals": [
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 51% over your last 7 battles in any ship; goal ≤ 45% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 33% this battle, goal ≤ 45% (met; average was 51%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "attacker_facts": {
+    "Shiratsuyu": [
+     "Sees you first: you're spotted at ~9.9 km, it only at ~5.7 km",
+     "You outrange it by 4.1 km (15.1 vs its 11)",
+     "Its HE (21 mm pen) can't get through your 25 mm ends: only fires and superstructure",
+     "Can torp you unspotted: torps reach 10 km, 62 kt, seen 1.6 km out, ~10 s to react; it's seen at ~5.7 km"
+    ],
+    "Aoba": [
+     "Tier 6 vs your 8: less health; you can trade with it",
+     "Its 203 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 203 mm AP can citadel you broadside; your 152 mm guns are lighter",
+     "Your 152 mm AP bounces off its 16 mm bow when angled: wait for broadside or use HE"
+    ]
+   },
+   "costs_to_report": [
+    "Shiratsuyu: 30.4k (torpedoes 28.8k, 127 mm HE 667, fire 532)",
+    "Aoba: 16.5k (203 mm HE 16.5k)",
+    "Aoba: 6.7k (203 mm HE 6.7k)"
+   ],
+   "the_most_trouble": {
+    "ship": "Shiratsuyu",
+    "damage": "30.4k",
+    "weapon": "torpedoes",
+    "type": "torpedo destroyer",
+    "how_it_fights": "stealthy, long-range torpedoes, weak guns",
+    "against_it": "change course and speed while it's unspotted, and gun it down the moment it's lit"
+   }
+  },
+  "meta": {
+   "taken": 57335,
+   "dealt": 58984,
+   "kills": [
+    "Kagerō",
+    "Aoba",
+    "Akatsuki",
+    "Shiratsuyu"
+   ],
+   "sunk": true,
+   "sunk_by": "Aoba",
+   "sunk_how": "CA HE",
+   "by_type": {
+    "DD torpedoes": 28792,
+    "CA HE": 25565,
+    "DD HE": 2001,
+    "fire": 532,
+    "flooding": 444
+   },
+   "length_s": 604,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.33,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 175,
+     "ship": "Aoba",
+     "cls": "CA",
+     "kind": "203 mm HE",
+     "damage": 4608,
+     "n": 3,
+     "aspect": "angled",
+     "km": 5.7,
+     "speed": 85,
+     "region": "E"
+    },
+    {
+     "clock": 323,
+     "ship": "Shiratsuyu",
+     "cls": "DD",
+     "kind": "torpedoes",
+     "damage": 28792,
+     "n": 3,
+     "aspect": "angled",
+     "km": 2.9,
+     "speed": 50,
+     "region": "E"
+    }
+   ],
+   "classes": {
+    "Kansas": "BB",
+    "San Diego": "CA",
+    "ARP Takao": "CA",
+    "Bridgeport": "CA",
+    "Yimeng": "BB",
+    "Ibuki": "CA",
+    "Minekaze": "DD",
+    "Kamikaze": "DD",
+    "Shinonome": "DD",
+    "Furutaka": "CA",
+    "Aoba": "CA",
+    "Kagerō": "DD",
+    "Hatsuharu": "DD",
+    "Fubuki": "DD",
+    "Shiratsuyu": "DD",
+    "Akatsuki": "DD",
+    "Myōkō": "CA",
+    "Maya": "CA",
+    "Mogami": "CA",
+    "Yūdachi": "DD",
+    "Mutsuki": "DD",
+    "Asashio": "DD",
+    "Akizuki": "DD",
+    "Azuma": "CA",
+    "Musashi": "BB",
+    "Atago": "CA"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "broadside",
+    "value": 0.33,
+    "target": 0.45,
+    "met": true,
+    "text": "Gun damage taken while broadside to the shooter: 33% this battle, goal ≤ 45% (met; average was 51%)"
+   }
+  ],
+  "started": "08.12.2026 19:28:56",
+  "map": "The Solomons",
+  "replay": "20261208_192856_PVSC108-Ignacio-Allende_s13_WW2_OP2.wowsreplay"
+ }
+}

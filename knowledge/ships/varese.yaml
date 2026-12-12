@@ -1,0 +1,38 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# No wiki page found; numbers only.
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISC710
+name: "Varese"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: api
+
+firepower:
+  main_caliber_mm: 320
+  shells: [AP]
+  reload_s: 25.0
+  range_km: 18.4
+
+torpedoes:
+  range_km: 8
+  speed_kt: 72
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 13.5
+  air_km: 10
+
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 8 km (72 kt, seen at 1.7 km)"
+  - "Spotted at 13.5 km by ships (base)"

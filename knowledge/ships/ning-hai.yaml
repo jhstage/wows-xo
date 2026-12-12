@@ -1,0 +1,48 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Ning_Hai
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSC503
+name: "Ning Hai"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 19
+  notes: "Belt 25 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 140
+  shells: [AP, HE]
+  he_pen_mm: 23
+  reload_s: 8.0
+  range_km: 12.7
+
+torpedoes:
+  range_km: 7
+  speed_kt: 57
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 9.9
+  air_km: 3.3
+
+gimmick: "Torpedoes are available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 7 km (57 kt, seen at 1.2 km)"
+  - "Spotted at 9.9 km by ships (base)"
+weaknesses:
+  - "Low rate of fire on the main battery"
+  - "Low survivability"

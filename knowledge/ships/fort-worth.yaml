@@ -1,0 +1,73 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Fort_Worth
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASC729
+name: "Fort Worth"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 27
+  deck_mm: 27
+  notes: "Belt 191 mm; ends overmatched by 386 mm+ guns"
+
+firepower:
+  main_caliber_mm: 254
+  shells: [AP, HE]
+  he_pen_mm: 42
+  reload_s: 20.0
+  range_km: 18.6
+  notes: "Secondary range 7 km"
+
+torpedoes:
+  range_km: 9.2
+  speed_kt: 55
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 15.6
+  air_km: 8.9
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 304 hp/s"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: reload_booster
+    notes: "Main Battery Reload Booster: 50%, timed, 65.0s total usage time, 5.0s cooldown"
+  - name: radar
+    range_km: 10
+    duration_s: 35
+    notes: "Surveillance Radar: 10km, 3 charges, 35.0s action, 120.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "Large HP pool"
+threat:
+  DD: 3
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 10 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 9.2 km (55 kt, seen at 1.1 km)"
+  - "Spotted at 15.6 km by ships (base)"
+weaknesses:
+  - "Reduced number of Repair Party consumable charges"
+  - "High detectability"

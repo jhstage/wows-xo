@@ -1,0 +1,53 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Foca
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISS106
+name: "Foca"
+class: SS
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 13
+  deck_mm: 10
+  notes: "Belt 16 mm; ends overmatched by 186 mm+ guns"
+
+torpedoes:
+  range_km: 9
+  speed_kt: 60
+  detect_km: 1.4
+  deep_water: false
+
+concealment:
+  surface_km: 6.2
+  air_km: 2.1
+
+consumables:
+  - name: other
+    duration_s: 60
+    notes: "Submarine Surveillance: 60.0s action, 120.0s cooldown"
+  - name: reload_booster
+    duration_s: 30
+    notes: "Main Battery Reload Booster: 3 charges, 30.0s action, 100.0s cooldown"
+  - name: smoke
+    duration_s: 25
+    notes: "Exhaust Smoke Generator: 3 charges, 25.0s action, 80.0s cooldown"
+
+gimmick: "Exhaust Smoke Generator consumable available"
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 9 km (60 kt, seen at 1.4 km)"
+  - "Spotted at 6.2 km by ships (base)"
+weaknesses:
+  - "Low torpedo speed"
+  - "Low dive capacity"

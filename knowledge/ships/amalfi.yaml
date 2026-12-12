@@ -1,0 +1,67 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Amalfi
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISC108
+name: "Amalfi"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 27
+  notes: "Belt 150 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, SAP]
+  sap_pen_mm: 54.9
+  reload_s: 15.8
+  range_km: 16.1
+  notes: "Secondary range 6.6 km"
+
+torpedoes:
+  range_km: 12
+  speed_kt: 51
+  detect_km: 1
+  deep_water: false
+
+concealment:
+  surface_km: 14
+  air_km: 8.7
+
+consumables:
+  - name: smoke
+    duration_s: 40
+    notes: "Exhaust Smoke Generator: 2 charges, 40.0s action, 180.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 192.5 hp/s"
+  - name: other
+    duration_s: 20
+    notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
+
+gimmick: "Great damage per salvo"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (51 kt, seen at 1 km)"
+  - "Spotted at 14 km by ships (base)"
+weaknesses:
+  - "Low rate of fire"
+  - "High detectability"
+  - "Hydroacoustic Search consumable unavailable"

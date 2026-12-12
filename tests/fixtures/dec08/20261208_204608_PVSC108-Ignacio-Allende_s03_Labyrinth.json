@@ -1,0 +1,352 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 4180621264,
+    "relation": 1,
+    "id": 268626402,
+    "name": "Player1"
+   },
+   {
+    "shipId": 4180588336,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3540989936,
+    "relation": 1,
+    "id": 402866342,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4282333168,
+    "relation": 1,
+    "id": 268688619,
+    "name": "Player4"
+   },
+   {
+    "shipId": 3666818896,
+    "relation": 1,
+    "id": 402822402,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4181636432,
+    "relation": 0,
+    "id": 268554093,
+    "name": "Captain"
+   },
+   {
+    "shipId": 4076779344,
+    "relation": 1,
+    "id": 402669406,
+    "name": "Player6"
+   },
+   {
+    "shipId": 3448747280,
+    "relation": 1,
+    "id": 1,
+    "name": "IDS_OP_01_03_CARRIER"
+   },
+   {
+    "shipId": 4291049456,
+    "relation": 1,
+    "id": 2,
+    "name": "IDS_OP_01_03_TR_CONS"
+   },
+   {
+    "shipId": 4293146608,
+    "relation": 1,
+    "id": 3,
+    "name": "IDS_OP_01_03_TR_AMMO"
+   },
+   {
+    "shipId": 3439605008,
+    "relation": 1,
+    "id": 4,
+    "name": "IDS_OP_01_03_TR_AVIA"
+   },
+   {
+    "shipId": 4065212112,
+    "relation": 2,
+    "id": 5,
+    "name": "IDS_OP_01_03_EN_11"
+   },
+   {
+    "shipId": 4285445840,
+    "relation": 2,
+    "id": 6,
+    "name": "IDS_OP_01_03_EN_12"
+   },
+   {
+    "shipId": 3762239184,
+    "relation": 2,
+    "id": 7,
+    "name": "IDS_OP_01_03_EN_13"
+   },
+   {
+    "shipId": 4181604048,
+    "relation": 2,
+    "id": 8,
+    "name": "IDS_OP_01_03_EN_61"
+   },
+   {
+    "shipId": 4255037136,
+    "relation": 2,
+    "id": 9,
+    "name": "IDS_OP_01_03_EN_62"
+   },
+   {
+    "shipId": 3751786192,
+    "relation": 2,
+    "id": 10,
+    "name": "IDS_OP_01_03_EN_C1"
+   },
+   {
+    "shipId": 3550459600,
+    "relation": 2,
+    "id": 11,
+    "name": "IDS_OP_01_03_EN_C2"
+   }
+  ],
+  "playerVehicle": "PVSC108-Ignacio-Allende",
+  "mapDisplayName": "s03_Labyrinth",
+  "mapName": "spaces/s03_Labyrinth",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "PCVO003_OP_01_03_s03_Labyrinth_MEDIUM_LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 20:46:08",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Ignacio Allende",
+  "map": "Labyrinth ",
+  "started": "08.12.2026 20:46:08",
+  "taken": 3798,
+  "hits": 3,
+  "sources": [
+   {
+    "ship": "Atago",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 2399,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 2399,
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "ship": "Kagerō",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 781,
+    "types": [
+     {
+      "type": "127 mm HE",
+      "damage": 781,
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "ship": "Shimanto",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 618,
+    "types": [
+     {
+      "type": "secondaries",
+      "damage": 618,
+      "hits": 1
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "CA HE",
+    "damage": 2399,
+    "share": 0.63
+   },
+   {
+    "type": "DD HE",
+    "damage": 781,
+    "share": 0.21
+   },
+   {
+    "type": "CA secondaries",
+    "damage": 618,
+    "share": 0.16
+   }
+  ]
+ },
+ "record": {
+  "ship": "Ignacio Allende",
+  "facts": {
+   "our_ship": "Ignacio Allende (CA)",
+   "battle": {
+    "map": "Labyrinth ",
+    "mode": "Operation",
+    "length": "10:10",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "3.8k",
+    "hits": 3,
+    "by_type": [
+     "CA HE 63% (2.4k)",
+     "DD HE 21% (781)",
+     "CA secondaries 16% (618)"
+    ],
+    "by_ship": [
+     "Atago: 2.4k (203 mm HE 2.4k)",
+     "Kagerō: 781 (127 mm HE 781)",
+     "Shimanto: 618 (secondaries 618)"
+    ]
+   },
+   "big_hits": [
+    "9:52 Atago: 203 mm HE 2.4k, we were broadside to it (74°) at 3.4 km, at 89% of our top speed, in C"
+   ],
+   "exposure": [
+    "63% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 33% of the time one was within 15 km (9:40 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in NE",
+    "1:26 we sank Mogami",
+    "1:57 we sank Kii",
+    "5:31 we sank Zaō",
+    "5:32 first damage taken: Shimanto, secondaries",
+    "9:52 half of all damage taken by now",
+    "9:52 big hit from Atago",
+    "10:10 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 72.1k damage: Atago 38.9k, Zaō 12.9k",
+    "we sank Mogami, Kii, Zaō",
+    "we survived the battle",
+    "no torpedoes damage taken",
+    "no fire damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Battles sunk: 75% over your last 4 battles; goal ≤ 50% (standard 30%)",
+     "this_battle": "Battles sunk: 0% this battle, goal ≤ 50% (met; average was 75%)",
+     "drill": "below half health, step back behind the second line and let the ships that out-tank you lead"
+    },
+    {
+     "goal": "Damage taken from torpedoes: 29% over your last 4 battles; goal ≤ 20% (standard 15%)",
+     "this_battle": "Damage taken from torpedoes: 0% this battle, goal ≤ 20% (met; average was 29%)",
+     "drill": "inside a DD's or cruiser's torpedo range while it is unspotted, change course or speed within its reaction time; never sail straight toward its last known position"
+    }
+   ],
+   "attacker_facts": {
+    "Atago": [
+     "Its 203 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 203 mm AP can citadel you broadside; your 152 mm guns are lighter",
+     "Your 152 mm AP bounces off its 25 mm bow when angled: wait for broadside or use HE",
+     "Its HE (34 mm pen) gets through your 25 mm ends"
+    ],
+    "Kagerō": [
+     "Sees you first: you're spotted at ~9.9 km, it only at ~5.2 km",
+     "You outrange it by 5.7 km (15.1 vs its 9.4)",
+     "Its HE (21 mm pen) can't get through your 25 mm ends: only fires and superstructure",
+     "Can torp you unspotted: torps reach 10 km, 67 kt, seen 1.7 km out, ~10 s to react; it's seen at ~5.2 km"
+    ],
+    "Shimanto": [
+     "Its 150 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Your 152 mm AP bounces off its 25 mm bow when angled: wait for broadside or use HE",
+     "Its HE (30 mm pen) gets through your 25 mm ends",
+     "Can torp you unspotted: torps reach 15 km, 57 kt, seen 1.7 km out, ~11 s to react; it's seen at ~9.8 km"
+    ]
+   },
+   "costs_to_report": []
+  },
+  "meta": {
+   "taken": 3798,
+   "dealt": 72107,
+   "kills": [
+    "Mogami",
+    "Kii",
+    "Zaō"
+   ],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "CA HE": 2399,
+    "DD HE": 781,
+    "CA secondaries": 618
+   },
+   "length_s": 610,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.63,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 592,
+     "ship": "Atago",
+     "cls": "CA",
+     "kind": "203 mm HE",
+     "damage": 2399,
+     "n": 1,
+     "aspect": "broadside",
+     "km": 3.4,
+     "speed": 89,
+     "region": "C"
+    }
+   ],
+   "classes": {
+    "Lion": "BB",
+    "Roon": "CA",
+    "Indiana": "BB",
+    "Jean Bart B": "BB",
+    "North Carolina": "BB",
+    "Cherbourg": "CA",
+    "Kitakaze": "DD",
+    "Mogami": "CA",
+    "Kii": "BB",
+    "Akizuki": "DD",
+    "Atago": "CA",
+    "Kaga": "CV",
+    "Shinano": "CV",
+    "Shimanto": "CA",
+    "Zaō": "CA",
+    "Ibuki": "CA",
+    "Takahashi": "CA",
+    "Kagerō": "DD",
+    "Tone": "CA",
+    "Iwami": "BB",
+    "Hyūga": "BB"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "sunk",
+    "value": 0.0,
+    "target": 0.5,
+    "met": true,
+    "text": "Battles sunk: 0% this battle, goal ≤ 50% (met; average was 75%)"
+   },
+   {
+    "key": "torpedoes",
+    "value": 0.0,
+    "target": 0.2,
+    "met": true,
+    "text": "Damage taken from torpedoes: 0% this battle, goal ≤ 20% (met; average was 29%)"
+   }
+  ],
+  "started": "08.12.2026 20:46:08",
+  "map": "Labyrinth ",
+  "replay": "20261208_204608_PVSC108-Ignacio-Allende_s03_Labyrinth.wowsreplay"
+ }
+}

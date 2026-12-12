@@ -1,0 +1,360 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 3752736112,
+    "relation": 1,
+    "id": 402855621,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3540989744,
+    "relation": 1,
+    "id": 268527657,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3720263664,
+    "relation": 1,
+    "id": 402657194,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4288559088,
+    "relation": 1,
+    "id": 402873582,
+    "name": "Player4"
+   },
+   {
+    "shipId": 3761190608,
+    "relation": 1,
+    "id": 268493777,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4276041040,
+    "relation": 0,
+    "id": 402682962,
+    "name": "Captain"
+   },
+   {
+    "shipId": 3540989136,
+    "relation": 1,
+    "id": 268572819,
+    "name": "Player6"
+   },
+   {
+    "shipId": 3751720752,
+    "relation": 1,
+    "id": 268551417,
+    "name": "Player7"
+   },
+   {
+    "shipId": 4277057328,
+    "relation": 1,
+    "id": 402654107,
+    "name": "Player8"
+   },
+   {
+    "shipId": 3761190608,
+    "relation": 2,
+    "id": 268454730,
+    "name": ":Huaqing:"
+   },
+   {
+    "shipId": 3540989136,
+    "relation": 2,
+    "id": 268454731,
+    "name": ":Souchon:"
+   },
+   {
+    "shipId": 3751720752,
+    "relation": 2,
+    "id": 268454732,
+    "name": ":Arminjon:"
+   },
+   {
+    "shipId": 3540989744,
+    "relation": 2,
+    "id": 268454733,
+    "name": ":Radford:"
+   },
+   {
+    "shipId": 4181669872,
+    "relation": 2,
+    "id": 268454734,
+    "name": ":Zenker:"
+   },
+   {
+    "shipId": 4277057328,
+    "relation": 2,
+    "id": 268454735,
+    "name": ":Millo:"
+   },
+   {
+    "shipId": 3752736112,
+    "relation": 2,
+    "id": 268454736,
+    "name": ":Pakenham:"
+   },
+   {
+    "shipId": 4288559088,
+    "relation": 2,
+    "id": 268454737,
+    "name": ":Jellicoe:"
+   },
+   {
+    "shipId": 4276008240,
+    "relation": 2,
+    "id": 268454738,
+    "name": ":Miaoulis:"
+   }
+  ],
+  "playerVehicle": "PVSB018-Ipiranga",
+  "mapDisplayName": "56_AngelWings",
+  "mapName": "spaces/56_AngelWings",
+  "gameType": "CooperativeBattle",
+  "matchGroup": "cooperative",
+  "scenario": "domination_3point_coop",
+  "playersPerTeam": 9,
+  "dateTime": "08.12.2026 16:54:09",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Ipiranga",
+  "map": "Sunset Isles",
+  "started": "08.12.2026 16:54:09",
+  "taken": 18652,
+  "hits": 13,
+  "sources": [
+   {
+    "ship": "Kriti",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 15390,
+    "types": [
+     {
+      "type": "152 mm AP",
+      "damage": 13799,
+      "hits": 1
+     },
+     {
+      "type": "fire",
+      "damage": 1591,
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "ship": "Mahan",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 1782,
+    "types": [
+     {
+      "type": "127 mm HE",
+      "damage": 1782,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Musashi",
+    "cls": "BB",
+    "enemy": true,
+    "damage": 1480,
+    "types": [
+     {
+      "type": "460 mm AP",
+      "damage": 1480,
+      "hits": 1
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "CA AP",
+    "damage": 13799,
+    "share": 0.74
+   },
+   {
+    "type": "DD HE",
+    "damage": 1782,
+    "share": 0.1
+   },
+   {
+    "type": "fire",
+    "damage": 1591,
+    "share": 0.09
+   },
+   {
+    "type": "BB AP",
+    "damage": 1480,
+    "share": 0.08
+   }
+  ]
+ },
+ "record": {
+  "ship": "Ipiranga",
+  "facts": {
+   "our_ship": "Ipiranga (BB)",
+   "battle": {
+    "map": "Sunset Isles",
+    "mode": "Co-op",
+    "length": "5:47",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "18.7k",
+    "hits": 13,
+    "by_type": [
+     "CA AP 74% (13.8k)",
+     "DD HE 10% (1.8k)",
+     "fire 9% (1.6k)",
+     "BB AP 8% (1.5k)"
+    ],
+    "by_ship": [
+     "Kriti: 15.4k (152 mm AP 13.8k, fire 1.6k)",
+     "Mahan: 1.8k (127 mm HE 1.8k)",
+     "Musashi: 1.5k (460 mm AP 1.5k)"
+    ]
+   },
+   "big_hits": [
+    "2:29 Kriti: fire 1.6k (8 hits), at 81% of our top speed, in E",
+    "2:36 Kriti: 152 mm AP 13.8k, we were broadside to it (75°) at 1.6 km, at 76% of our top speed, in E"
+   ],
+   "exposure": [
+    "90% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 36% of the time one was within 15 km (4:35 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in SE",
+    "2:13 first damage taken: Musashi, 460 mm AP",
+    "2:29 big hit from Kriti",
+    "2:36 half of all damage taken by now",
+    "2:36 big hit from Kriti",
+    "2:49 we sank Mahan",
+    "3:49 we sank Kansas",
+    "5:47 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 47.1k damage: Kriti 23.7k, Mahan 5.5k",
+    "we sank Mahan, Kansas",
+    "we survived the battle",
+    "no torpedoes damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Gun damage taken while broadside to the shooter: 65% over your last 1 battle in any ship; goal ≤ 50% (standard 40%)",
+     "this_battle": "Gun damage taken while broadside to the shooter: 90% this battle, goal ≤ 50% (missed; average was 65%)",
+     "drill": "inside a shooter's gun range, keep within 30° of bow or stern to it; turn in before it fires, and show broadside only to shoot, for one salvo, then turn back"
+    }
+   ],
+   "attacker_facts": {
+    "Kriti": [
+     "Sees you first: you're spotted at ~11.9 km, it only at ~8.6 km",
+     "You outrange it by 4.7 km (18.7 vs its 14)",
+     "Its 152 mm AP can't overmatch your 32 mm bow (needs 458 mm): bow-on bounces it",
+     "Can torp you unspotted: torps reach 13.5 km, 86 kt, seen 1.8 km out, ~8 s to react; it's seen at ~8.6 km"
+    ],
+    "Mahan": [
+     "Sees you first: you're spotted at ~11.9 km, it only at ~6.5 km",
+     "You outrange it by 7 km (18.7 vs its 11.7)",
+     "Its HE (21 mm pen) can't get through your 32 mm ends: only fires and superstructure",
+     "Can torp you unspotted: torps reach 9.2 km, 55 kt, seen 1.1 km out, ~8 s to react; it's seen at ~6.5 km"
+    ],
+    "Musashi": [
+     "You see it first: it's spotted at ~13.7 km, you at ~11.9 km",
+     "Outranges you by 7.8 km (26.5 vs your 18.7)",
+     "Its 460 mm AP overmatches your 32 mm bow: angling won't bounce it",
+     "Your 356 mm AP bounces off its 32 mm bow when angled: wait for broadside or use HE"
+    ]
+   },
+   "costs_to_report": [
+    "Kriti: 15.4k (152 mm AP 13.8k, fire 1.6k)"
+   ],
+   "the_most_trouble": {
+    "ship": "Kriti",
+    "damage": "15.4k",
+    "weapon": "152 mm AP",
+    "type": "high-firepower cruiser",
+    "how_it_fights": "pours shells (often HE and fire) at range",
+    "against_it": "angle won't stop HE, so break line of sight or trade only from cover"
+   }
+  },
+  "meta": {
+   "taken": 18652,
+   "dealt": 47085,
+   "kills": [
+    "Mahan",
+    "Kansas"
+   ],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "CA AP": 13799,
+    "DD HE": 1782,
+    "fire": 1591,
+    "BB AP": 1480
+   },
+   "length_s": 347,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.9,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 149,
+     "ship": "Kriti",
+     "cls": "CA",
+     "kind": "fire",
+     "damage": 1591,
+     "n": 8,
+     "speed": 81,
+     "region": "E"
+    },
+    {
+     "clock": 156,
+     "ship": "Kriti",
+     "cls": "CA",
+     "kind": "152 mm AP",
+     "damage": 13799,
+     "n": 1,
+     "aspect": "broadside",
+     "km": 1.6,
+     "speed": 76,
+     "region": "E"
+    }
+   ],
+   "classes": {
+    "Huron": "DD",
+    "Friedrich Carl": "BB",
+    "San Diego": "CA",
+    "Mahan": "DD",
+    "Musashi": "BB",
+    "Yimeng": "BB",
+    "Mainz": "CA",
+    "Admiral Scheer": "CA",
+    "Kansas": "BB",
+    "Kriti": "CA"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "broadside",
+    "value": 0.9,
+    "target": 0.5,
+    "met": false,
+    "text": "Gun damage taken while broadside to the shooter: 90% this battle, goal ≤ 50% (missed; average was 65%)"
+   }
+  ],
+  "started": "08.12.2026 16:54:09",
+  "map": "Sunset Isles",
+  "replay": "20261208_165409_PVSB018-Ipiranga_56_AngelWings.wowsreplay"
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 4180588336,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player1"
+   },
+   {
+    "shipId": 4276041712,
+    "relation": 1,
+    "id": 268635749,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3540956368,
+    "relation": 1,
+    "id": 402695238,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4181636432,
+    "relation": 0,
+    "id": 268554093,
+    "name": "Captain"
+   },
+   {
+    "shipId": 4181669840,
+    "relation": 1,
+    "id": 402801692,
+    "name": "Player4"
+   },
+   {
+    "shipId": 4181636560,
+    "relation": 1,
+    "id": 268501437,
+    "name": "Player5"
+   },
+   {
+    "shipId": 3762239312,
+    "relation": 1,
+    "id": 268665470,
+    "name": "Player6"
+   },
+   {
+    "shipId": 3448747280,
+    "relation": 1,
+    "id": 1,
+    "name": "IDS_OP_01_03_CARRIER"
+   },
+   {
+    "shipId": 4291049456,
+    "relation": 1,
+    "id": 2,
+    "name": "IDS_OP_01_03_TR_CONS"
+   },
+   {
+    "shipId": 4293146608,
+    "relation": 1,
+    "id": 3,
+    "name": "IDS_OP_01_03_TR_AMMO"
+   },
+   {
+    "shipId": 3439605008,
+    "relation": 1,
+    "id": 4,
+    "name": "IDS_OP_01_03_TR_AVIA"
+   },
+   {
+    "shipId": 4065212112,
+    "relation": 2,
+    "id": 5,
+    "name": "IDS_OP_01_03_EN_11"
+   },
+   {
+    "shipId": 4285445840,
+    "relation": 2,
+    "id": 6,
+    "name": "IDS_OP_01_03_EN_12"
+   },
+   {
+    "shipId": 3762239184,
+    "relation": 2,
+    "id": 7,
+    "name": "IDS_OP_01_03_EN_13"
+   },
+   {
+    "shipId": 4181604048,
+    "relation": 2,
+    "id": 8,
+    "name": "IDS_OP_01_03_EN_61"
+   },
+   {
+    "shipId": 4255037136,
+    "relation": 2,
+    "id": 9,
+    "name": "IDS_OP_01_03_EN_62"
+   },
+   {
+    "shipId": 3751786192,
+    "relation": 2,
+    "id": 10,
+    "name": "IDS_OP_01_03_EN_C1"
+   },
+   {
+    "shipId": 3550459600,
+    "relation": 2,
+    "id": 11,
+    "name": "IDS_OP_01_03_EN_C2"
+   }
+  ],
+  "playerVehicle": "PVSC108-Ignacio-Allende",
+  "mapDisplayName": "s03_Labyrinth",
+  "mapName": "spaces/s03_Labyrinth",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "PCVO003_OP_01_03_s03_Labyrinth_MEDIUM_LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 20:33:27",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Ignacio Allende",
+  "map": "Labyrinth ",
+  "started": "08.12.2026 20:33:27",
+  "taken": 16567,
+  "hits": 12,
+  "sources": [
+   {
+    "ship": "Tone",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 15368,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 15368,
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "ship": "Akizuki",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 1199,
+    "types": [
+     {
+      "type": "100 mm HE",
+      "damage": 1199,
+      "hits": 2
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "CA HE",
+    "damage": 15368,
+    "share": 0.93
+   },
+   {
+    "type": "DD HE",
+    "damage": 1199,
+    "share": 0.07
+   }
+  ]
+ },
+ "record": {
+  "ship": "Ignacio Allende",
+  "facts": {
+   "our_ship": "Ignacio Allende (CA)",
+   "battle": {
+    "map": "Labyrinth ",
+    "mode": "Operation",
+    "length": "10:12",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "16.6k",
+    "hits": 12,
+    "by_type": [
+     "CA HE 93% (15.4k)",
+     "DD HE 7% (1.2k)"
+    ],
+    "by_ship": [
+     "Tone: 15.4k (203 mm HE 15.4k)",
+     "Akizuki: 1.2k (100 mm HE 1.2k)"
+    ]
+   },
+   "big_hits": [
+    "5:15 Tone: 203 mm HE 3.3k (2 hits), we were broadside to it (74°) at 11.7 km, at 76% of our top speed, in C",
+    "5:45 Tone: 203 mm HE 2.2k (2 hits), we were angled to it (31°) at 8.5 km, at 52% of our top speed, in C",
+    "5:59 Tone: 203 mm HE 3.3k (2 hits), we were bow-in to it (27°) at 6.3 km, at 84% of our top speed, in C",
+    "6:14 Tone: 203 mm HE 4.4k (2 hits), we were angled to it (46°) at 3.9 km, at 96% of our top speed, in C"
+   ],
+   "exposure": [
+    "27% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 53% of the time one was within 15 km (9:52 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in NE",
+    "4:45 first damage taken: Tone, 203 mm HE",
+    "5:15 big hit from Tone",
+    "5:59 half of all damage taken by now",
+    "5:59 big hit from Tone",
+    "6:14 big hit from Tone",
+    "6:26 we sank Tone",
+    "9:59 we sank Atago",
+    "10:12 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 79.4k damage: Tone 34.2k, Atago 18.2k",
+    "we sank Tone, Atago",
+    "we survived the battle",
+    "no torpedoes damage taken",
+    "no fire damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Damage taken from torpedoes: 39% over your last 3 battles; goal ≤ 25% (standard 15%)",
+     "this_battle": "Damage taken from torpedoes: 0% this battle, goal ≤ 25% (met; average was 39%)",
+     "drill": "inside a DD's or cruiser's torpedo range while it is unspotted, change course or speed within its reaction time; never sail straight toward its last known position"
+    },
+    {
+     "goal": "Damage dealt per damage taken: 1.1x over your last 3 battles; goal ≥ 1.6x (standard 2.0x)",
+     "this_battle": "Damage dealt per damage taken: 4.8x this battle, goal ≥ 1.6x (met; average was 1.1x)",
+     "drill": "open fire from beyond the range the target spots you at, and stop firing before you take return fire you can't angle against"
+    }
+   ],
+   "attacker_facts": {
+    "Tone": [
+     "Sees you first: you're spotted at ~9.9 km, it only at ~8.5 km",
+     "Its 203 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 203 mm AP can citadel you broadside; your 152 mm guns are lighter",
+     "Your 152 mm AP bounces off its 25 mm bow when angled: wait for broadside or use HE"
+    ],
+    "Akizuki": [
+     "Sees you first: you're spotted at ~9.9 km, it only at ~5.9 km",
+     "You outrange it by 2.6 km (15.1 vs its 12.5)",
+     "Its HE (30 mm pen) gets through your 25 mm ends, every 3 s",
+     "Can torp you unspotted: torps reach 10 km, 67 kt, seen 1.7 km out, ~10 s to react; it's seen at ~5.9 km"
+    ]
+   },
+   "costs_to_report": [
+    "Tone: 15.4k (203 mm HE 15.4k)"
+   ],
+   "the_most_trouble": {
+    "ship": "Tone",
+    "damage": "15.4k",
+    "weapon": "203 mm HE",
+    "type": "support cruiser",
+    "how_it_fights": "torpedoes or aircraft at short range",
+    "against_it": "keep it beyond its torpedo range"
+   }
+  },
+  "meta": {
+   "taken": 16567,
+   "dealt": 79419,
+   "kills": [
+    "Tone",
+    "Atago"
+   ],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "CA HE": 15368,
+    "DD HE": 1199
+   },
+   "length_s": 612,
+   "stopped_s": 0,
+   "broadside_gun_share": 0.27,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 315,
+     "ship": "Tone",
+     "cls": "CA",
+     "kind": "203 mm HE",
+     "damage": 3297,
+     "n": 2,
+     "aspect": "broadside",
+     "km": 11.7,
+     "speed": 76,
+     "region": "C"
+    },
+    {
+     "clock": 345,
+     "ship": "Tone",
+     "cls": "CA",
+     "kind": "203 mm HE",
+     "damage": 2198,
+     "n": 2,
+     "aspect": "angled",
+     "km": 8.5,
+     "speed": 52,
+     "region": "C"
+    },
+    {
+     "clock": 359,
+     "ship": "Tone",
+     "cls": "CA",
+     "kind": "203 mm HE",
+     "damage": 3297,
+     "n": 2,
+     "aspect": "bow-in",
+     "km": 6.3,
+     "speed": 84,
+     "region": "C"
+    },
+    {
+     "clock": 374,
+     "ship": "Tone",
+     "cls": "CA",
+     "kind": "203 mm HE",
+     "damage": 4378,
+     "n": 2,
+     "aspect": "angled",
+     "km": 3.9,
+     "speed": 96,
+     "region": "C"
+    }
+   ],
+   "classes": {
+    "Roon": "CA",
+    "Iowa": "BB",
+    "Tianjin": "CA",
+    "Monarch": "BB",
+    "Chapayev": "CA",
+    "Gascogne": "BB",
+    "Kitakaze": "DD",
+    "Mogami": "CA",
+    "Kii": "BB",
+    "Akizuki": "DD",
+    "Atago": "CA",
+    "Kaga": "CV",
+    "Shinano": "CV",
+    "Shimanto": "CA",
+    "Zaō": "CA",
+    "Ibuki": "CA",
+    "Tone": "CA",
+    "Takahashi": "CA",
+    "Shiratsuyu": "DD",
+    "Kagerō": "DD",
+    "Minegumo": "DD"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "torpedoes",
+    "value": 0.0,
+    "target": 0.25,
+    "met": true,
+    "text": "Damage taken from torpedoes: 0% this battle, goal ≤ 25% (met; average was 39%)"
+   },
+   {
+    "key": "trade",
+    "value": 4.793806965654615,
+    "target": 1.5623627787667633,
+    "met": true,
+    "text": "Damage dealt per damage taken: 4.8x this battle, goal ≥ 1.6x (met; average was 1.1x)"
+   }
+  ],
+  "started": "08.12.2026 20:33:27",
+  "map": "Labyrinth ",
+  "replay": "20261208_203327_PVSC108-Ignacio-Allende_s03_Labyrinth.wowsreplay"
+ }
+}

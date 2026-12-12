@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:20_de_Julio
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSD010
+name: "20 de Julio"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP]
+  reload_s: 3.2
+  range_km: 12.7
+
+torpedoes:
+  range_km: 10
+  speed_kt: 62
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 7.7
+  air_km: 2.9
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 188 hp/s"
+  - name: reload_booster
+    notes: "Main Battery Reload Booster: 5.0s cooldown"
+
+gimmick: "Combat instruction: Main battery AP damage +50%"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10 km (62 kt, seen at 1.1 km)"
+  - "Spotted at 7.7 km by ships (base)"
+weaknesses:
+  - "No access to HE shells"
+  - "No access to Smoke Screen"

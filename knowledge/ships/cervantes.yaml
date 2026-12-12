@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Cervantes
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSD016
+name: "Cervantes"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP]
+  reload_s: 4.2
+  range_km: 11.7
+
+torpedoes:
+  range_km: 8
+  speed_kt: 59
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 6.8
+  air_km: 2.9
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 2 charges, 20.0s action, 80.0s cooldown, 107 hp/s"
+  - name: reload_booster
+    notes: "Main Battery Reload Booster: 5.0s cooldown"
+
+gimmick: "Access to Repair Party"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (59 kt, seen at 1.2 km)"
+  - "Spotted at 6.8 km by ships (base)"
+weaknesses:
+  - "No access to HE shells"
+  - "No access to Smoke Screen"

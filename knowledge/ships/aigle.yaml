@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Aigle
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PFSD506
+name: "Aigle"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 139
+  shells: [AP, HE]
+  he_pen_mm: 23
+  reload_s: 4.8
+  range_km: 12.8
+
+torpedoes:
+  range_km: 8
+  speed_kt: 57
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 7.5
+  air_km: 3.5
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Great damage per salvo"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (57 kt, seen at 1.2 km)"
+  - "Spotted at 7.5 km by ships (base)"
+weaknesses:
+  - "Low gun traverse speed"
+  - "High detectability"

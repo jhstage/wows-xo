@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Hawkins
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSC205
+name: "Hawkins"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 13
+  deck_mm: 16
+  notes: "Belt 76 mm; ends overmatched by 186 mm+ guns"
+
+firepower:
+  main_caliber_mm: 190
+  shells: [AP, HE]
+  he_pen_mm: 48
+  reload_s: 9.8
+  range_km: 13.9
+  notes: "Secondary range 4.3 km"
+
+torpedoes:
+  range_km: 7
+  speed_kt: 59
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 11.5
+  air_km: 6.4
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 139 hp/s"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+
+gimmick: "Enhanced repair party"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 7 km (59 kt, seen at 1.2 km)"
+  - "Spotted at 11.5 km by ships (base)"
+weaknesses:
+  - "Slow speed"
+  - "Poor damage per minute"

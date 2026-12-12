@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:St.%C2%A0Vincent
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB210
+name: "St. Vincent"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 40
+  notes: "Belt 32 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 457
+  shells: [AP, HE]
+  he_pen_mm: 76
+  reload_s: 30.0
+  range_km: 20.5
+  notes: "Secondary range 7.3 km"
+
+torpedoes:
+  range_km: 10
+  speed_kt: 69
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 16.2
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 100.0s cooldown, 1588 hp/s"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: dfaa
+    duration_s: 40
+    notes: "Defensive AA Fire: 3 charges, 40.0s action, 80.0s cooldown"
+
+gimmick: "Accurate guns with battlecruiser dispersion"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 10 km (69 kt, seen at 1.7 km)"
+  - "Spotted at 16.2 km by ships (base)"
+weaknesses:
+  - "Weak, easily overmatched bow and stern plating"
+  - "Low torpedo protection"

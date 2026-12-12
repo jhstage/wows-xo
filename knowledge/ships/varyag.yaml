@@ -1,0 +1,42 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Varyag
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSC513
+name: "Varyag"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 25
+  reload_s: 6.4
+  range_km: 11
+  notes: "Secondary range 3.2 km"
+
+concealment:
+  surface_km: 10.7
+  air_km: 4.3
+
+gimmick: "High firing accuracy"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 10.7 km by ships (base)"
+weaknesses:
+  - "No torpedo armament available"
+  - "Short main battery firing range"

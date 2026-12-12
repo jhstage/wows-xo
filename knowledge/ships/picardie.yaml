@@ -1,0 +1,50 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Picardie
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PFSB548
+name: "Picardie"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 32
+  notes: "Belt 180 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 51
+  reload_s: 27.3
+  range_km: 22.7
+  notes: "Secondary range 7.6 km"
+
+concealment:
+  surface_km: 13.9
+  air_km: 9.2
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 267 hp/s"
+  - name: reload_booster
+    duration_s: 20
+    notes: "Main Battery Reload Booster: 4 charges, 20.0s action, 120.0s cooldown"
+
+gimmick: "Low detectability"
+threat:
+  DD: 2
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 13.9 km by ships (base)"
+weaknesses:
+  - "Low firing accuracy"
+  - "Small HP pool"

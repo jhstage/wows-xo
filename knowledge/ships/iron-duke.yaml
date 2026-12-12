@@ -1,0 +1,51 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Iron_Duke
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PBSB105
+name: "Iron Duke"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 19
+  deck_mm: 44
+  notes: "Belt 305 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 343
+  shells: [AP, HE]
+  he_pen_mm: 86
+  reload_s: 30.0
+  range_km: 16.8
+  notes: "Secondary range 4.3 km"
+
+concealment:
+  surface_km: 14.5
+  air_km: 8
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 206 hp/s"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "HE pen 86 mm and heavy HE salvos; thick 44 mm deck."
+playstyle: "HE-spam battleship at mid range."
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+counters:
+  - "Long shell flight time: dodge"
+  - "Slow traverse: flank it"
+weaknesses:
+  - "Long shell flight time"
+  - "Slow traverse"

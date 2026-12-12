@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Almirante_Barroso
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSC102
+name: "Almirante Barroso"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 10
+  notes: "Belt 16 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP]
+  reload_s: 5.6
+  range_km: 10.1
+  notes: "Secondary range 3.5 km"
+
+concealment:
+  surface_km: 8.6
+  air_km: 3.3
+
+consumables:
+  - name: heal
+    duration_s: 10
+    notes: "Repair Party: 4 charges, 10.0s action, 80.0s cooldown, 76.5 hp/s"
+
+gimmick: "Repair party consumables available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 1
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 8.6 km by ships (base)"
+weaknesses:
+  - "Weak armor"
+  - "Only AP shells are available"
+  - "Shooting accurately over long ranges is challenging"

@@ -1,0 +1,57 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Serrano
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PVSD014
+name: "Serrano"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 10
+  notes: "Belt 10 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP]
+  reload_s: 2.8
+  range_km: 10.5
+
+torpedoes:
+  range_km: 6
+  speed_kt: 53
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 6.3
+  air_km: 2.3
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 2 charges, 20.0s action, 80.0s cooldown, 83 hp/s"
+
+gimmick: "AP-only destroyer (no HE) with Repair Party and Engine Boost; 2.8 s reload."
+playstyle: "Knife-fight DD: AP into cruiser and DD sides, heal through trades."
+threat:
+  DD: 1
+  CA: 2
+  BB: 2
+  SS: 1
+counters:
+  - "No smoke: spot it and focus"
+  - "No HE, so it can't set fires"
+  - "6 km torpedoes: stay at range"
+weaknesses:
+  - "No smoke"
+  - "No HE"

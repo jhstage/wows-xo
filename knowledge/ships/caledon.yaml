@@ -1,0 +1,53 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Caledon
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSC103
+name: "Caledon"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 16
+  notes: "Belt 76 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP]
+  reload_s: 6.4
+  range_km: 11.8
+
+torpedoes:
+  range_km: 6
+  speed_kt: 53
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 9.8
+  air_km: 3.9
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 87.5 hp/s"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 6 km (53 kt, seen at 1.1 km)"
+  - "Spotted at 9.8 km by ships (base)"
+weaknesses:
+  - "Only AP shells available"
+  - "Shooting accurately over long ranges is challenging"
+  - "Weak armor"

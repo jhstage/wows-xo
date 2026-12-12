@@ -1,0 +1,39 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Independencia
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PVSA710
+name: "Independencia"
+class: CV
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 30
+  notes: "Belt 21 mm; ends overmatched by 272 mm+ guns"
+
+concealment:
+  surface_km: 11.4
+  air_km: 9.7
+
+consumables:
+  - name: fighter
+    duration_s: 600
+    notes: "Patrol Fighter: 4 charges, 600.0s action, 40.0s cooldown"
+
+gimmick: "Large HP pool for each aircraft"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 11.4 km by ships (base)"
+weaknesses:
+  - "Low ship speed"
+  - "Small HP pool"

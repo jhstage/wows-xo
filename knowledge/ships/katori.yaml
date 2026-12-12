@@ -1,0 +1,54 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Katori
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSC503
+name: "Katori"
+class: CA
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 6
+  deck_mm: 6
+  notes: "Belt 6 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 140
+  shells: [AP, HE]
+  he_pen_mm: 23
+  reload_s: 7.0
+  range_km: 13.5
+  notes: "Secondary range 3.5 km"
+
+torpedoes:
+  range_km: 7
+  speed_kt: 57
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 10.7
+  air_km: 6.4
+
+consumables:
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+
+gimmick: "Pro 1: Access to the Aiming systems Mod 0 upgrade"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Torpedoes reach 7 km (57 kt, seen at 1.2 km)"
+  - "Spotted at 10.7 km by ships (base)"
+weaknesses:
+  - "Con 1: Low damage per minute"
+  - "Con 2: Low speed"

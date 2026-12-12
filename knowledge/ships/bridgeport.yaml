@@ -1,0 +1,56 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Bridgeport
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASC708
+name: "Bridgeport"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 27
+  deck_mm: 27
+  notes: "Belt 152 mm; ends overmatched by 386 mm+ guns"
+
+firepower:
+  main_caliber_mm: 203
+  shells: [AP, HE]
+  he_pen_mm: 34
+  reload_s: 13.0
+  range_km: 16
+  notes: "Secondary range 6.6 km"
+
+concealment:
+  surface_km: 11.7
+  air_km: 7.3
+
+consumables:
+  - name: reload_booster
+    notes: "Main Battery Reload Booster: 50%, timed, 80.0s total usage time, 5.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 209.5 hp/s"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+
+gimmick: "Timed Main Battery Reload Booster consumable available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 11.7 km by ships (base)"
+weaknesses:
+  - "No torpedo armament or access to Surveillance Radar"
+  - "Lower base damage output than Baltimore"
+  - "Lower manuverability than Baltimore"

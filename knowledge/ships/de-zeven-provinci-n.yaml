@@ -1,0 +1,49 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:De_Zeven_Provinci%C3%ABn
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PHSC508
+name: "De Zeven Provinciën"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 27
+  notes: "Belt 75 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 6.5
+  range_km: 16.1
+
+concealment:
+  surface_km: 11.5
+  air_km: 8.5
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 40.0s cooldown, 169 hp/s"
+
+gimmick: "All main battery turrets rotate 360 degrees"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 11.5 km by ships (base)"
+weaknesses:
+  - "Small HP pool"
+  - "Low damage per salvo"

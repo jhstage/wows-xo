@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Archipelago.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 04_Archipelago
+map_id: 2
+name: "Archipelago"
+size_km: 30
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 4.6
+  cover_pct: 32.1
+  open_pct: 34.5
+  farthest_km: 14.1
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.7, open_pct: 81.0, farthest_km: 13.5}
+    N: {land_pct: 2.2, cover_pct: 31.5, open_pct: 26.0, farthest_km: 9.4}
+    NE: {land_pct: 1.1, cover_pct: 9.1, open_pct: 28.5, farthest_km: 6.7}
+    W: {land_pct: 7.9, cover_pct: 64.1, open_pct: 0.0, farthest_km: 4.8}
+    C: {land_pct: 20.0, cover_pct: 97.4, open_pct: 0.0, farthest_km: 2.8}
+    E: {land_pct: 8.0, cover_pct: 72.4, open_pct: 0.0, farthest_km: 4.2}
+    SW: {land_pct: 0.0, cover_pct: 1.7, open_pct: 64.4, farthest_km: 14.1}
+    S: {land_pct: 2.2, cover_pct: 32.3, open_pct: 19.6, farthest_km: 8.4}
+    SE: {land_pct: 0.0, cover_pct: 0.1, open_pct: 77.4, farthest_km: 13.5}

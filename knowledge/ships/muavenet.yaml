@@ -1,0 +1,51 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Muavenet
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD205
+name: "Muavenet"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+firepower:
+  main_caliber_mm: 120
+  shells: [HE]
+  he_pen_mm: 20
+  reload_s: 5.0
+  range_km: 10.5
+
+torpedoes:
+  range_km: 7
+  speed_kt: 72
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 6.6
+  air_km: 2.7
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 90
+    notes: "Engine Boost: 4 charges, 90.0s action, 90.0s cooldown"
+
+gimmick: "High maneuverability"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 7 km (72 kt, seen at 1.6 km)"
+  - "Spotted at 6.6 km by ships (base)"
+weaknesses:
+  - "Only HE shells available"
+  - "Low Torpedo damage"

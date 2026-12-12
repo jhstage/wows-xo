@@ -1,0 +1,57 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:V-25
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSD102
+name: "V-25"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 9
+  deck_mm: 9
+  notes: "Belt 9 mm; ends overmatched by 129 mm+ guns"
+
+firepower:
+  main_caliber_mm: 105
+  shells: [HE]
+  he_pen_mm: 15
+  reload_s: 4.0
+  range_km: 8.3
+
+torpedoes:
+  range_km: 6
+  speed_kt: 49
+  detect_km: 0.9
+  deep_water: false
+
+concealment:
+  surface_km: 5.2
+  air_km: 2
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+
+gimmick: "Forward-facing torpedo tubes available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (49 kt, seen at 0.9 km)"
+  - "Spotted at 5.2 km by ships (base)"
+weaknesses:
+  - "Low HE shell damage"
+  - "Short dispersion time for smokescreen"

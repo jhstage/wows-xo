@@ -1,0 +1,44 @@
+# Copy to config.toml (git-ignored) and fill in.
+
+# Folder the client writes tempArenaInfo.json and .wowsreplay files into.
+# Leave unset to auto-detect the Steam install.
+# replays_dir = 'C:\Program Files (x86)\Steam\steamapps\common\World of Warships\replays'
+
+# Wargaming Public API application ID (https://developers.wargaming.net/).
+# Needed by `wows-advisor sync-ships` to map numeric shipIds to names/tier/class.
+# Can also be set with the WOWS_APP_ID environment variable.
+# wg_app_id = ''
+
+# API realm: na | eu | asia
+realm = 'na'
+
+# The XO briefing: a local model, through Ollama or any OpenAI-compatible server (docs/models.md).
+# Off: llm_enabled = false. The model must already be pulled (or loaded) in the server.
+# `wows-advisor model-check` suggests a preset for your graphics card and tests your models.
+# gemma4:e4b (6 GB) leaves the GPU room for the game; bigger models may cost frames.
+# llm_enabled = true
+# llm_model = 'gemma4:e4b'
+# After-action reports (after each battle) and the session report (when the game closes) run on a
+# bigger model, but only once the game client is closed; until then the AAR is written on llm_model
+# and the bigger model rewrites it later. 'auto': the first of gpt-oss:20b, gemma4:26b in Ollama.
+# llm_report_model = 'auto'
+# How much the after-action report says: 'short' (three lines measured from the replay, no model),
+# 'long' (the model's full report, on llm_model while the game runs), or 'short-then-long' (short
+# between battles, the full report once the game is closed, on llm_report_model or else llm_model).
+# coaching = 'short-then-long'
+# llm_provider = 'ollama'          # or 'openai': LM Studio, llama.cpp's llama-server, vLLM...
+# llm_url = 'http://127.0.0.1:11434'  # 'openai' default: 'http://127.0.0.1:1234/v1' (LM Studio)
+# llm_api_key = ''                 # only for servers that want one
+# llm_allow_remote = false         # true sends battle facts to a server on another machine
+# llm_briefing = true              # false: no briefing during play; the model only writes reports
+
+# Spoken callouts through Windows' own voice: wave warnings in operations (30 s and 10 s
+# before each learned wave), the XO's first target at load, and "minutes left" in PvP.
+# Off by default. No clicks needed: the voice runs from the advisor, not the page.
+# voice = true
+# voice_volume = 60          # 0-100
+# voice_rate = 1             # -10 (slow) to 10 (fast)
+# voice_name = 'Zira'        # part of an installed voice's name; unset: Windows' default
+# voice_device = 'Headset'   # part of an output device's name; unset: Windows' default at each line
+#                            # (wows-advisor voice-test --list shows the names)
+# voice_phases = [8]         # PvP: minutes left to call out; [] for none

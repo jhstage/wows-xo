@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Ocean.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 00_CO_ocean
+map_id: 0
+name: "Ocean"
+size_km: 36
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 0.0
+  cover_pct: 0.0
+  open_pct: 100.0
+  farthest_km: 144.0
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    N: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    NE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    W: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    C: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    E: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    SW: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    S: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}
+    SE: {land_pct: 0.0, cover_pct: 0.0, open_pct: 100.0, farthest_km: 144.0}

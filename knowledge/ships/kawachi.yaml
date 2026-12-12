@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Kawachi
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSB001
+name: "Kawachi"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 25
+  notes: "Belt 305 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  shells: [AP, HE]
+  he_pen_mm: 51
+  reload_s: 30.0
+  range_km: 10.9
+  notes: "Secondary range 3.2 km"
+
+concealment:
+  surface_km: 9.3
+  air_km: 6.7
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 179 hp/s"
+
+gimmick: "Respectable survivability: Distributed armor typical of same-era warships and large HP pool for the tier"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 9.3 km by ships (base)"
+weaknesses:
+  - "Poor mobility: Low speed and average handling"
+  - "Limited damage output: Four of her six turrets are wing turrets that cannot fire directly ahead or aft. Low firing range and effective DPM"
+  - "Vulnerable when not angled: Raised and thinly protected citadel roof, taking critical damage is likely should her armour be penetrated"

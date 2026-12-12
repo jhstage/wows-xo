@@ -1,0 +1,68 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Takahashi
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PJSC209
+name: "Takahashi"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: normal
+  bow_mm: 25
+  deck_mm: 27
+  notes: "Belt 105 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 150
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 15.0
+  range_km: 16.5
+  notes: "Secondary range 7 km"
+
+torpedoes:
+  range_km: 15
+  speed_kt: 57
+  detect_km: 1.7
+  deep_water: false
+
+concealment:
+  surface_km: 12.5
+  air_km: 8.5
+
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 217 hp/s"
+  - name: other
+    duration_s: 20
+    notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
+
+gimmick: "15 km torpedoes (57 kt) with heavy damage; heavy HE salvos."
+playstyle: "Long-range HE and torp area denial; hydro or AUX/torp coordination."
+threat:
+  DD: 1
+  CA: 2
+  BB: 3
+  SS: 2
+counters:
+  - "Weak armor: AP into it"
+  - "Slow torps: keep speed and change course after it fires"
+  - "Push it when its torps are reloading"
+weaknesses:
+  - "Weak armor"
+  - "Slow torpedoes"

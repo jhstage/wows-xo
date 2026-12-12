@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Somme
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSD519
+name: "Somme"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 113
+  shells: [AP, HE]
+  he_pen_mm: 19
+  reload_s: 4.5
+  range_km: 12.5
+
+torpedoes:
+  range_km: 10
+  speed_kt: 62
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 7
+  air_km: 3.3
+
+consumables:
+  - name: smoke
+    duration_s: 10
+    notes: "Short-Burst Smoke Generator: 6 charges, 10.0s action, 70.0s cooldown"
+  - name: hydro
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 charges, 180.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 10
+    notes: "Repair Party: 2 charges, 10.0s action, 80.0s cooldown, 184 hp/s"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 10 km (62 kt, seen at 1.3 km)"
+  - "Spotted at 7 km by ships (base)"
+weaknesses:
+  - "Low Speed"
+  - "Shooting accurately over long ranges is challenging"
+  - "Engine Boost consumable unavailable"

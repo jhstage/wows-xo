@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Acasta
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSD105
+name: "Acasta"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 10
+  notes: "Belt 10 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP, HE]
+  he_pen_mm: 20
+  reload_s: 5.0
+  range_km: 11.1
+
+torpedoes:
+  range_km: 6
+  speed_kt: 59
+  detect_km: 1.2
+  deep_water: false
+
+concealment:
+  surface_km: 6.6
+  air_km: 2.6
+
+consumables:
+  - name: smoke
+    duration_s: 10
+    notes: "Short-Burst Smoke Generator: 6 charges, 10.0s action, 70.0s cooldown"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (59 kt, seen at 1.2 km)"
+  - "Spotted at 6.6 km by ships (base)"
+weaknesses:
+  - "Low Speed"
+  - "Shooting accurately over long ranges is challenging"
+  - "Engine Boost consumable unavailable"

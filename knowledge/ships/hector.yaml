@@ -1,0 +1,62 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Hector
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PUSC509
+name: "Hector"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 27
+  notes: "Belt 114 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 133
+  shells: [AP, HE]
+  he_pen_mm: 22
+  reload_s: 6.7
+  range_km: 15.6
+
+torpedoes:
+  range_km: 12
+  speed_kt: 62
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 11.6
+  air_km: 7.4
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 688 hp/s"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 charges, 180.0s action, 120.0s cooldown"
+  - name: smoke
+    duration_s: 102
+    notes: "Crawling Smoke Generator: 3 charges, 102.0s action, 160.0s cooldown"
+
+gimmick: "High damage per minute"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (62 kt, seen at 1.3 km)"
+  - "Spotted at 11.6 km by ships (base)"
+weaknesses:
+  - "Low survivability"
+  - "Main battery shells have low armor penetration capabilities"

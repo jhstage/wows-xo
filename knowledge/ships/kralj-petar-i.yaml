@@ -1,0 +1,28 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# No wiki page found; numbers only.
+# Tactical fields left blank: no wiki page to draft them from yet.
+ship: PWSC015
+name: "Kralj Petar I"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: api
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP, HE]
+  reload_s: 5.2
+  range_km: 13
+
+torpedoes:
+  range_km: 9
+  speed_kt: 72
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 9.7
+  air_km: 6.5

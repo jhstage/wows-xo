@@ -1,0 +1,56 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:B%C5%82yskawica_%2744
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD708
+name: "Błyskawica '44"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 102
+  shells: [AP]
+  reload_s: 4.0
+  range_km: 11.5
+
+torpedoes:
+  range_km: 12
+  speed_kt: 76
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 7.4
+  air_km: 3
+
+consumables:
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: engine_boost
+    duration_s: 60
+    notes: "Engine Boost: 4 charges, 60.0s action, 110.0s cooldown"
+
+gimmick: "High main battery firing rate"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 12 km (76 kt, seen at 1.6 km)"
+  - "Spotted at 7.4 km by ships (base)"
+weaknesses:
+  - "Only AP shells available"
+  - "Smoke Generator consumable unavailable\""

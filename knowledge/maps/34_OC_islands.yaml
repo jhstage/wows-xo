@@ -1,0 +1,24 @@
+# Auto-generated first draft (2026-12-07). Name: Wargaming API. Size and description: https://wiki.worldofwarships.com/Islands.
+# Terrain: measured from the game's minimap (north up). cover = water within 2 km of an island;
+# open = water over 5 km from any island. Edit freely; sync-maps leaves hand-edited files alone.
+space: 34_OC_islands
+map_id: 19
+name: "Islands"
+size_km: 24
+description: null  # the wiki's text: sync-maps fetches it
+notes: []
+terrain:
+  land_pct: 5.8
+  cover_pct: 35.8
+  open_pct: 23.5
+  farthest_km: 10.6
+  regions:
+    NW: {land_pct: 0.0, cover_pct: 2.6, open_pct: 53.7, farthest_km: 10.3}
+    N: {land_pct: 10.6, cover_pct: 77.0, open_pct: 0.0, farthest_km: 4.1}
+    NE: {land_pct: 0.6, cover_pct: 8.7, open_pct: 57.0, farthest_km: 10.6}
+    W: {land_pct: 4.9, cover_pct: 32.4, open_pct: 0.0, farthest_km: 4.5}
+    C: {land_pct: 22.7, cover_pct: 95.8, open_pct: 0.0, farthest_km: 2.9}
+    E: {land_pct: 0.0, cover_pct: 16.2, open_pct: 33.3, farthest_km: 8.4}
+    SW: {land_pct: 0.0, cover_pct: 4.4, open_pct: 51.7, farthest_km: 9.7}
+    S: {land_pct: 12.2, cover_pct: 84.1, open_pct: 0.0, farthest_km: 3.6}
+    SE: {land_pct: 1.9, cover_pct: 25.4, open_pct: 3.1, farthest_km: 5.8}

@@ -1,0 +1,11 @@
+# Event-only variant (code PXSC999), seen in "BER" event battles (2026-12-05).
+# Not in the Wargaming API encyclopedia, and the wiki covers only the regular tier IX
+# Siegfried (https://wiki.worldofwarships.com/Ship:Siegfried), whose stats may differ.
+# Fill in from the in-game port if you keep playing the event.
+ship: PXSC999
+name: Siegfried 1510
+class: CA
+
+gimmick: ""
+threat: {}
+counters: []

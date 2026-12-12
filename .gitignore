@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Local settings (may hold the Wargaming application ID)
+config.toml
+
+# Arena samples pulled from your own replays: contain other players' names
+samples/
+
+# Local Claude preview config
+.claude/
+
+# Minimap images extracted from the game files (Wargaming's art)
+data/maps/
+
+# Shell types read from your game's GameParams, rebuilt when the game build changes (debrief.py)
+data/ammo.json
+
+# After-action reports and session reports, written by the feed (coach.py)
+data/aar/
+data/reports/
+
+# Ship roles read from your game's GameParams, rebuilt when the game build changes (roles.py)
+data/roles.json
+
+# What the voice said and where (voice.py)
+data/voice.log
+data/voice.log.1
+
+# Your own play data, learned from your replays by the feed: never committed.
+knowledge/lessons/*
+!knowledge/lessons/README.md
+knowledge/layouts/
+knowledge/operations/

@@ -1,0 +1,277 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 3529455312,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player1"
+   },
+   {
+    "shipId": 3539908432,
+    "relation": 1,
+    "id": 402724310,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3749623504,
+    "relation": 1,
+    "id": 268519110,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4180621136,
+    "relation": 1,
+    "id": 268501201,
+    "name": "Player4"
+   },
+   {
+    "shipId": 3425613520,
+    "relation": 1,
+    "id": 402762697,
+    "name": "Player5"
+   },
+   {
+    "shipId": 4180587856,
+    "relation": 0,
+    "id": 268554093,
+    "name": "Captain"
+   },
+   {
+    "shipId": 3749623504,
+    "relation": 1,
+    "id": 402877841,
+    "name": "Player6"
+   },
+   {
+    "shipId": 3539908432,
+    "relation": 1,
+    "id": 268501493,
+    "name": "Player7"
+   },
+   {
+    "shipId": 4180621136,
+    "relation": 1,
+    "id": 402673942,
+    "name": "Player8"
+   },
+   {
+    "shipId": 4074682064,
+    "relation": 2,
+    "id": 268490775,
+    "name": ":Hollmann:"
+   },
+   {
+    "shipId": 4180621136,
+    "relation": 2,
+    "id": 268490776,
+    "name": ":Haus:"
+   },
+   {
+    "shipId": 3425613520,
+    "relation": 2,
+    "id": 268490777,
+    "name": ":Apostolis:"
+   },
+   {
+    "shipId": 3529455312,
+    "relation": 2,
+    "id": 268490778,
+    "name": ":Borckenhagen:"
+   },
+   {
+    "shipId": 4180587856,
+    "relation": 2,
+    "id": 268490779,
+    "name": ":Scheer:"
+   },
+   {
+    "shipId": 4284397328,
+    "relation": 2,
+    "id": 268490780,
+    "name": ":Beatty:"
+   },
+   {
+    "shipId": 3539908432,
+    "relation": 2,
+    "id": 268490781,
+    "name": ":Galler:"
+   },
+   {
+    "shipId": 4179539696,
+    "relation": 2,
+    "id": 268490782,
+    "name": ":Spruance:"
+   },
+   {
+    "shipId": 4180621136,
+    "relation": 2,
+    "id": 268490783,
+    "name": ":Sturdee:"
+   }
+  ],
+  "playerVehicle": "PVSC109-Santander",
+  "mapDisplayName": "51_Greece",
+  "mapName": "spaces/51_Greece",
+  "gameType": "CooperativeBattle",
+  "matchGroup": "cooperative",
+  "scenario": "domination_3point_coop",
+  "playersPerTeam": 9,
+  "dateTime": "08.12.2026 21:20:51",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Santander",
+  "map": "Greece",
+  "started": "08.12.2026 21:20:51",
+  "taken": 870,
+  "hits": 6,
+  "sources": [
+   {
+    "ship": "Alsace",
+    "cls": "BB",
+    "enemy": true,
+    "damage": 870,
+    "types": [
+     {
+      "type": "secondaries",
+      "damage": 580,
+      "hits": 4
+     },
+     {
+      "type": "fire",
+      "damage": 290,
+      "hits": 2
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "BB secondaries",
+    "damage": 580,
+    "share": 0.67
+   },
+   {
+    "type": "fire",
+    "damage": 290,
+    "share": 0.33
+   }
+  ]
+ },
+ "record": {
+  "ship": "Santander",
+  "facts": {
+   "our_ship": "Santander (CA)",
+   "battle": {
+    "map": "Greece",
+    "mode": "Co-op",
+    "length": "4:02",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "870",
+    "hits": 6,
+    "by_type": [
+     "BB secondaries 67% (580)",
+     "fire 33% (290)"
+    ],
+    "by_ship": [
+     "Alsace: 870 (secondaries 580, fire 290)"
+    ]
+   },
+   "big_hits": [],
+   "exposure": [
+    "100% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 49% of the time one was within 15 km (2:54 in range)"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in S",
+    "2:43 we sank Utrecht",
+    "3:23 first damage taken: Alsace, secondaries",
+    "3:25 half of all damage taken by now",
+    "4:02 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 11.3k damage: Alsace 11.3k",
+    "we sank Utrecht",
+    "we survived the battle",
+    "no torpedoes damage taken",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Battles sunk: 62% over your last 8 battles in any ship; goal ≤ 45% (standard 30%)",
+     "this_battle": "Battles sunk: 0% this battle, goal ≤ 45% (met; average was 62%)",
+     "drill": "below half health, step back behind the second line and let the ships that out-tank you lead"
+    },
+    {
+     "goal": "Damage taken from torpedoes: 20% over your last 8 battles in any ship; goal ≤ 20% (standard 15%)",
+     "this_battle": "Damage taken from torpedoes: ? this battle, goal ≤ 20% (not tested; average was 20%)",
+     "drill": "inside a DD's or cruiser's torpedo range while it is unspotted, change course or speed within its reaction time; never sail straight toward its last known position"
+    }
+   ],
+   "attacker_facts": {
+    "Alsace": [
+     "You see it first: it's spotted at ~12.7 km, you at ~10 km",
+     "Outranges you by 5.1 km (20.3 vs your 15.2)",
+     "Its 380 mm AP overmatches your 25 mm bow: angling won't bounce it",
+     "You can torp it unspotted: your torps reach 10.5 km, you're seen at ~10 km"
+    ]
+   },
+   "costs_to_report": []
+  },
+  "meta": {
+   "taken": 870,
+   "dealt": 11272,
+   "kills": [
+    "Utrecht"
+   ],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "BB secondaries": 580,
+    "fire": 290
+   },
+   "length_s": 242,
+   "stopped_s": 0,
+   "broadside_gun_share": 1.0,
+   "verdict": null,
+   "big_hits": [],
+   "classes": {
+    "Tōgasa": "BB",
+    "Alsace": "BB",
+    "Yoshino": "CA",
+    "Azuma B": "CA",
+    "Latouche-Tréville": "CA",
+    "Yodo": "CA",
+    "Santander": "CA",
+    "Utrecht": "CA",
+    "Venezia": "CA"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "sunk",
+    "value": 0.0,
+    "target": 0.45,
+    "met": true,
+    "text": "Battles sunk: 0% this battle, goal ≤ 45% (met; average was 62%)"
+   },
+   {
+    "key": "torpedoes",
+    "value": null,
+    "target": 0.2,
+    "met": null,
+    "text": "Damage taken from torpedoes: ? this battle, goal ≤ 20% (not tested; average was 20%)"
+   }
+  ],
+  "started": "08.12.2026 21:20:51",
+  "map": "Greece",
+  "replay": "20261208_212051_PVSC109-Santander_51_Greece.wowsreplay"
+ }
+}

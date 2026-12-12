@@ -1,0 +1,58 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Moskva
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PRSC910
+name: "[Moskva]"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 50
+  notes: "Belt 155 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 220
+  shells: [AP, HE]
+  he_pen_mm: 37
+  reload_s: 10.3
+  range_km: 19.4
+  notes: "Secondary range 7.3 km"
+
+concealment:
+  surface_km: 17.5
+  air_km: 9.4
+
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: radar
+    range_km: 12
+    duration_s: 30
+    notes: "Surveillance Radar: 12km, 3 charges, 30.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 327 hp/s"
+
+gimmick: "Easy to shoot accurately at long ranges"
+threat:
+  DD: 3
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 12 km: a destroyer within that range behind cover can still be spotted"
+  - "Spotted at 17.5 km by ships (base)"
+weaknesses:
+  - "High detectability"
+  - "Low maneuverability"

@@ -1,0 +1,51 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Mysore
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PUSC516
+name: "Mysore"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 51
+  notes: "Belt 114 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP]
+  reload_s: 10.7
+  range_km: 14
+  notes: "Secondary range 5 km"
+
+concealment:
+  surface_km: 10.7
+  air_km: 6.4
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 153 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: smoke
+    duration_s: 102
+    notes: "Crawling Smoke Generator: 3 charges, 102.0s action, 160.0s cooldown"
+
+gimmick: "Access to the Crawling Smoke Generator consumable"
+threat:
+  DD: 2
+  CA: 2
+  BB: 1
+  CV: 1
+  SS: 2
+counters:
+  - "Spotted at 10.7 km by ships (base)"
+weaknesses:
+  - "Only AP shells available"

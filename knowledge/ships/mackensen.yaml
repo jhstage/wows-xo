@@ -1,0 +1,50 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Mackensen
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSB206
+name: "Mackensen"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 50
+  notes: "Belt 270 mm; ends overmatched by 358 mm+ guns"
+
+firepower:
+  main_caliber_mm: 350
+  shells: [AP, HE]
+  he_pen_mm: 88
+  reload_s: 27.3
+  range_km: 16.6
+  notes: "Secondary range 5.6 km"
+
+concealment:
+  surface_km: 12.8
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 261.5 hp/s"
+  - name: hydro
+    duration_s: 110
+    notes: "Hydroacoustic Search: 3 charges, 110.0s action, 120.0s cooldown"
+
+gimmick: "High secondary battery gun efficiency"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 12.8 km by ships (base)"
+weaknesses:
+  - "Few charges of the Repair Party consumable"
+  - "Low damage per salvo"

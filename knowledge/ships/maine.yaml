@@ -1,0 +1,46 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Maine
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PASB111
+name: "Maine"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 38
+  notes: "Belt 38 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 406
+  shells: [AP, HE]
+  he_pen_mm: 68
+  reload_s: 35.3
+  range_km: 24.2
+  notes: "Secondary range 7.3 km"
+
+concealment:
+  surface_km: 17.6
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 759.7 hp/s"
+
+gimmick: "Combat instruction: AAAuraDamage ×{'AirCarrier': 1.25, 'Auxiliary': 1.25, 'Battleship': 1.25, 'Cruiser': 1.25, 'Destroyer': 1.25, 'Submarine': 1.25}; VulnerabilityBurn ×0.35; VulnerabilityFlood ×0.35"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 17.6 km by ships (base)"
+weaknesses:
+  - "Shooting accurately over long ranges is challenging"

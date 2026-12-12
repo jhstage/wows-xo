@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Lanzhou
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PZSC717
+name: "Lanzhou"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 25
+  notes: "Belt 115 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 180
+  shells: [AP, HE]
+  he_pen_mm: 30
+  reload_s: 10.5
+  range_km: 17.6
+  notes: "Secondary range 5.6 km"
+
+torpedoes:
+  range_km: 8
+  speed_kt: 61
+  detect_km: 0.8
+  deep_water: false
+
+concealment:
+  surface_km: 12.7
+  air_km: 6.5
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 157.5 hp/s"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
+
+gimmick: "High AP shells efficiency and armor penetration capabilities"
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 8 km (61 kt, seen at 0.8 km)"
+  - "Spotted at 12.7 km by ships (base)"
+weaknesses:
+  - "Low rate of fire"
+  - "Weak armor"

@@ -1,0 +1,55 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Antioquia
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PVSD015
+name: "Antioquia"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 10
+  notes: "Belt 10 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP]
+  reload_s: 3.2
+  range_km: 11.2
+
+torpedoes:
+  range_km: 6
+  speed_kt: 53
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 6.5
+  air_km: 2.5
+
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 2 charges, 20.0s action, 80.0s cooldown, 92 hp/s"
+
+gimmick: "AP-only DD with Repair Party and Engine Boost; 3.2 s reload."
+playstyle: "Knife-fight AP DD."
+threat:
+  DD: 1
+  CA: 2
+  BB: 2
+counters:
+  - "No smoke"
+  - "No HE, so no fires"
+weaknesses:
+  - "No smoke"
+  - "No HE"

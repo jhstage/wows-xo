@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Conqueror
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSB110
+name: "Conqueror"
+class: BB
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 32
+  notes: "Belt 406 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 419
+  shells: [AP, HE]
+  he_pen_mm: 105
+  reload_s: 30.0
+  range_km: 24.3
+  notes: "Secondary range 7.3 km"
+
+concealment:
+  surface_km: 15.2
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 1658 hp/s"
+
+gimmick: "High damage per minute with HE shells"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 15.2 km by ships (base)"
+weaknesses:
+  - "Low level of protection against HE shells"
+  - "Low AA defense efficiency at long range"

@@ -1,0 +1,53 @@
+# Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
+# Base values: no camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Wakeful
+# gimmick/playstyle/threat/counters are a first draft: confirm in port and from experience.
+ship: PBSD104
+name: "Wakeful"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 10
+  notes: "Belt 10 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 120
+  shells: [AP, HE]
+  he_pen_mm: 17
+  reload_s: 8.0
+  range_km: 10.8
+
+torpedoes:
+  range_km: 6
+  speed_kt: 53
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 6.3
+  air_km: 2.4
+
+consumables:
+  - name: smoke
+    duration_s: 10
+    notes: "Short-Burst Smoke Generator: 6 charges, 10.0s action, 70.0s cooldown"
+
+gimmick: "Short-burst smoke (6 charges, 10 s) and single-fire torpedo launching; no Engine Boost."
+playstyle: "Short-smoke gunboat that fires torps one at a time."
+threat:
+  DD: 2
+  CA: 2
+  BB: 2
+counters:
+  - "Low speed: chase it down"
+  - "Short smoke: wait it out"
+weaknesses:
+  - "Low speed"
+  - "No Engine Boost"

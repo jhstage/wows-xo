@@ -1,0 +1,64 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Minotaur
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSC110
+name: "Minotaur"
+class: CA
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  bow_mm: 16
+  deck_mm: 16
+  notes: "Belt 101 mm; ends overmatched by 229 mm+ guns"
+
+firepower:
+  main_caliber_mm: 152
+  shells: [AP]
+  reload_s: 3.2
+  range_km: 15.8
+
+torpedoes:
+  range_km: 10
+  speed_kt: 62
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 11.2
+  air_km: 8.5
+
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 866 hp/s"
+  - name: hydro
+    duration_s: 100
+    notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
+  - name: smoke
+    duration_s: 15
+    notes: "Smoke Generator: 3 charges, 15.0s action, 160.0s cooldown"
+  - name: radar
+    range_km: 10
+    duration_s: 40
+    notes: "Surveillance Radar: 10km, 3 charges, 40.0s action, 120.0s cooldown"
+
+gimmick: "AP shells with improved penetration angles"
+threat:
+  DD: 3
+  CA: 2
+  BB: 2
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 10 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 10 km (62 kt, seen at 1.3 km)"
+  - "Spotted at 11.2 km by ships (base)"
+weaknesses:
+  - "Only AP shells available"
+  - "Shooting accurately over long ranges is challenging"
+  - "Weak armor"

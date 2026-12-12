@@ -1,0 +1,419 @@
+{
+ "arena": {
+  "vehicles": [
+   {
+    "shipId": 3542038512,
+    "relation": 1,
+    "id": 402710466,
+    "name": "Player1"
+   },
+   {
+    "shipId": 4180588336,
+    "relation": 1,
+    "id": 402659108,
+    "name": "Player2"
+   },
+   {
+    "shipId": 3729733616,
+    "relation": 1,
+    "id": 268511654,
+    "name": "Player3"
+   },
+   {
+    "shipId": 4181636880,
+    "relation": 1,
+    "id": 402719511,
+    "name": "Player4"
+   },
+   {
+    "shipId": 4181636432,
+    "relation": 0,
+    "id": 268554093,
+    "name": "Captain"
+   },
+   {
+    "shipId": 4181636880,
+    "relation": 1,
+    "id": 402719030,
+    "name": "Player5"
+   },
+   {
+    "shipId": 3750672368,
+    "relation": 1,
+    "id": 402801591,
+    "name": "Player6"
+   }
+  ],
+  "playerVehicle": "PVSC108-Ignacio-Allende",
+  "mapDisplayName": "s02_Naval_Defense",
+  "mapName": "spaces/s02_Naval_Defense",
+  "gameType": "PVEBattle",
+  "matchGroup": "pve",
+  "scenario": "PCVO004_OP_01_04_s02_Naval_Defense_MEDIUM_LVL",
+  "playersPerTeam": 7,
+  "dateTime": "08.12.2026 20:58:12",
+  "clientVersionFromExe": "15,11,0,13699633",
+  "duration": 1200,
+  "battleDuration": 1200,
+  "playerName": "Captain"
+ },
+ "debrief": {
+  "ship": "Ignacio Allende",
+  "map": "Naval Station Newport",
+  "started": "08.12.2026 20:58:12",
+  "taken": 58816,
+  "hits": 118,
+  "sources": [
+   {
+    "ship": "Kitakaze",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 24900,
+    "types": [
+     {
+      "type": "100 mm HE",
+      "damage": 24291,
+      "hits": 39
+     },
+     {
+      "type": "torpedoes",
+      "damage": 609,
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "ship": "Azuma",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 14400,
+    "types": [
+     {
+      "type": "310 mm HE",
+      "damage": 7224,
+      "hits": 2
+     },
+     {
+      "type": "secondaries",
+      "damage": 3792,
+      "hits": 6
+     },
+     {
+      "type": "fire",
+      "damage": 3384,
+      "hits": 24
+     }
+    ]
+   },
+   {
+    "ship": "Roon",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 11282,
+    "types": [
+     {
+      "type": "203 mm HE",
+      "damage": 4450,
+      "hits": 4
+     },
+     {
+      "type": "fire",
+      "damage": 2961,
+      "hits": 21
+     },
+     {
+      "type": "secondaries",
+      "damage": 2520,
+      "hits": 6
+     },
+     {
+      "type": "203 mm AP",
+      "damage": 1350,
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "ship": "Z-52",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 5652,
+    "types": [
+     {
+      "type": "128 mm HE",
+      "damage": 5652,
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "ship": "Shimanto",
+    "cls": "CA",
+    "enemy": true,
+    "damage": 2300,
+    "types": [
+     {
+      "type": "secondaries",
+      "damage": 2300,
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "ship": "Shimakaze",
+    "cls": "DD",
+    "enemy": true,
+    "damage": 282,
+    "types": [
+     {
+      "type": "127 mm HE",
+      "damage": 141,
+      "hits": 1
+     },
+     {
+      "type": "fire",
+      "damage": 141,
+      "hits": 1
+     }
+    ]
+   }
+  ],
+  "by_type": [
+   {
+    "type": "DD HE",
+    "damage": 30084,
+    "share": 0.51
+   },
+   {
+    "type": "CA HE",
+    "damage": 11674,
+    "share": 0.2
+   },
+   {
+    "type": "CA secondaries",
+    "damage": 8612,
+    "share": 0.15
+   },
+   {
+    "type": "fire",
+    "damage": 6486,
+    "share": 0.11
+   },
+   {
+    "type": "CA AP",
+    "damage": 1350,
+    "share": 0.02
+   },
+   {
+    "type": "DD torpedoes",
+    "damage": 609,
+    "share": 0.01
+   }
+  ]
+ },
+ "record": {
+  "ship": "Ignacio Allende",
+  "facts": {
+   "our_ship": "Ignacio Allende (CA)",
+   "battle": {
+    "map": "Naval Station Newport",
+    "mode": "Operation",
+    "length": "14:25",
+    "outcome": "survived"
+   },
+   "damage_taken": {
+    "total": "58.8k",
+    "hits": 118,
+    "by_type": [
+     "DD HE 51% (30.1k)",
+     "CA HE 20% (11.7k)",
+     "CA secondaries 15% (8.6k)",
+     "fire 11% (6.5k)",
+     "CA AP 2% (1.4k)",
+     "DD torpedoes 1% (609)"
+    ],
+    "by_ship": [
+     "Kitakaze: 24.9k (100 mm HE 24.3k, torpedoes 609)",
+     "Azuma: 14.4k (310 mm HE 7.2k, secondaries 3.8k, fire 3.4k)",
+     "Roon: 11.3k (203 mm HE 4.5k, fire 3.0k, secondaries 2.5k)",
+     "Z-52: 5.7k (128 mm HE 5.7k)",
+     "Shimanto: 2.3k (secondaries 2.3k)",
+     "Shimakaze: 282 (127 mm HE 141, fire 141)"
+    ]
+   },
+   "big_hits": [
+    "6:48 Kitakaze: 100 mm HE 24.3k (39 hits), we were bow-in to it (8°) at 7.0 km, at 99% of our top speed, in C",
+    "7:21 Azuma: 310 mm HE 7.2k (2 hits), we were stern-on to it (167°) at 3.6 km, at 79% of our top speed, in C"
+   ],
+   "exposure": [
+    "27% of the gun damage from ships we could see landed while we were broadside to the shooter",
+    "broadside to the nearest enemy 34% of the time one was within 15 km (12:20 in range)",
+    "dead in the water for 1:39 in total"
+   ],
+   "timeline": [
+    "0:00 battle starts, we spawn in SE",
+    "6:41 first damage taken: Shimanto, secondaries",
+    "6:48 big hit from Kitakaze",
+    "6:51 we sank Shimanto",
+    "7:13 half of all damage taken by now",
+    "7:21 big hit from Azuma",
+    "7:36 we sank Azuma",
+    "7:54 we sank Roon",
+    "14:25 battle over; we survived"
+   ],
+   "what_worked": [
+    "we dealt 98.0k damage: Azuma 24.6k, Roon 24.2k",
+    "we sank Shimanto, Azuma, Roon",
+    "we survived the battle",
+    "no flooding damage taken"
+   ],
+   "goals": [
+    {
+     "goal": "Battles sunk: 60% over your last 5 battles; goal ≤ 45% (standard 30%)",
+     "this_battle": "Battles sunk: 0% this battle, goal ≤ 45% (met; average was 60%)",
+     "drill": "below half health, step back behind the second line and let the ships that out-tank you lead"
+    },
+    {
+     "goal": "Damage taken from torpedoes: 23% over your last 5 battles; goal ≤ 20% (standard 15%)",
+     "this_battle": "Damage taken from torpedoes: 1% this battle, goal ≤ 20% (met; average was 23%)",
+     "drill": "inside a DD's or cruiser's torpedo range while it is unspotted, change course or speed within its reaction time; never sail straight toward its last known position"
+    }
+   ],
+   "these_enemies_before": [
+    "Azuma last time (Labyrinth , 4:54): 310 mm HE 7.8k (2 hits), we were angled to it (42°) at 4.0 km, at 99% of our top speed, in E"
+   ],
+   "attacker_facts": {
+    "Kitakaze": [
+     "Sees you first: you're spotted at ~9.9 km, it only at ~5.9 km",
+     "You outrange it by 2.6 km (15.1 vs its 12.5)",
+     "Its HE (30 mm pen) gets through your 25 mm ends, every 3 s",
+     "Can torp you unspotted: torps reach 12 km, 67 kt, seen 1.7 km out, ~10 s to react; it's seen at ~5.9 km"
+    ],
+    "Azuma": [
+     "You see it first: it's spotted at ~11.5 km, you at ~9.9 km",
+     "Outranges you by 4 km (19.1 vs your 15.1)",
+     "Its 310 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 310 mm AP can citadel you broadside; your 152 mm guns are lighter"
+    ],
+    "Roon": [
+     "You see it first: it's spotted at ~11 km, you at ~9.9 km",
+     "Outranges you by 2.7 km (17.8 vs your 15.1)",
+     "Its 203 mm AP can't overmatch your 25 mm bow (needs 358 mm): bow-on bounces it",
+     "Its 203 mm AP can citadel you broadside; your 152 mm guns are lighter"
+    ]
+   },
+   "costs_to_report": [
+    "Kitakaze: 24.9k (100 mm HE 24.3k, torpedoes 609)",
+    "Azuma: 14.4k (310 mm HE 7.2k, secondaries 3.8k, fire 3.4k)",
+    "Roon: 11.3k (203 mm HE 4.5k, fire 3.0k, secondaries 2.5k)"
+   ],
+   "the_most_trouble": {
+    "ship": "Kitakaze",
+    "damage": "24.9k",
+    "weapon": "100 mm HE",
+    "type": "gunboat destroyer",
+    "how_it_fights": "fast-firing guns that out-damage bigger ships up close, whatever your angle",
+    "against_it": "shoot it first or open the range, never sail at it"
+   }
+  },
+  "meta": {
+   "taken": 58816,
+   "dealt": 97954,
+   "kills": [
+    "Shimanto",
+    "Azuma",
+    "Roon"
+   ],
+   "sunk": false,
+   "sunk_by": null,
+   "sunk_how": null,
+   "by_type": {
+    "DD HE": 30084,
+    "CA HE": 11674,
+    "CA secondaries": 8612,
+    "fire": 6486,
+    "CA AP": 1350,
+    "DD torpedoes": 609
+   },
+   "length_s": 865,
+   "stopped_s": 99,
+   "broadside_gun_share": 0.27,
+   "verdict": null,
+   "big_hits": [
+    {
+     "clock": 408,
+     "ship": "Kitakaze",
+     "cls": "DD",
+     "kind": "100 mm HE",
+     "damage": 24291,
+     "n": 39,
+     "aspect": "bow-in",
+     "km": 7.0,
+     "speed": 99,
+     "region": "C"
+    },
+    {
+     "clock": 441,
+     "ship": "Azuma",
+     "cls": "CA",
+     "kind": "310 mm HE",
+     "damage": 7224,
+     "n": 2,
+     "aspect": "stern-on",
+     "km": 3.6,
+     "speed": 79,
+     "region": "C"
+    }
+   ],
+   "classes": {
+    "Tennessee": "BB",
+    "Roon": "CA",
+    "Illinois": "BB",
+    "Tulsa": "CA",
+    "Haarlem": "CA",
+    "Myōkō": "CA",
+    "Omono": "CA",
+    "Mogami": "CA",
+    "Aoba": "CA",
+    "Nagato": "BB",
+    "Bismarck": "BB",
+    "Felix Schultz": "DD",
+    "Akizuki": "DD",
+    "Atago": "CA",
+    "Shimakaze": "DD",
+    "Z-52": "DD",
+    "Kitakaze": "DD",
+    "Shimanto": "CA",
+    "Azuma": "CA",
+    "Des Moines": "CA",
+    "Ibuki": "CA",
+    "Hindenburg": "CA",
+    "Iwami": "BB",
+    "Yamagiri": "DD",
+    "Georg Hoffmann": "DD",
+    "Schlieffen": "BB",
+    "Zaō": "CA",
+    "Pommern": "BB"
+   }
+  },
+  "goal_check": [
+   {
+    "key": "sunk",
+    "value": 0.0,
+    "target": 0.45,
+    "met": true,
+    "text": "Battles sunk: 0% this battle, goal ≤ 45% (met; average was 60%)"
+   },
+   {
+    "key": "torpedoes",
+    "value": 0.010354325353645267,
+    "target": 0.2,
+    "met": true,
+    "text": "Damage taken from torpedoes: 1% this battle, goal ≤ 20% (met; average was 23%)"
+   }
+  ],
+  "started": "08.12.2026 20:58:12",
+  "map": "Naval Station Newport",
+  "replay": "20261208_205812_PVSC108-Ignacio-Allende_s02_Naval_Defense.wowsreplay"
+ }
+}

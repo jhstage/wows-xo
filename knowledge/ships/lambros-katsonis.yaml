@@ -1,0 +1,63 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Lambros_Katsonis
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PWSD209
+name: "Lambros Katsonis"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 140
+  shells: [HE]
+  he_pen_mm: 23
+  reload_s: 3.3
+  range_km: 11.5
+
+torpedoes:
+  range_km: 10
+  speed_kt: 86
+  detect_km: 1.6
+  deep_water: false
+
+concealment:
+  surface_km: 8.9
+  air_km: 4.3
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 90
+    notes: "Engine Boost: 4 charges, 90.0s action, 90.0s cooldown"
+  - name: radar
+    range_km: 9
+    duration_s: 10
+    notes: "Surveillance Radar: 9km, 4 charges, 10.0s action, 60.0s cooldown"
+
+gimmick: "High maneuverability"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
+  - "Torpedoes reach 10 km (86 kt, seen at 1.6 km)"
+  - "Spotted at 8.9 km by ships (base)"
+weaknesses:
+  - "Only HE shells available"
+  - "Low Torpedo damage"
+  - "High detectability"

@@ -1,0 +1,47 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Derfflinger
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSB205
+name: "Derfflinger"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 19
+  deck_mm: 35
+  notes: "Belt 300 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 305
+  shells: [AP, HE]
+  he_pen_mm: 76
+  reload_s: 26.1
+  range_km: 15.9
+  notes: "Secondary range 5 km"
+
+concealment:
+  surface_km: 11.6
+  air_km: 9.7
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 238 hp/s"
+
+gimmick: "High secondary battery gun efficiency"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 11.6 km by ships (base)"
+weaknesses:
+  - "Few charges of the Repair Party consumable"
+  - "Low damage per salvo"

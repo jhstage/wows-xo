@@ -1,0 +1,55 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Medea
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PBSD102
+name: "Medea"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 6
+  deck_mm: 6
+  notes: "Belt 6 mm; ends overmatched by 86 mm+ guns"
+
+firepower:
+  main_caliber_mm: 102
+  shells: [HE]
+  he_pen_mm: 17
+  reload_s: 5.0
+  range_km: 8.8
+
+torpedoes:
+  range_km: 6
+  speed_kt: 53
+  detect_km: 1.1
+  deep_water: false
+
+concealment:
+  surface_km: 5.2
+  air_km: 1.9
+
+consumables:
+  - name: smoke
+    duration_s: 10
+    notes: "Short-Burst Smoke Generator: 6 charges, 10.0s action, 70.0s cooldown"
+
+gimmick: "High rate of fire"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 6 km (53 kt, seen at 1.1 km)"
+  - "Spotted at 5.2 km by ships (base)"
+weaknesses:
+  - "Low Speed"
+  - "Shooting accurately over long ranges is challenging"
+  - "Engine Boost consumable unavailable"

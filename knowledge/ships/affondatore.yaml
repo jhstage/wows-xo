@@ -1,0 +1,50 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Affondatore
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PISB011
+name: "Affondatore"
+class: BB
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 55
+  notes: "Belt 420 mm; ends overmatched by 458 mm+ guns"
+
+firepower:
+  main_caliber_mm: 406
+  shells: [AP, SAP]
+  sap_pen_mm: 102.4
+  reload_s: 40.0
+  range_km: 20.8
+  notes: "Secondary range 7.3 km"
+
+concealment:
+  surface_km: 17.4
+  air_km: 10
+
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 578 hp/s"
+  - name: smoke
+    duration_s: 45
+    notes: "Exhaust Smoke Generator: 3 charges, 45.0s action, 180.0s cooldown"
+
+gimmick: "Combat instruction: AllConsumableReloadTime ×0.9; SpeedCoef ×1.1"
+threat:
+  DD: 1
+  CA: 3
+  BB: 2
+  CV: 1
+  SS: 1
+counters:
+  - "Spotted at 17.4 km by ships (base)"
+weaknesses:
+  - "Short firing range"
+  - "Low main battery firing rate"

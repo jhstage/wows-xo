@@ -1,0 +1,61 @@
+# Auto-generated first draft (2026-12-11). Numbers: Wargaming API, top configuration, game 15.11.0;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:T-22
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PGSD105
+name: "T-22"
+class: DD
+
+verified:
+  patch: "15.11.0"
+  date: 2026-12-11
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 10
+  deck_mm: 16
+  notes: "Belt 16 mm; ends overmatched by 143 mm+ guns"
+
+firepower:
+  main_caliber_mm: 105
+  shells: [AP, HE]
+  he_pen_mm: 26
+  reload_s: 3.6
+  range_km: 10
+
+torpedoes:
+  range_km: 7.5
+  speed_kt: 62
+  detect_km: 1.3
+  deep_water: false
+
+concealment:
+  surface_km: 6.3
+  air_km: 2.4
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: hydro
+    duration_s: 70
+    notes: "Hydroacoustic Search: 3 charges, 70.0s action, 120.0s cooldown"
+
+gimmick: "Hydroacoustic search consumable available"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 7.5 km (62 kt, seen at 1.3 km)"
+  - "Spotted at 6.3 km by ships (base)"
+weaknesses:
+  - "Low HE shell damage"
+  - "Low main battery damage per minute"
+  - "Poor main battery ballistics"

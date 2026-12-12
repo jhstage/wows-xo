@@ -1,0 +1,60 @@
+# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# base values without camouflage, skills or upgrades.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Asashio_B
+# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
+ship: PJSD598
+name: "Asashio B"
+class: DD
+
+verified:
+  patch: "15.11"
+  date: 2026-12-06
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
+
+firepower:
+  main_caliber_mm: 127
+  shells: [AP, HE]
+  he_pen_mm: 21
+  reload_s: 7.1
+  range_km: 10.9
+
+torpedoes:
+  range_km: 20
+  speed_kt: 67
+  detect_km: 0.9
+  deep_water: true
+
+concealment:
+  surface_km: 6.6
+  air_km: 3
+
+consumables:
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
+  - name: other
+    duration_s: 1
+    notes: "Torpedo Reload Booster: 3 charges, 1.0s action, 240.0s cooldown"
+
+gimmick: "Long-range torpedoes"
+threat:
+  DD: 2
+  CA: 2
+  BB: 3
+  CV: 1
+  SS: 2
+counters:
+  - "Torpedoes reach 20 km (67 kt, seen at 0.9 km); deep-water, they can't hit destroyers"
+  - "Spotted at 6.6 km by ships (base)"
+weaknesses:
+  - "Low AA defense efficiency"
+  - "Low gun traverse speed"
