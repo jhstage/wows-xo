@@ -11,6 +11,7 @@ is resolved through the ship registry (see ``registry.py``).
 
 from __future__ import annotations
 
+import hashlib
 import json
 import struct
 from dataclasses import dataclass, field
@@ -59,8 +60,14 @@ class Roster:
 
     @property
     def key(self) -> tuple[str, str, str]:
-        """Identifies one battle, so the watcher handles each battle once."""
-        return (self.date_time, self.our_player, self.our_ship_index)
+        """Identifies one battle, so the watcher handles each battle once. The player's name is hashed, so
+        the key (shown in the page's links and logs) doesn't spell it out."""
+        return (self.date_time, player_tag(self.our_player), self.our_ship_index)
+
+
+def player_tag(name: str) -> str:
+    """A short, stable stand-in for a player's name: the first 8 hex digits of its SHA-256."""
+    return hashlib.sha256(name.encode("utf-8")).hexdigest()[:8]
 
 
 def read_arena_info(path: Path) -> dict:

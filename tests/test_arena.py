@@ -46,3 +46,12 @@ def test_partial_file_raises(tmp_path):
 def test_roster_without_self_raises():
     with pytest.raises(ArenaReadError):
         parse_roster({"vehicles": [{"name": "a", "shipId": 1, "relation": 2, "id": 1}]})
+
+
+def test_the_battle_key_does_not_spell_out_the_player_name():
+    roster = load_roster(FIXTURES / "arena_random.json")
+    date, tag, ship = roster.key
+    assert (date, ship) == (roster.date_time, "PVSB018")
+    assert roster.our_player not in "|".join(roster.key)
+    assert len(tag) == 8 and int(tag, 16) >= 0
+    assert load_roster(FIXTURES / "arena_random.json").key == roster.key  # stable between reads
