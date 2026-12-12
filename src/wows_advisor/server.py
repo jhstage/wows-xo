@@ -1,7 +1,7 @@
 """Local battle feed: a small HTTP server on 127.0.0.1 that pushes each battle to the page.
 
 Routes:
-  /            the feed page (web/index.html)
+  /            the feed page (web/index.html, with web/feed.css and web/feed.js)
   /api/battles battles seen this session, newest first (JSON)
   /events      Server-Sent Events: one "battle" event per battle, plus "status", "say" for each
                spoken callout (the page shows it as a caption) and "report" for a new session report
@@ -347,10 +347,19 @@ class Feed:
         return saved
 
 
+# The page's files, read on each request (edits show on reload).
+PAGE_FILES = {
+    "/": ("index.html", "text/html; charset=utf-8"),
+    "/index.html": ("index.html", "text/html; charset=utf-8"),
+    "/feed.css": ("feed.css", "text/css; charset=utf-8"),
+    "/feed.js": ("feed.js", "text/javascript; charset=utf-8"),
+}
 LOCAL_NAMES = ("127.0.0.1", "localhost", "[::1]")
 # The page loads nothing from anywhere else: no other site's scripts, frames or connections.
 SECURITY_HEADERS = {
-    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; "
+    # Scripts only from the page's own feed.js: an injected inline script would not run. Styles keep inline
+    # permission for the few style="" attributes the page builds.
+    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
                                "img-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
@@ -389,8 +398,8 @@ def make_handler(feed: Feed):
                 self._send(HTTPStatus.FORBIDDEN, b"Forbidden: the feed answers only this PC's own page.", "text/plain")
                 return
             path = self.path.split("?", 1)[0]
-            if path in ("/", "/index.html"):
-                self._send(HTTPStatus.OK, (WEB_DIR / "index.html").read_bytes(), "text/html; charset=utf-8")
+            if (page := PAGE_FILES.get(path)):
+                self._send(HTTPStatus.OK, (WEB_DIR / page[0]).read_bytes(), page[1])
             elif path == "/api/battles":
                 body = json.dumps({"status": feed.status(), "battles": feed.battles, "report": feed.report},
                                   ensure_ascii=False)
