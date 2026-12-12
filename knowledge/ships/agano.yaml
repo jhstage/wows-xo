@@ -45,7 +45,7 @@ consumables:
     duration_s: 20
     notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
 
-gimmick: "High torpedo range and damage"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,7 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (60 kt, seen at 1.6 km)"
   - "Spotted at 10.5 km by ships (base)"
-weaknesses:
-  - "Paper thin armor"
-  - "Poor gun performance and low shell velocity"
-  - "Poor torpedo firing arcs"

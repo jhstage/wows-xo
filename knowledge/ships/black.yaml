@@ -49,7 +49,7 @@ consumables:
     duration_s: 19
     notes: "Surveillance Radar: 7.5km, 19.0s action, 120.0s cooldown"
 
-gimmick: "Surveillance Radar consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -60,6 +60,3 @@ counters:
   - "Radar 7.5 km: a destroyer within that range behind cover can still be spotted"
   - "Torpedoes reach 13.7 km (43 kt, seen at 0.9 km)"
   - "Spotted at 7.2 km by ships (base)"
-weaknesses:
-  - "Low speed"
-  - "Low torpedo speed"

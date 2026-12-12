@@ -48,7 +48,7 @@ consumables:
     duration_s: 30
     notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
 
-gimmick: "Auxiliary and Torpedo Weaponry Coordination consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -58,7 +58,3 @@ threat:
 counters:
   - "Torpedoes reach 8 km (63 kt, seen at 1.2 km)"
   - "Spotted at 7.5 km by ships (base)"
-weaknesses:
-  - "Below average gun DPM"
-  - "Large hull makes the ship an easy target"
-  - "Torpedoes are an auxiliary weapon"

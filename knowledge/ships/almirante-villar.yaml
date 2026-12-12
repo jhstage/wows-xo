@@ -41,7 +41,7 @@ consumables:
     duration_s: 20
     notes: "Repair Party: 2 charges, 20.0s action, 80.0s cooldown, 93 hp/s"
 
-gimmick: "Access to Repair Party"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -51,6 +51,3 @@ threat:
 counters:
   - "Torpedoes reach 6 km (45 kt, seen at 0.7 km)"
   - "Spotted at 5.9 km by ships (base)"
-weaknesses:
-  - "No access to HE shells"
-  - "No access to Smoke Screen"

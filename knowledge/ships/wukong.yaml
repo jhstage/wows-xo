@@ -48,7 +48,7 @@ consumables:
     duration_s: 1
     notes: "Torpedo Reload Booster: 3 charges, 1.0s action, 240.0s cooldown"
 
-gimmick: "High level of citadel protection"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -58,5 +58,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (64 kt, seen at 0.8 km)"
   - "Spotted at 13.3 km by ships (base)"
-weaknesses:
-  - "Low torpedo count per salvo"

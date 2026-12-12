@@ -48,7 +48,7 @@ consumables:
     duration_s: 100
     notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
 
-gimmick: "Large-Caliber main guns"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -58,6 +58,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (86 kt, seen at 1.8 km)"
   - "Spotted at 12.6 km by ships (base)"
-weaknesses:
-  - "Few main battery guns"
-  - "Long fire-extinguishing time; takes heavy damage from flooding"

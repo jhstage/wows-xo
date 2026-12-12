@@ -23,6 +23,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
+import yaml
+
 from .config import KNOWLEDGE_DIR
 from .registry import API_HOSTS, ShipInfo, ShipRegistry
 
@@ -283,13 +285,9 @@ def entry_yaml(rec: dict, today: str, patch: str | None) -> str:
             lines.append(f"    notes: {_ystr(it['notes'])}")
         lines.append("")
 
-    gimmick = None
-    if w.get("special") and (eff := re.search(r"Effect when ready\s*(.*?)(?:Effect duration|$)", w["special"])):
-        gimmick = "Combat instruction: " + _short(eff.group(1), 220)
-    if not gimmick and w.get("pros"):
-        gimmick = _short(w["pros"][0], 220)
+    gimmick, weaknesses = wiki_text(w)
     if gimmick:
-        lines.append(f"gimmick: {_ystr(gimmick)}")
+        lines.append(gimmick)
 
     counters = []
     radar = next((x for x in cons if x["name"] == "radar"), None)
@@ -304,9 +302,80 @@ def entry_yaml(rec: dict, today: str, patch: str | None) -> str:
     lines += [f"  {k}: {v}" for k, v in threat(cls, bool(torps), cons, "HE" in shells, w.get("secondary_km")).items()]
     if counters:
         lines += ["counters:"] + [f"  - {_ystr(x)}" for x in counters]
-    if w.get("cons"):
-        lines += ["weaknesses:"] + [f"  - {_ystr(_short(x))}" for x in w["cons"][:4]]
+    lines += weaknesses
     return "\n".join(lines).rstrip() + "\n"
+
+
+# The wiki's own words (a ship's pros, cons and combat instruction) aren't shipped in the public copy: its build
+# swaps them for this line, and `kb-draft --wiki-text` fetches them again on the player's PC.
+WIKI_TEXT_MARK = "# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`"
+DRAFT_HEADER = "# Auto-generated first draft"
+
+
+def wiki_text(w: dict) -> tuple[str | None, list[str]]:
+    """The entry's lines quoted from the wiki: its gimmick line, and its weaknesses block (empty if none)."""
+    gimmick = None
+    if w.get("special") and (eff := re.search(r"Effect when ready\s*(.*?)(?:Effect duration|$)", w["special"])):
+        gimmick = "Combat instruction: " + _short(eff.group(1), 220)
+    if not gimmick and w.get("pros"):
+        gimmick = _short(w["pros"][0], 220)
+    weak = ["weaknesses:"] + [f"  - {_ystr(_short(x))}" for x in w["cons"][:4]] if w.get("cons") else []
+    return (f"gimmick: {_ystr(gimmick)}" if gimmick else None), weak
+
+
+def strip_wiki_text(text: str) -> str:
+    """A drafted entry without the wiki's words (its gimmick and weaknesses), marked for --wiki-text to fill.
+    Hand-written entries, and drafts made without a wiki page, come back unchanged."""
+    if not text.startswith(DRAFT_HEADER) or "\n  source: wiki\n" not in text or WIKI_TEXT_MARK in text:
+        return text
+    out, skipping, marked = [], False, False
+    for line in text.splitlines():
+        if skipping and line.startswith("  - "):
+            continue
+        skipping = False
+        if line.startswith("weaknesses:"):
+            skipping = True
+            continue
+        if line.startswith("gimmick:") or (line.startswith("threat:") and not marked):
+            out.append(WIKI_TEXT_MARK)
+            marked = True
+            if line.startswith("gimmick:"):
+                continue
+        out.append(line)
+    return "\n".join(out).rstrip() + "\n"
+
+
+def fill_wiki_text(text: str, w: dict) -> str:
+    """Put the wiki's words back where strip_wiki_text marked them."""
+    gimmick, weak = wiki_text(w)
+    lines = [line for line in text.splitlines() if line != WIKI_TEXT_MARK]
+    if gimmick and WIKI_TEXT_MARK in text:
+        lines.insert(text.splitlines().index(WIKI_TEXT_MARK), gimmick)
+    return "\n".join(lines + weak).rstrip() + "\n"
+
+
+def fill_all(directory: Path = KNOWLEDGE_DIR, fetch=None, workers: int = 4, progress=print) -> tuple[int, int]:
+    """Fetch the wiki's words for every marked draft. Returns (filled, pages not found)."""
+    fetch = fetch or fetch_wiki
+    files = [f for f in sorted(directory.glob("*.yaml")) if WIKI_TEXT_MARK in f.read_text(encoding="utf-8")]
+    filled, lost, lock = [], [], threading.Lock()
+
+    def one(f: Path) -> None:
+        text = f.read_text(encoding="utf-8")
+        m = re.search(r"(?m)^name: (.+)$", text)
+        w = fetch(yaml.safe_load(m.group(1))) if m else {"missing": True}
+        with lock:
+            if w.get("missing"):
+                lost.append(f)
+                return
+            f.write_text(fill_wiki_text(text, w), encoding="utf-8")
+            filled.append(f)
+            if len(filled) % 50 == 0:
+                progress(f"  {len(filled)}/{len(files)}")
+
+    with ThreadPoolExecutor(workers) as pool:
+        list(pool.map(one, files))
+    return len(filled), len(lost)
 
 
 def slug(name: str) -> str:

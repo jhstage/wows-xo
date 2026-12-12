@@ -50,6 +50,7 @@ only when they matter for this ship's advice or when the API value is wrong for 
   the first run, on 6 Dec 2026, covered tiers VI–X):
   numbers from the API, armor/consumables/radar ranges from the wiki, `gimmick` from the wiki's
   first pro or combat instruction, `weaknesses` from the wiki's cons, `counters` from the numbers.
+  The public copy leaves those two quoted fields out; `kb-draft --wiki-text` fetches them again.
   `threat` is a rule-based estimate:
 
   | Enemy | vs DD | vs CA | vs BB | vs CV | vs SS |

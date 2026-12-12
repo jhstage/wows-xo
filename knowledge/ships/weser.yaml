@@ -25,7 +25,7 @@ consumables:
     duration_s: 600
     notes: "Patrol Fighter: 4 charges, 600.0s action, 40.0s cooldown"
 
-gimmick: "High secondary battery efficiency"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -34,6 +34,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 11.7 km by ships (base)"
-weaknesses:
-  - "AP only rockets and dive bombs"
-  - "Planes have a small HP pool"

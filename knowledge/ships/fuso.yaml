@@ -36,7 +36,7 @@ consumables:
     duration_s: 100
     notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
 
-gimmick: "Powerful main battery firepower: Very high main battery output at her tier, with 12 long ranged and quick reloading 356mm guns providing over 262000 AP and 146500 HE DPM"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -45,7 +45,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 18.3 km by ships (base)"
-weaknesses:
-  - "Unreliable gunnery: Two amidships turrets cannot fire perfectly ahead or behind, low sigma and inability to overmatch other Tier VI and VII battleships"
-  - "Questionable armour layout: Her distributed armour works when angled, but renders Fuso vulnerable to citadel hits or heavy damage when not, and in general is vulnerable to heavy damage from air attack"
-  - "Very poor concealment: Her default detectability by sea is 18.3km. Of all the pagoda masts, this one is by far the hardest to hide"

@@ -51,7 +51,7 @@ consumables:
     duration_s: 100
     notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
 
-gimmick: "Improved AP penetration angles"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -61,6 +61,3 @@ threat:
 counters:
   - "Torpedoes reach 10.5 km (66 kt, seen at 1.4 km)"
   - "Spotted at 13.2 km by ships (base)"
-weaknesses:
-  - "Long main battery reload"
-  - "Does not have access to the Surveillance Radar consumable"

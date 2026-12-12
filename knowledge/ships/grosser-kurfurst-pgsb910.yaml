@@ -42,7 +42,7 @@ consumables:
     duration_s: 120
     notes: "Hydroacoustic Search: 3 charges, 120.0s action, 120.0s cooldown"
 
-gimmick: "High survivability"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 3
@@ -51,6 +51,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 17.6 km by ships (base)"
-weaknesses:
-  - "Very bad firing angles when using all guns"
-  - "Low firing accuracy of the main battery"

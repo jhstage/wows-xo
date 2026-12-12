@@ -42,7 +42,7 @@ consumables:
     duration_s: 110
     notes: "Hydroacoustic Search: 3 charges, 110.0s action, 120.0s cooldown"
 
-gimmick: "Four fast-firing 130 mm guns provide some of the highest sustained damage"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -52,6 +52,3 @@ threat:
 counters:
   - "Torpedoes reach 11 km (65 kt, seen at 0.8 km)"
   - "Spotted at 7.2 km by ships (base)"
-weaknesses:
-  - "No Smoke Generator"
-  - "No Engine Boost"

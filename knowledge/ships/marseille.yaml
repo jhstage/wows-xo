@@ -48,7 +48,7 @@ consumables:
     duration_s: 15
     notes: "Main Battery Reload Booster: 4 charges, 15.0s action, 80.0s cooldown"
 
-gimmick: "Large HP pool"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -57,7 +57,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 14.3 km by ships (base)"
-weaknesses:
-  - "Long fire-extinguishing time"
-  - "Low rate of fire"
-  - "No torpedo armament"

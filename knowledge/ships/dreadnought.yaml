@@ -33,7 +33,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 187 hp/s"
 
-gimmick: "High HE damage per minute"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -42,7 +42,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 11.9 km by ships (base)"
-weaknesses:
-  - "Poor maneuverability"
-  - "Impossible to use all main battery guns in a salvo"
-  - "No AA armament"

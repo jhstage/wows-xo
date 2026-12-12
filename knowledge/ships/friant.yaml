@@ -34,7 +34,7 @@ concealment:
   surface_km: 11
   air_km: 5.1
 
-gimmick: "High fire chance"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -44,5 +44,3 @@ threat:
 counters:
   - "Torpedoes reach 6 km (57 kt, seen at 1.2 km)"
   - "Spotted at 11 km by ships (base)"
-weaknesses:
-  - "Long rudder shift time"

@@ -41,7 +41,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 4 charges, 28.0s action, 80.0s cooldown, 238.3 hp/s"
 
-gimmick: "High damage per minute"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -50,7 +50,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 12.1 km by ships (base)"
-weaknesses:
-  - "Poor main battery ballistic properties"
-  - "Main battery shells have low armor penetration capabilities"
-  - "Low survivability"

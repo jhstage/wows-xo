@@ -39,7 +39,7 @@ consumables:
     duration_s: 100
     notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
 
-gimmick: "Main battery mounts are located along the ship’s perimeter"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -49,7 +49,3 @@ threat:
 counters:
   - "Torpedoes reach 5 km (65 kt, seen at 1.3 km)"
   - "Spotted at 13.3 km by ships (base)"
-weaknesses:
-  - "Main battery shells have low armor penetration capabilities"
-  - "Short firing range"
-  - "High detectability"

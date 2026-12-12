@@ -42,7 +42,7 @@ consumables:
     duration_s: 45
     notes: "Engine Boost: 4 charges, 45.0s action, 60.0s cooldown"
 
-gimmick: "AP shells deal heavy damage per salvo"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -51,7 +51,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 13.6 km by ships (base)"
-weaknesses:
-  - "Low rate of fire"
-  - "Long fire-extinguishing time; takes heavy damage from flooding"
-  - "Poor maneuverability"

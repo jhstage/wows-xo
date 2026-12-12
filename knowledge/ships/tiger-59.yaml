@@ -41,7 +41,7 @@ consumables:
     duration_s: 30
     notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
 
-gimmick: "Access to Surveillance Radar and Smoke Generator in separate slots"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 3
   CA: 2
@@ -51,7 +51,3 @@ threat:
 counters:
   - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 11.4 km by ships (base)"
-weaknesses:
-  - "Small HP pool"
-  - "Only four main guns - even with the fast reload, damage output per salvo is low"
-  - "Short main battery range"

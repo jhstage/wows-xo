@@ -48,7 +48,7 @@ consumables:
     duration_s: 102
     notes: "Smoke Generator: 3 charges, 102.0s action, 160.0s cooldown"
 
-gimmick: "Low detectability"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -58,7 +58,3 @@ threat:
 counters:
   - "Torpedoes reach 8 km (60 kt, seen at 1.2 km)"
   - "Spotted at 9.3 km by ships (base)"
-weaknesses:
-  - "Short main battery firing range"
-  - "Low survivability"
-  - "Low damage per salvo with main guns"

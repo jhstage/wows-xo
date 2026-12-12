@@ -39,7 +39,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "Large amount of main battery guns available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -48,7 +48,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.9 km by ships (base)"
-weaknesses:
-  - "Long reload"
-  - "Reduced action time of Damage Control Party consumable"
-  - "Low Survivability: Vulnerable to HE fire, with only 3 base heal charges"

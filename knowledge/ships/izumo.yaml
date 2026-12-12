@@ -39,7 +39,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "Powerful and long-ranged heavy guns: Very high AP penetration and shell velocity, though this may lead to overpenetrations"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -48,7 +48,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.7 km by ships (base)"
-weaknesses:
-  - "Unconventional turret layout: She cannot fire any main battery guns fully astern, and her middle turret does not have a full arc of rotation either – a positioning-dependent ship"
-  - "Poor mobility: A slow rudder shift time, large turning circle, and below-average speed for her tier"
-  - "Big target: Presents a larger profile to the enemy than Yamato, alongside the line-typical 16.7km base detectability by sea. Vulnerable to focus fire"

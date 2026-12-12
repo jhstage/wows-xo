@@ -38,7 +38,7 @@ consumables:
     duration_s: 20
     notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
 
-gimmick: "High damage per minute with HE shells"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -47,6 +47,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 12.8 km by ships (base)"
-weaknesses:
-  - "Small HP pool"
-  - "Short main battery firing range"

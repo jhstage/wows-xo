@@ -36,7 +36,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "All main battery located on the front"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -45,6 +45,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.1 km by ships (base)"
-weaknesses:
-  - "Vulnerable citadel"
-  - "Low HP pool"

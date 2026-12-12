@@ -45,7 +45,7 @@ consumables:
     duration_s: 100
     notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
 
-gimmick: "All main battery turrets can rotate 360 degrees"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,7 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 6 km (64 kt, seen at 1.3 km)"
   - "Spotted at 12.1 km by ships (base)"
-weaknesses:
-  - "Small HP Pool with weak armor"
-  - "Low top speed"
-  - "Short-range torpedoes"

@@ -43,7 +43,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 279 hp/s"
 
-gimmick: "AP Shells with reduced chances of ricocheting"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 3
   CA: 2
@@ -53,7 +53,3 @@ threat:
 counters:
   - "Radar 12 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 16.3 km by ships (base)"
-weaknesses:
-  - "Poor maneuverability"
-  - "Low HE shells damage and fire chance"
-  - "Low firing accuracy at long ranges"

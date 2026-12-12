@@ -45,7 +45,7 @@ consumables:
     duration_s: 120
     notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
 
-gimmick: "High top speed"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,7 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 7 km (60 kt, seen at 1.2 km)"
   - "Spotted at 6.8 km by ships (base)"
-weaknesses:
-  - "Below-average maneuverability"
-  - "Short-range torpedoes"
-  - "Large hull makes the ship an easy target"

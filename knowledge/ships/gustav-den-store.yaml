@@ -45,7 +45,7 @@ consumables:
   - name: engine_boost
     notes: "Emergency Engine Power: Total usage time: 120.0s, Minimum usage time: 15s, Maximum speed: +25%"
 
-gimmick: "Access to the Surveillance Radar consumable"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -56,6 +56,3 @@ counters:
   - "Radar 10 km: a destroyer within that range behind cover can still be spotted"
   - "Torpedoes reach 15 km (65 kt, seen at 1.5 km)"
   - "Spotted at 14.1 km by ships (base)"
-weaknesses:
-  - "Slow rudder shift"
-  - "Low survivability"

@@ -38,7 +38,7 @@ consumables:
     duration_s: 120
     notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
 
-gimmick: "Combat instruction: Main battery reload -18%; AllConsumableReloadTime ×0.8"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2
@@ -48,6 +48,3 @@ threat:
 counters:
   - "Torpedoes reach 10.5 km (89 kt, seen at 2.4 km)"
   - "Spotted at 5.9 km by ships (base)"
-weaknesses:
-  - "Low underwater speed"
-  - "Short ping effect duration on a sector"

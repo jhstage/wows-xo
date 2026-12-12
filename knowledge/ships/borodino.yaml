@@ -37,7 +37,7 @@ consumables:
     duration_s: 25
     notes: "Surveillance Radar: 12km, 3 charges, 25.0s action, 120.0s cooldown"
 
-gimmick: "High firing accuracy"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -47,7 +47,3 @@ threat:
 counters:
   - "Radar 12 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 16.9 km by ships (base)"
-weaknesses:
-  - "Low survivability"
-  - "Poor rear firing angles"
-  - "Large size, which leads to a large turning radius"

@@ -41,7 +41,7 @@ consumables:
     duration_s: 40
     notes: "Repair Party: 2 charges, 40.0s action, 80.0s cooldown, 73 hp/s"
 
-gimmick: "Exhaust Smoke Generator consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2
@@ -51,6 +51,3 @@ threat:
 counters:
   - "Torpedoes reach 9.5 km (63 kt, seen at 1.4 km)"
   - "Spotted at 6.1 km by ships (base)"
-weaknesses:
-  - "Low torpedo speed"
-  - "Low dive capacity"

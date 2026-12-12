@@ -46,7 +46,7 @@ consumables:
     duration_s: 100
     notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
 
-gimmick: "AP shells with reduced chances of ricocheting"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 3
   CA: 2
@@ -56,6 +56,3 @@ threat:
 counters:
   - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 11.7 km by ships (base)"
-weaknesses:
-  - "Reduced main battery firepower: She uses older and lighter shells than Baltimore"
-  - "Surveillance Radar has slightly shorter range than standard USN CAs"

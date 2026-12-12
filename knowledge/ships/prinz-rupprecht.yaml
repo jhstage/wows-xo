@@ -42,7 +42,7 @@ consumables:
     duration_s: 110
     notes: "Hydroacoustic Search: 3 charges, 110.0s action, 120.0s cooldown"
 
-gimmick: "High secondary battery gun efficiency"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 3
@@ -52,7 +52,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (50 kt, seen at 1.2 km)"
   - "Spotted at 15.1 km by ships (base)"
-weaknesses:
-  - "Small HP Pool"
-  - "Few charges of the Repair Party consumable"
-  - "Low damage per salvo"

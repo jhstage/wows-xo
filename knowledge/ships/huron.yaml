@@ -46,7 +46,7 @@ consumables:
     duration_s: 10
     notes: "Repair Party: 2 charges, 10.0s action, 80.0s cooldown, 157 hp/s"
 
-gimmick: "Access to the Repair Party consumable"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -56,7 +56,3 @@ threat:
 counters:
   - "Torpedoes reach 8 km (62 kt, seen at 1.4 km)"
   - "Spotted at 6.9 km by ships (base)"
-weaknesses:
-  - "High detectability"
-  - "Small torpedo count per salvo"
-  - "Low speed"

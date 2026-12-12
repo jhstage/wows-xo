@@ -51,7 +51,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "Enhanced Engine Boost consumable"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -61,5 +61,3 @@ threat:
 counters:
   - "Torpedoes reach 9 km (60 kt, seen at 1.3 km)"
   - "Spotted at 12.9 km by ships (base)"
-weaknesses:
-  - "High detectability"

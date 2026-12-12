@@ -32,7 +32,7 @@ consumables:
     duration_s: 8
     notes: "Repair Party: 6 charges, 8.0s action, 80.0s cooldown, 1503.6 hp/s"
 
-gimmick: "Combat instruction: AllConsumableReloadTime ×0.05"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 3
@@ -41,6 +41,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 15.6 km by ships (base)"
-weaknesses:
-  - "Only AP shells available"
-  - "Short main battery firing range"

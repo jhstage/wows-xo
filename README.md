@@ -24,6 +24,7 @@ python -m venv .venv
 Copy-Item config.example.toml config.toml   # then add your Wargaming application ID
 .\.venv\Scripts\wows-advisor.exe sync-ships # one-time: shipId -> name/tier/class
 .\.venv\Scripts\wows-advisor.exe sync-maps  # one-time, and after map updates: map entries + minimaps
+.\.venv\Scripts\wows-advisor.exe kb-draft --wiki-text  # one-time: ships' pros and cons from the wiki
 .\.venv\Scripts\wows-advisor.exe learn-layouts  # optional: caps and spawns from your past replays
 ```
 
@@ -244,6 +245,7 @@ with no restart.
 | `wows-advisor kb-check` | validate `knowledge/ships/*.yaml` |
 | `wows-advisor kb-stubs` | create stub entries for the ships you meet most |
 | `wows-advisor kb-draft` | draft an entry for every ship that has none: API numbers plus the wiki (`--tiers 1-5`); run after `sync-ships` when a patch adds ships |
+| `wows-advisor kb-draft --wiki-text` | fill in the drafted ships' gimmick and weaknesses (the wiki's pros and cons): a public clone ships without them |
 | `wows-advisor extract-samples` | save arena JSON from recent replays to `samples/` (git-ignored) |
 
 Every `.wowsreplay` file carries the same arena JSON in its header, so past battles work as test
@@ -319,4 +321,5 @@ tracked file at once. The scan names the file, line and rule, never what it matc
 MIT (see `LICENSE`). A fan project, not affiliated with or endorsed by Wargaming. World of
 Warships and its ship and map names are Wargaming's. Ship numbers and names come from the
 Wargaming public API and the game files on your own PC; map descriptions are fetched from the
-official wiki by `sync-maps` on your machine and aren't shipped here.
+official wiki by `sync-maps` on your machine, and the drafted ships' pros and cons by
+`kb-draft --wiki-text`; neither is shipped here.

@@ -75,3 +75,39 @@ def test_draft_writes_only_ships_without_an_entry_and_never_overwrites(tmp_path,
     assert sorted(p.name for p in written) == ["big-one.yaml", "maestrale-pisd105.yaml"]  # name taken: keeps both
     assert "# hand edited" in (tmp_path / "old.yaml").read_text(encoding="utf-8")
     assert kbdraft.draft(FakeApi(), kbdraft.missing(reg, tmp_path), tmp_path) == []  # nothing left to draft
+
+
+def test_the_wiki_text_comes_out_and_goes_back_the_same():
+    rec = {"index": "PXSC001", "name": "Testship", "cls": "CA", "profile": PROFILE, "wiki": WIKI}
+    text = kbdraft.entry_yaml(rec, "2026-12-11", "15.12")
+    stripped = kbdraft.strip_wiki_text(text)
+    d = yaml.safe_load(stripped)
+    assert "gimmick" not in d and "weaknesses" not in d and "Thin armor" not in stripped
+    assert {**d, "gimmick": "Good radar", "weaknesses": ["Thin armor", "Slow"]} == yaml.safe_load(text)
+    assert kbdraft.strip_wiki_text(stripped) == stripped
+    assert kbdraft.fill_wiki_text(stripped, WIKI) == text
+
+
+def test_only_wiki_drafts_are_stripped():
+    numbers_only = kbdraft.entry_yaml({"index": "PXSD002", "name": "Boat", "cls": "DD", "profile": PROFILE,
+                                       "wiki": {"missing": True}}, "2026-12-11", None)
+    hand = 'ship: PXSC003\nname: "Mine"\nclass: CA\ngimmick: "my own words"\nweaknesses:\n  - "mine too"\n'
+    assert kbdraft.strip_wiki_text(numbers_only) == numbers_only
+    assert kbdraft.strip_wiki_text(hand) == hand
+
+
+def test_wiki_text_fills_every_marked_draft(tmp_path):
+    no_pros = {**WIKI, "pros": [], "cons": []}
+    for name, wiki in (("Testship", WIKI), ("Plain", no_pros)):
+        text = kbdraft.entry_yaml({"index": "PX" + name, "name": name, "cls": "CA", "profile": PROFILE, "wiki": wiki},
+                                  "2026-12-11", "15.12")
+        (tmp_path / f"{name}.yaml").write_text(kbdraft.strip_wiki_text(text), encoding="utf-8")
+        (tmp_path / f"{name}.want").write_text(text, encoding="utf-8")
+    (tmp_path / "Gone.yaml").write_text(kbdraft.strip_wiki_text(text).replace('"Plain"', '"Gone"'), encoding="utf-8")
+    pages = {"Testship": WIKI, "Plain": no_pros}
+    filled, lost = kbdraft.fill_all(tmp_path, fetch=lambda n: pages.get(n, {"missing": True}), progress=lambda *_: None)
+    assert (filled, lost) == (2, 1)
+    for name in pages:
+        assert (tmp_path / f"{name}.yaml").read_text(encoding="utf-8") == (tmp_path / f"{name}.want").read_text(
+            encoding="utf-8")
+    assert kbdraft.WIKI_TEXT_MARK in (tmp_path / "Gone.yaml").read_text(encoding="utf-8")  # kept for a later try

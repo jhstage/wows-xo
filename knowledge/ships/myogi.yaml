@@ -36,7 +36,7 @@ consumables:
     duration_s: 100
     notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
 
-gimmick: "High mobility: 28.0 knot top speed, with decent rudder handling"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -45,7 +45,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.1 km by ships (base)"
-weaknesses:
-  - "Relatively thin armour: Her main belt of only 203mm thickness renders her vulnerable to large-calibre enemy AP, despite her distributed armour scheme"
-  - "Limited damage output: Only 6 guns, resulting in low AP DPM for the tier. Place your shots wisely"
-  - "Poor concealment: Her default detectability by sea is 16.1km. You are not hiding your vessel’s pagoda mast"

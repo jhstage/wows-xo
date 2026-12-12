@@ -45,7 +45,7 @@ consumables:
     duration_s: 40
     notes: "Defensive AA Fire: 3 charges, 40.0s action, 80.0s cooldown"
 
-gimmick: "Accurate guns with battlecruiser dispersion"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -55,6 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 10 km (69 kt, seen at 1.7 km)"
   - "Spotted at 16.2 km by ships (base)"
-weaknesses:
-  - "Weak, easily overmatched bow and stern plating"
-  - "Low torpedo protection"

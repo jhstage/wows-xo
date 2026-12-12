@@ -39,7 +39,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "AP shells do not ricochet off the plating of ships of an equal tier"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 3
@@ -48,6 +48,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 17.5 km by ships (base)"
-weaknesses:
-  - "Low speed"
-  - "Reduced action time of the Damage control Party consumable"

@@ -41,7 +41,7 @@ consumables:
   - name: engine_boost
     notes: "Emergency Engine Power: Total usage time: 90.0s, Minimum usage time: 15s, Maximum speed: +20%"
 
-gimmick: "Access to the Emergency Engine Power consumable"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -51,7 +51,3 @@ threat:
 counters:
   - "Torpedoes reach 8 km (60 kt, seen at 1.5 km)"
   - "Spotted at 12.7 km by ships (base)"
-weaknesses:
-  - "Short firing range"
-  - "Low AA defense efficiency"
-  - "Low speed"

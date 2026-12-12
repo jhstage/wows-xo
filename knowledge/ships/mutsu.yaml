@@ -42,7 +42,7 @@ consumables:
     duration_s: 100
     notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
 
-gimmick: "AP shells do not ricochet off the plating of ships of an equal tier"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -52,5 +52,3 @@ threat:
 counters:
   - "Torpedoes reach 7 km (57 kt, seen at 1.2 km)"
   - "Spotted at 16.4 km by ships (base)"
-weaknesses:
-  - "Low AA efficiency"

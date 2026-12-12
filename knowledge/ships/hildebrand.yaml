@@ -36,7 +36,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 318.2 hp/s"
 
-gimmick: "Torpedo and HE bomber aircraft available with fast aircraft replenishment"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -45,7 +45,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 15.5 km by ships (base)"
-weaknesses:
-  - "No main battery in the stern"
-  - "Flight deck is weakly armored"
-  - "Burns for an extended period of time"

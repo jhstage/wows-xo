@@ -54,7 +54,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "HE shells deal heavy damage per salvo"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -64,6 +64,3 @@ threat:
 counters:
   - "Torpedoes reach 8 km (76 kt, seen at 1.8 km)"
   - "Spotted at 12.7 km by ships (base)"
-weaknesses:
-  - "Weak citadel armor"
-  - "Short-range torpedoes"

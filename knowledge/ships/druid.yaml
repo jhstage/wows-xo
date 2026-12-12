@@ -38,7 +38,7 @@ consumables:
     duration_s: 10
     notes: "Repair Party: 2 charges, 10.0s action, 80.0s cooldown, 253 hp/s"
 
-gimmick: "Large HP pool"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 1
@@ -47,8 +47,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 8.2 km by ships (base)"
-weaknesses:
-  - "Only AP shells available"
-  - "No torpedo armament"
-  - "Engine Boost unavailable"
-  - "High detectability"

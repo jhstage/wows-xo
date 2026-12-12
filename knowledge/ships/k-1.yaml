@@ -32,7 +32,7 @@ consumables:
     duration_s: 40
     notes: "Submarine Surveillance: 40.0s action, 90.0s cooldown"
 
-gimmick: "High Speed on the Surface"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2
@@ -42,7 +42,3 @@ threat:
 counters:
   - "Torpedoes reach 9 km (70 kt, seen at 2 km)"
   - "Spotted at 6.3 km by ships (base)"
-weaknesses:
-  - "Homing torpedoes have limited range and damage"
-  - "Low speed while submerged"
-  - "Poor maneuverability"

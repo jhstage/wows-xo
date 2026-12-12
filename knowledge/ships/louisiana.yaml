@@ -36,7 +36,7 @@ consumables:
     duration_s: 90
     notes: "Patrol Fighter: 3 charges, 90.0s action, 70.0s cooldown"
 
-gimmick: "High damage per squadron attack run"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -45,6 +45,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.8 km by ships (base)"
-weaknesses:
-  - "Shooting accurately over long ranges is challenging"
-  - "Susceptible to small caliber fire due to large superstructure"

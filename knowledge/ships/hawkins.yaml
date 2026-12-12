@@ -45,7 +45,7 @@ consumables:
     duration_s: 100
     notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
 
-gimmick: "Enhanced repair party"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,6 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 7 km (59 kt, seen at 1.2 km)"
   - "Spotted at 11.5 km by ships (base)"
-weaknesses:
-  - "Slow speed"
-  - "Poor damage per minute"

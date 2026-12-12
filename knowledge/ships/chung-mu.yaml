@@ -45,7 +45,7 @@ consumables:
     duration_s: 1
     notes: "Torpedo Reload Booster: 2 charges, 1.0s action, 300.0s cooldown"
 
-gimmick: "High rate of fire"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,6 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 9.5 km (59 kt, seen at 0.7 km)"
   - "Spotted at 7 km by ships (base)"
-weaknesses:
-  - "Shooting accurately over long ranges is challenging. (Long shell flight time makes it difficult to take an optimal target lead.)"
-  - "Can hit only cruisers, battleships, and aircraft carriers"

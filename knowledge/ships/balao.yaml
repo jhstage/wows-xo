@@ -35,7 +35,7 @@ consumables:
     duration_s: 30
     notes: "Enhanced Rudder Gears: 2 charges, 30.0s action, 120.0s cooldown"
 
-gimmick: "Enhanced Damage Control Party consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2
@@ -45,6 +45,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (89 kt, seen at 2.4 km)"
   - "Spotted at 5.9 km by ships (base)"
-weaknesses:
-  - "Low dive capacity"
-  - "Small number of loaders"

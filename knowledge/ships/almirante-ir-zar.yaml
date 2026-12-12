@@ -42,7 +42,7 @@ consumables:
     duration_s: 20
     notes: "Smoke Generator: 3 charges, 20.0s action, 160.0s cooldown"
 
-gimmick: "Combat instruction: Main battery AP damage +45% Secondary AP damage +45% Secondary range +32% Main battery AP penetration +100%"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -51,6 +51,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 11.8 km by ships (base)"
-weaknesses:
-  - "Small HP pool"
-  - "Low ship speed"

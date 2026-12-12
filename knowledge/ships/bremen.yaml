@@ -51,7 +51,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "High main battery damage per minute and rate of fire"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -61,6 +61,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (50 kt, seen at 1.2 km)"
   - "Spotted at 16.2 km by ships (base)"
-weaknesses:
-  - "High detectability"
-  - "Low top speed"

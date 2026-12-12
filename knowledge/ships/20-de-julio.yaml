@@ -43,7 +43,7 @@ consumables:
   - name: reload_booster
     notes: "Main Battery Reload Booster: 5.0s cooldown"
 
-gimmick: "Combat instruction: Main battery AP damage +50%"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -53,6 +53,3 @@ threat:
 counters:
   - "Torpedoes reach 10 km (62 kt, seen at 1.1 km)"
   - "Spotted at 7.7 km by ships (base)"
-weaknesses:
-  - "No access to HE shells"
-  - "No access to Smoke Screen"

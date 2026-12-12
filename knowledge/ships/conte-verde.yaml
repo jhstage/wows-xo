@@ -42,7 +42,7 @@ consumables:
     duration_s: 45
     notes: "Exhaust Smoke Generator: 1 charges, 45.0s action, 180.0s cooldown"
 
-gimmick: "High main battery firing rate"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -51,6 +51,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.1 km by ships (base)"
-weaknesses:
-  - "Small caliber main guns"
-  - "Weak armor"

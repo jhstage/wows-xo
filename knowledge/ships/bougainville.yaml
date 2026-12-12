@@ -27,7 +27,7 @@ concealment:
   surface_km: 8
   air_km: 4.8
 
-gimmick: "Large HP pool"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -36,5 +36,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 8 km by ships (base)"
-weaknesses:
-  - "Long rudder shift"

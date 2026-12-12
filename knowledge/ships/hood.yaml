@@ -36,7 +36,7 @@ consumables:
     duration_s: 30
     notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
 
-gimmick: "AP shells have reduced chances of ricocheting"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -45,6 +45,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 15.7 km by ships (base)"
-weaknesses:
-  - "Weak Armor protection"
-  - "Low damage per minute "

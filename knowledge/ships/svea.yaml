@@ -48,7 +48,7 @@ consumables:
     duration_s: 60
     notes: "Engine Boost: 3 charges, 60.0s action, 60.0s cooldown"
 
-gimmick: "Low detectability"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 3
   CA: 2
@@ -59,6 +59,3 @@ counters:
   - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
   - "Torpedoes reach 13.5 km (86 kt, seen at 1.8 km)"
   - "Spotted at 11.5 km by ships (base)"
-weaknesses:
-  - "Small HP pool"
-  - "Weak armor"

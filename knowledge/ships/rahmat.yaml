@@ -43,7 +43,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 106 hp/s"
 
-gimmick: "Great damage and long range Deepwater torpedoes"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -53,7 +53,3 @@ threat:
 counters:
   - "Torpedoes reach 9.5 km (61 kt, seen at 0.8 km); deep-water, they can't hit destroyers"
   - "Spotted at 10 km by ships (base)"
-weaknesses:
-  - "Weak armor plating"
-  - "Shooting accurately over long ranges is challenging due to shell arcs"
-  - "HE shells do low damage and have low armor penetration"

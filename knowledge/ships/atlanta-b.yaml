@@ -48,7 +48,7 @@ consumables:
     duration_s: 20
     notes: "Surveillance Radar: 8.5km, 3 charges, 20.0s action, 120.0s cooldown"
 
-gimmick: "High damage per minute"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 3
   CA: 2
@@ -59,7 +59,3 @@ counters:
   - "Radar 8.5 km: a destroyer within that range behind cover can still be spotted"
   - "Torpedoes reach 4.5 km (65 kt, seen at 1.3 km)"
   - "Spotted at 10.7 km by ships (base)"
-weaknesses:
-  - "Main battery shells have low armor penetration capabilities"
-  - "Short firing range"
-  - "Low survivability"

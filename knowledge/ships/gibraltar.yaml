@@ -38,7 +38,7 @@ consumables:
     duration_s: 15
     notes: "Smoke Generator: 3 charges, 15.0s action, 160.0s cooldown"
 
-gimmick: "Smoke Generator consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -47,7 +47,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 14.1 km by ships (base)"
-weaknesses:
-  - "Only AP shells available"
-  - "No torpedo armament"
-  - "Large smoke fire penalty"

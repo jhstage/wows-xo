@@ -42,7 +42,7 @@ consumables:
     duration_s: 30
     notes: "Smoke Generator: 2 charges, 30.0s action, 160.0s cooldown"
 
-gimmick: "Smoke Generator consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -51,6 +51,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 11.7 km by ships (base)"
-weaknesses:
-  - "No torpedo armament or access to Surveillance Radar"
-  - "Lower damage output and manuverability than Baltimore"

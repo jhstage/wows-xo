@@ -27,6 +27,7 @@ concealment:
   surface_km: 15.8
   air_km: 10
 
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2

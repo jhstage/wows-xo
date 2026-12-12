@@ -45,7 +45,7 @@ consumables:
     duration_s: 1
     notes: "Torpedo Reload Booster: 3 charges, 1.0s action, 240.0s cooldown"
 
-gimmick: "Long-range torpedoes"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,6 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 20 km (67 kt, seen at 0.9 km); deep-water, they can't hit destroyers"
   - "Spotted at 6.6 km by ships (base)"
-weaknesses:
-  - "Low AA defense efficiency"
-  - "Low gun traverse speed"

@@ -28,7 +28,7 @@ concealment:
   surface_km: 8.6
   air_km: 3.3
 
-gimmick: "Good main battery DPM"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -37,6 +37,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 8.6 km by ships (base)"
-weaknesses:
-  - "Poor main battery range"
-  - "Low top speed"

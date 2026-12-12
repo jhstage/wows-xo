@@ -41,7 +41,7 @@ consumables:
     duration_s: 100
     notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
 
-gimmick: "Timed Main Battery Reload Booster consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -50,7 +50,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 11.7 km by ships (base)"
-weaknesses:
-  - "No torpedo armament or access to Surveillance Radar"
-  - "Lower base damage output than Baltimore"
-  - "Lower manuverability than Baltimore"

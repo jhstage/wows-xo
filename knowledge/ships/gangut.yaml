@@ -33,7 +33,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 188 hp/s"
 
-gimmick: "High level of protection against HE shells"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -42,6 +42,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 13.2 km by ships (base)"
-weaknesses:
-  - "Low maneuverability"
-  - "Low rate of fire"

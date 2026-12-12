@@ -45,7 +45,7 @@ consumables:
     duration_s: 30
     notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30.0s action, 120.0s cooldown"
 
-gimmick: "Main battery HE shells have high fire chance"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -55,6 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 8 km (61 kt, seen at 1.3 km)"
   - "Spotted at 14.5 km by ships (base)"
-weaknesses:
-  - "Difficult to angle all guns on an enemy without exposing your large and very vulnerable broadside"
-  - "Thin, easily overmatched bow and stern plating"

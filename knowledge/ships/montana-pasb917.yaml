@@ -39,7 +39,7 @@ consumables:
     duration_s: 60
     notes: "Patrol Fighter: 3 charges, 60.0s action, 90.0s cooldown"
 
-gimmick: "Main guns are effective at short and medium ranges"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -48,6 +48,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 17.3 km by ships (base)"
-weaknesses:
-  - "Shooting accurately over long ranges is challenging"
-  - "Long rudder-shift time"

@@ -45,7 +45,7 @@ consumables:
     duration_s: 120
     notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
 
-gimmick: "Main battery guns are effective at all ranges"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,6 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 6 km (53 kt, seen at 0.6 km)"
   - "Spotted at 9.7 km by ships (base)"
-weaknesses:
-  - "Low maneuverability"
-  - "High detectability"

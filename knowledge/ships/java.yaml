@@ -27,7 +27,7 @@ concealment:
   surface_km: 9.4
   air_km: 4.9
 
-gimmick: "Easy to shoot accurately at long ranges"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -36,6 +36,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 9.4 km by ships (base)"
-weaknesses:
-  - "No Hydroacoustic Search consumable available"
-  - "No Airstrike armament"

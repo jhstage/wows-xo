@@ -38,7 +38,7 @@ consumables:
     duration_s: 102
     notes: "Crawling Smoke Generator: 3 charges, 102.0s action, 160.0s cooldown"
 
-gimmick: "Access to the Crawling Smoke Generator consumable"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -47,5 +47,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 10.7 km by ships (base)"
-weaknesses:
-  - "Only AP shells available"

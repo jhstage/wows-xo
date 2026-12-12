@@ -40,7 +40,7 @@ consumables:
     duration_s: 30
     notes: "Enhanced Rudder Gears: 2 charges, 30.0s action, 120.0s cooldown"
 
-gimmick: "Airstrike armament available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2
@@ -50,6 +50,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (85 kt, seen at 2.3 km)"
   - "Spotted at 5.8 km by ships (base)"
-weaknesses:
-  - "Each torpedo deals low damage"
-  - "Slow torpedo tube reload"

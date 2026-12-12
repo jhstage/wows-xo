@@ -54,7 +54,7 @@ consumables:
     duration_s: 25
     notes: "Main Battery Reload Booster: 4 charges, 25.0s action, 120.0s cooldown"
 
-gimmick: "Access to Main Battery Reload Booster consumable with increased action time"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -64,8 +64,3 @@ threat:
 counters:
   - "Torpedoes reach 9 km (60 kt, seen at 1.3 km)"
   - "Spotted at 13.8 km by ships (base)"
-weaknesses:
-  - "High detectability"
-  - "Weak armor"
-  - "Low damage per minute with HE shells"
-  - "Low AA defense efficiency"

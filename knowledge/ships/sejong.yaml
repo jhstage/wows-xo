@@ -47,7 +47,7 @@ consumables:
     duration_s: 1
     notes: "Torpedo Reload Booster: 2 charges, 1.0s action, 300.0s cooldown"
 
-gimmick: "Great damage and long range Deepwater torpedoes"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -57,7 +57,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (67 kt, seen at 0.8 km); deep-water, they can't hit destroyers"
   - "Spotted at 12 km by ships (base)"
-weaknesses:
-  - "Weak armor plating"
-  - "Low main battery range"
-  - "HE shells do low damage and have low armor penetration"

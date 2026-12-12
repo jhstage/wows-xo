@@ -32,7 +32,7 @@ consumables:
     duration_s: 1
     notes: "Hydrophone: 5 charges, 1.0s action, 30.0s cooldown"
 
-gimmick: "High alternative torpedo efficiency"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2
@@ -42,6 +42,3 @@ threat:
 counters:
   - "Torpedoes reach 6 km (78 kt, seen at 2.1 km)"
   - "Spotted at 7.1 km by ships (base)"
-weaknesses:
-  - "Low underwater speed"
-  - "Low dive capacity"

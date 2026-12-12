@@ -42,7 +42,7 @@ consumables:
     duration_s: 100
     notes: "Hydroacoustic Search: 3 charges, 100.0s action, 120.0s cooldown"
 
-gimmick: "Combat instruction: Main battery HE penetration +40%"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 3
   CA: 2
@@ -52,6 +52,3 @@ threat:
 counters:
   - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 12.3 km by ships (base)"
-weaknesses:
-  - "Poor survivability"
-  - "Combat instructions requires a lot of main battery hits to activate"

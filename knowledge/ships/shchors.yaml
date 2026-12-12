@@ -48,7 +48,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 2 charges, 28.0s action, 80.0s cooldown, 139.5 hp/s"
 
-gimmick: "Main battery guns are effective at all ranges"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -58,6 +58,3 @@ threat:
 counters:
   - "Torpedoes reach 4 km (70 kt, seen at 1.4 km)"
   - "Spotted at 12.9 km by ships (base)"
-weaknesses:
-  - "Low survivability"
-  - "Poor maneuverability"

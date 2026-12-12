@@ -36,7 +36,7 @@ consumables:
     duration_s: 100
     notes: "Hydroacoustic Search: 2 charges, 100.0s action, 120.0s cooldown"
 
-gimmick: "Improved AP shells with reduced chances of ricocheting"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -45,5 +45,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 14.1 km by ships (base)"
-weaknesses:
-  - "AP Shells with low armor penetration capabilities"

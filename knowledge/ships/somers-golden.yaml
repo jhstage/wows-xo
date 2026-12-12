@@ -42,7 +42,7 @@ consumables:
     duration_s: 120
     notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
 
-gimmick: "Torpedoes do great damage per salvo"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -52,7 +52,3 @@ threat:
 counters:
   - "Torpedoes reach 16.5 km (66 kt, seen at 1.4 km)"
   - "Spotted at 7.2 km by ships (base)"
-weaknesses:
-  - "Enhanced Smoke Generator consumable available"
-  - "Small HP pool"
-  - "Low damage per minute"

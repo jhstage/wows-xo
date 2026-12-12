@@ -45,7 +45,7 @@ consumables:
     duration_s: 15
     notes: "Smoke Generator: 3 charges, 15.0s action, 160.0s cooldown"
 
-gimmick: "Large-caliber main guns with hard-hitting HE and AP shells"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -55,7 +55,3 @@ threat:
 counters:
   - "Torpedoes reach 7 km (59 kt, seen at 1.2 km)"
   - "Spotted at 11.7 km by ships (base)"
-weaknesses:
-  - "Very short main battery range"
-  - "Low damage per minute"
-  - "AA defenses are below average"

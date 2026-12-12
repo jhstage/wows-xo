@@ -44,7 +44,7 @@ consumables:
     duration_s: 90
     notes: "Engine Boost: 5 charges, 90.0s action, 90.0s cooldown"
 
-gimmick: "Smoke generator consumable available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -53,7 +53,3 @@ threat:
   SS: 2
 counters:
   - "Spotted at 11.4 km by ships (base)"
-weaknesses:
-  - "Low damage per minute due to only having four guns"
-  - "No torpedoes"
-  - "Slow base speed for a cruiser"

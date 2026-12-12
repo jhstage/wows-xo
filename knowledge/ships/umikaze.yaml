@@ -43,7 +43,7 @@ consumables:
     duration_s: 120
     notes: "Engine Boost: 3 charges, 120.0s action, 120.0s cooldown"
 
-gimmick: "Fast reloading torpedoes"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -53,5 +53,3 @@ threat:
 counters:
   - "Torpedoes reach 8 km (48 kt, seen at 0.8 km)"
   - "Spotted at 5.4 km by ships (base)"
-weaknesses:
-  - "Severely lacking in gun firepower due to low number of guns with a slow turret rotation speed and rate of fire"

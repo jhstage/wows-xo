@@ -48,7 +48,7 @@ consumables:
     duration_s: 20
     notes: "Submarine Surveillance: 3 charges, 20.0s action, 120.0s cooldown"
 
-gimmick: "Access to long-range Submarine Surveillance consumable and long-range Depth Charge Airstrike"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -58,6 +58,3 @@ threat:
 counters:
   - "Torpedoes reach 10 km (62 kt, seen at 1.3 km)"
   - "Spotted at 10.5 km by ships (base)"
-weaknesses:
-  - "Weak armor"
-  - "Low gun traverse speed"

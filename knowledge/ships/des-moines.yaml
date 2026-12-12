@@ -49,7 +49,7 @@ consumables:
     duration_s: 28
     notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 253 hp/s"
 
-gimmick: "Excellent main battery firepower: 9 rapidly reloading 203mm guns, AP with improved angles before autobounce and heavier shells with increased penetration, very high DPM for a heavy cruiser"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 3
   CA: 2
@@ -59,6 +59,3 @@ threat:
 counters:
   - "Radar 10 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 13.4 km by ships (base)"
-weaknesses:
-  - "Lower main battery shell velocity: The heavier shells have higher arcs, and her range is limited"
-  - "Limited armour protection: Her citadel armour thickness is good, but by Tier X the simple armour scheme of the US heavy cruiser line feels vulnerable to overmatch or sustained fire"

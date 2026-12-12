@@ -393,6 +393,14 @@ def cmd_kb_stubs(args, cfg) -> None:
 
 def cmd_kb_draft(args, cfg) -> None:
     """First-draft knowledge entries for every ship that has none (API numbers plus the wiki)."""
+    if args.wiki_text:
+        from . import kbdraft
+
+        print("Fetching each drafted ship's pros and cons from the wiki, a few seconds each...")
+        filled, lost = kbdraft.fill_all(KNOWLEDGE_DIR)
+        print(f"Filled {filled} entries" + (f"; {lost} could not be fetched (run it again later)" if lost else "")
+              + ". Restart the battle feed to use them.")
+        return
     if not cfg.wg_app_id:
         sys.exit("No Wargaming application ID. Set wg_app_id in config.toml or WOWS_APP_ID.")
     from . import kbdraft
@@ -552,6 +560,8 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("kb-draft", help="draft entries for ships that have none (API numbers plus the wiki)")
     p.add_argument("--tiers", help="only these tiers, e.g. 1-5 or 11 (default: all)")
     p.add_argument("--limit", type=int, help="draft at most this many")
+    p.add_argument("--wiki-text", action="store_true",
+                   help="fill in the drafts' gimmick and weaknesses from the wiki (a fresh public clone has none)")
     p = sub.add_parser("model-check", help="run your models over sample battles and say whether they're good enough")
     p.add_argument("--model", help="briefing model to try (default: llm_model from config)")
     p.add_argument("--report-model", help="report model to try (default: llm_report_model from config)")

@@ -27,7 +27,7 @@ concealment:
   surface_km: 6.6
   air_km: 5.1
 
-gimmick: "Excellent HE damage output"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -36,6 +36,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 6.6 km by ships (base)"
-weaknesses:
-  - "Very light armor"
-  - "Average speed"

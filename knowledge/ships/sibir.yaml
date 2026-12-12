@@ -32,7 +32,7 @@ consumables:
   - name: heal
     notes: "Repair Party: 40.0s cooldown, 541.5 hp/s"
 
-gimmick: "\"Immediate Main Battery Fire Adjustment\" Combat Instructions available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 3
@@ -41,7 +41,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.5 km by ships (base)"
-weaknesses:
-  - "Low main battery accuracy when Combat Instructions isn’t activated"
-  - "Low main battery firing range"
-  - "Poor maneuverability"

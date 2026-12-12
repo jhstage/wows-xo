@@ -42,7 +42,7 @@ consumables:
     duration_s: 30
     notes: "Main Battery Reload Booster: 2 charges, 30.0s action, 300.0s cooldown"
 
-gimmick: "Burst Fire and Modified Shells firing mode available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -51,5 +51,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 14.5 km by ships (base)"
-weaknesses:
-  - "Small HP pool"

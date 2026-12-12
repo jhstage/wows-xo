@@ -36,7 +36,7 @@ consumables:
     duration_s: 180
     notes: "Engine Boost: 3 charges, 180.0s action, 120.0s cooldown"
 
-gimmick: "High level of citadel protection"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 3
@@ -45,6 +45,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.2 km by ships (base)"
-weaknesses:
-  - "Small HP pool"
-  - "Low level of protection against HE shells"

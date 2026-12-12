@@ -39,7 +39,7 @@ consumables:
     duration_s: 110
     notes: "Hydroacoustic Search: 3 charges, 110.0s action, 120.0s cooldown"
 
-gimmick: "High damage output"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -49,7 +49,3 @@ threat:
 counters:
   - "Torpedoes reach 6 km (57 kt, seen at 1.4 km)"
   - "Spotted at 10.3 km by ships (base)"
-weaknesses:
-  - "Low top speed"
-  - "Low main battery firing range"
-  - "Short-range torpedoes"

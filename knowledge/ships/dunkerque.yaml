@@ -39,7 +39,7 @@ consumables:
     duration_s: 100
     notes: "Spotting Aircraft: 4 charges, 100.0s action, 240.0s cooldown"
 
-gimmick: "All main battery guns can fire forward"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -48,7 +48,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 16.4 km by ships (base)"
-weaknesses:
-  - "Poor protection against HE and overmatch: Largely covered in 26mm plating"
-  - "Low main battery damage per minute"
-  - "Somewhat inconsistent dispersion"

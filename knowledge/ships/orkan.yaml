@@ -47,7 +47,7 @@ consumables:
     duration_s: 20
     notes: "Surveillance Radar: 7.5km, 3 charges, 20.0s action, 120.0s cooldown"
 
-gimmick: "Good fire-starter with a high fire-chance per shell and decent rate of fire"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -58,6 +58,3 @@ counters:
   - "Radar 7.5 km: a destroyer within that range behind cover can still be spotted"
   - "Torpedoes reach 12 km (76 kt, seen at 1.6 km)"
   - "Spotted at 7.3 km by ships (base)"
-weaknesses:
-  - "Awkward rearward firing angles"
-  - "Poor AA Defense"

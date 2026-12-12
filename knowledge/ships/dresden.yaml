@@ -27,7 +27,7 @@ concealment:
   surface_km: 9.3
   air_km: 3.6
 
-gimmick: "Good top speed"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -36,7 +36,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 9.3 km by ships (base)"
-weaknesses:
-  - "High detectability"
-  - "Low fire-starting capability"
-  - "Poor shell ballistics"

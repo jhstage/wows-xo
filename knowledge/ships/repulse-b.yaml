@@ -39,7 +39,7 @@ consumables:
     duration_s: 180
     notes: "Engine Boost: 3 charges, 180.0s action, 90.0s cooldown"
 
-gimmick: "Fast for a battleship"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -48,7 +48,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 14 km by ships (base)"
-weaknesses:
-  - "Light armor, especially on the bow and stern"
-  - "Small number of main battery guns"
-  - "Weak and short-ranged AA suite"

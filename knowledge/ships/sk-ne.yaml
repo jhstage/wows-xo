@@ -42,7 +42,7 @@ consumables:
     duration_s: 10
     notes: "Repair Party: 3 charges, 10.0s action, 80.0s cooldown, 121 hp/s"
 
-gimmick: "Great speed and solid maneuverability"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -52,7 +52,3 @@ threat:
 counters:
   - "Torpedoes reach 12 km (76 kt, seen at 1.6 km)"
   - "Spotted at 6.9 km by ships (base)"
-weaknesses:
-  - "Poor main battery performance"
-  - "No Smoke Generator consumable"
-  - "Low torpedo damage"

@@ -28,7 +28,7 @@ concealment:
   surface_km: 10.7
   air_km: 4.3
 
-gimmick: "High firing accuracy"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -37,6 +37,3 @@ threat:
   SS: 1
 counters:
   - "Spotted at 10.7 km by ships (base)"
-weaknesses:
-  - "No torpedo armament available"
-  - "Short main battery firing range"

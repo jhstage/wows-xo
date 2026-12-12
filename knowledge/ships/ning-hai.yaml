@@ -33,7 +33,7 @@ concealment:
   surface_km: 9.9
   air_km: 3.3
 
-gimmick: "Torpedoes are available"
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2
@@ -43,6 +43,3 @@ threat:
 counters:
   - "Torpedoes reach 7 km (57 kt, seen at 1.2 km)"
   - "Spotted at 9.9 km by ships (base)"
-weaknesses:
-  - "Low rate of fire on the main battery"
-  - "Low survivability"

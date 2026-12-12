@@ -41,6 +41,7 @@ consumables:
     duration_s: 40
     notes: "Repair Party: 2 charges, 40.0s action, 80.0s cooldown, 94 hp/s"
 
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2
@@ -50,6 +51,3 @@ threat:
 counters:
   - "Torpedoes reach 10 km (65 kt, seen at 1.4 km)"
   - "Spotted at 5.9 km by ships (base)"
-weaknesses:
-  - "Low torpedo speed"
-  - "Low dive capacity"
