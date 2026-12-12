@@ -73,17 +73,19 @@ function ambushCells(m, b) {
   return new Set((m.layout.caps || []).map(cellOf).filter(c => covered.has(c)));
 }
 
-function minimap(m, b) {
+function minimap(m, b, phase) {
   if (!m || !m.image) return "";
+  const hm = hitMap(b, phase);
   const order = ["NW", "N", "NE", "W", "C", "E", "SW", "S", "SE"];
-  const covered = new Set(m.covered || []), open = new Set(m.open || []), ambush = ambushCells(m, b);
+  const covered = new Set(m.covered || []), open = new Set(m.open || []), ambush = hm ? new Set() : ambushCells(m, b);  // a warning for the battle ahead, not one fought
   const lay = m.layout;
   const contactsShown = lay && (lay.waves || []).length;
-  const key = [lay && lay.us ? `<b>◆</b> your spawn` : "", lay && lay.them ? `<i>◇</i> enemy, mirrored` : "",
-               contactsShown ? `<i>●</i> first contact, by time` : ""].filter(Boolean).join(" · ");
+  const key = hm ? hitKey(hm)
+    : [lay && lay.us ? `<b>◆</b> your spawn` : "", lay && lay.them ? `<i>◇</i> enemy, mirrored` : "",
+       contactsShown ? `<i>●</i> first contact, by time` : ""].filter(Boolean).join(" · ");
   return `<div class="minimap"><img src="${esc(m.image)}" alt="">
     <div class="cells">${order.map(r => `<span class="${[covered.has(r) ? "cover" : open.has(r) ? "open" : "", ambush.has(r) ? "ambush" : ""].join(" ")}">${r}</span>`).join("")}</div>
-    ${lay ? overlay(lay, b, m) : ""}
+    ${hm ? hitOverlay(hm, lay) : lay ? overlay(lay, b, m) : ""}
     <span class="legend">north up${m.size_km ? ` · ${m.size_km} km` : ""}</span>
     ${key ? `<span class="key">${key}</span>` : ""}</div>`;
 }
@@ -126,13 +128,13 @@ function rings(lay, b, m) {
   return out.join("");
 }
 
-function mapKey(m, b) {
-  const items = [];
-  if (b.us && (b.us.kb || {}).gun_range_km && m.layout) items.push(`<span><i class="k-us"></i>your gun range</span>`);
-  if (m.layout && m.layout.them) items.push(`<span><i class="k-them"></i>their longest guns</span>`);
+function mapKey(m, b, phase) {
+  const items = [], rings = !hitMap(b, phase);  // the hit map draws no gun ranges
+  if (rings && b.us && (b.us.kb || {}).gun_range_km && m.layout) items.push(`<span><i class="k-us"></i>your gun range</span>`);
+  if (rings && m.layout && m.layout.them) items.push(`<span><i class="k-them"></i>their longest guns</span>`);
   if ((m.open || []).length) items.push(`<span><i class="k-open"></i>open water</span>`);
   if ((m.covered || []).length) items.push(`<span><i class="k-cover"></i>island cover</span>`);
-  if (ambushCells(m, b).size) items.push(`<span><i class="k-ambush"></i>torpedo ambush</span>`);
+  if (rings && ambushCells(m, b).size) items.push(`<span><i class="k-ambush"></i>torpedo ambush</span>`);
   return items.length ? `<p class="mapkey">${items.join("")}</p>` : "";
 }
 
@@ -147,15 +149,59 @@ function overlay(lay, b, m) {  // caps and spawns over the minimap; coordinates 
     ${lay.me ? `<circle class="me" cx="${lay.me.x}" cy="${lay.me.y}" r="1.1"/>` : ""}</svg>`;
 }
 
+// After the battle: where you went and where you were hit, from the finished replay. Each line runs
+// back to where the shooter was last seen; the biggest three hits carry their time.
+function hitMap(b, phase) {
+  const h = b.aar && b.aar.hitmap;
+  return (phase === "port" || phase === "night") && h && (h.track || []).length > 1 ? h : null;
+}
+
+// The night debrief has no map panel: the last battle's hit map gets a small one under its report.
+function hitPanel(b) {
+  const m = b.map_info || {};
+  if (!m.image || !hitMap(b, "night")) return "";
+  return `<section class="panel hitp"><h2 class="title">Where you were hit<span>${esc(mapTitle(b))}</span></h2>
+    ${minimap(m, b, "night")}</section>`;
+}
+
+function hitKey(h) {
+  const kinds = new Set(h.hits.map(x => x.kind));
+  return [`<b class="trk">—</b> your track`, kinds.has("gun") ? `<i class="gun">●</i> shells` : "",
+          kinds.has("torp") ? `<i class="torp">●</i> torpedoes` : "", kinds.has("air") ? `<i class="air">●</i> aircraft` : "",
+          h.sunk ? `<i>✕</i> sunk` : ""].filter(Boolean).join(" · ");
+}
+
+function hitOverlay(h, lay) {
+  const caps = ((lay && lay.caps) || []).map(c => `<g class="cap ${c.owner || ""}"><circle cx="${c.x}" cy="${c.y}" r="${c.r}"/>
+    <text x="${c.x}" y="${c.y}">${esc(c.letter)}</text></g>`).join("");
+  const [sx, sy] = h.track[0], [ex, ey] = h.track[h.track.length - 1];
+  const top = new Set([...h.hits].sort((a, c) => c.damage - a.damage).slice(0, 3));
+  const shots = h.hits.filter(x => x.from).map(x =>
+    `<line class="shot ${x.kind}" x1="${x.from[0]}" y1="${x.from[1]}" x2="${x.at[0]}" y2="${x.at[1]}"/>`).join("");
+  const dots = h.hits.map(x => `<circle class="hit ${x.kind}" cx="${x.at[0]}" cy="${x.at[1]}" r="${(0.9 + Math.sqrt(x.damage / 1000) * 0.45).toFixed(2)}"><title>${esc(x.clock)} ${esc(x.text)}</title></circle>`).join("");
+  const placed = [];  // labels that would overlap the one before are nudged down, as on the wave marks
+  const times = [...top].sort((a, c) => a.at[1] - c.at[1]).map(x => {
+    let lx = Math.min(95, Math.max(5, x.at[0])), ly = Math.max(4, x.at[1] - 2.6);
+    while (placed.some(q => Math.abs(q.x - lx) < 8 && Math.abs(q.y - ly) < 4)) ly += 4;
+    placed.push({ x: lx, y: ly });
+    return `<text class="hittime" x="${lx}" y="${ly}">${esc(x.clock)}</text>`;
+  }).join("");
+  const end = h.sunk ? `<path class="sunk" d="M${ex - 1.8} ${ey - 1.8}L${ex + 1.8} ${ey + 1.8}M${ex + 1.8} ${ey - 1.8}L${ex - 1.8} ${ey + 1.8}"/>`
+    : `<circle class="end" cx="${ex}" cy="${ey}" r="1.1"/>`;
+  return `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${caps}
+    <polyline class="track" points="${h.track.map(p => p.join(",")).join(" ")}"/>
+    <circle class="start" cx="${sx}" cy="${sy}" r="1.1"/>${shots}${dots}${end}${times}</svg>`;
+}
+
 function mapPanel(b, phase) {
   const m = b.map_info || {};
   const sub = [m.size_km ? `${m.size_km} × ${m.size_km} km` : "", m.mode || ""].filter(Boolean).join(" · ");
   const shownNotes = phase === "battle" ? (m.notes || []).filter(n => n.kind === "danger").slice(0, 2) : m.notes || [];
-  const notes = (m.notes || []).length ? `${mapKey(m, b)}${why(shownNotes)}` : `<p class="soon">No map entry yet. Run wows-advisor sync-maps.</p>`;
+  const notes = (m.notes || []).length ? `${mapKey(m, b, phase)}${why(shownNotes)}` : `<p class="soon">No map entry yet. Run wows-advisor sync-maps.</p>`;
   return `
     <h2 class="title" title="${esc(m.about || "")}">${esc(mapTitle(b))}<span>${esc(sub)}</span></h2>
     <div class="mapgrid">
-      ${minimap(m, b)}
+      ${minimap(m, b, phase)}
       <div class="mapnotes">${notes}
         ${b.map_notes && phase !== "battle" ? paragraphs(b.map_notes) : ""}
       </div>
@@ -572,6 +618,7 @@ function renderBattle(b, isNewest, phase) {
     <div class="col"><section class="panel session">${sessionPanel(report)}</section></div>
     <div class="col">
       ${aarPanel(b)}
+      ${hitPanel(b)}
       ${earlierPanel(b, isNewest, phase)}
     </div>`;
   }

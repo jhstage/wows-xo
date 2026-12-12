@@ -34,6 +34,10 @@ AAR_DIR = DATA_DIR / "aar"  # one JSON per battle, by replay name (git-ignored)
 OWN_POSITION = 0x2C  # our own ship: entity, 0, x, y, z, yaw, pitch, roll (yaw 0 = north, + = east)
 POSITION = 0x0A  # every other ship our client saw: entity, space, x, y, z, error xyz, yaw, pitch, roll, flag
 STOPPED_UPS = 0.25  # world units per second: below ~3 kt, the ship is dead in the water
+TRACK_STEP_S = 5.0  # the hit map's track: a point at least this often...
+TRACK_POINTS = 240  # ...and no more than this many
+MAP_HITS = 12  # the hit map's salvos: the biggest this many...
+MAP_HIT_FLOOR = 500  # ...that did at least this much
 SALVO_S = 3.0  # one attacker's hits of one kind this close together are one salvo
 SEEN_WITHIN_S = 20.0  # a shooter's last known position counts this long
 NEAR_KM = 15.0  # "broadside to the nearest enemy" only counts enemies this close
@@ -493,13 +497,52 @@ def build_facts(an: Analysis, battle: dict | None, registry, game_dir: Path | No
     if worth:
         trouble = trouble_of(worth[0], type_of(worth[0]["ship"], on_card, ships, registry, game_dir, name))
         facts["the_most_trouble"] = trouble
-    record = {"facts": facts, "meta": meta, "goal_check": checks, "ship": card.get("ship")}
+    record = {"facts": facts, "meta": meta, "goal_check": checks, "ship": card.get("ship"),
+              "hitmap": hit_map(track, salvos, pos, start_t, over_t, size_km, bool(death), name)}
     from . import drills
     drill = drills.for_battle(record, {}, gs)
     record["drill"] = drill
     record["practise"] = drills.line(drill, "This battle") if drill else None
     record["short"] = short(meta, trouble, drill, taken, facts["battle"])
     return record
+
+
+def hit_map(track: list, salvos: list[dict], pos: dict, start_t: float, over_t: float, size_km: float | None,
+            sunk: bool, name) -> dict | None:
+    """Where we went and where we were hit, for the after-action card's minimap; points in percent of the
+    map (x east, y south). From the finished replay only. The biggest salvos, each with the shooter's last
+    position our client saw (if any)."""
+    if not size_km or not track:
+        return None
+    from .maps import _pct
+
+    def xy(p) -> list[float]:
+        d = _pct(p, size_km)
+        return [round(min(100.0, max(0.0, d["x"])), 1), round(min(100.0, max(0.0, d["y"])), 1)]
+
+    path, t = [], start_t
+    step = max(TRACK_STEP_S, (over_t - start_t) / TRACK_POINTS)
+    while t <= over_t:
+        s = _at(track, t)
+        if s and (not path or xy(s[1:3]) != path[-1]):
+            path.append(xy(s[1:3]))
+        t += step
+    last = _at(track, over_t)
+    if last and xy(last[1:3]) != (path[-1] if path else None):
+        path.append(xy(last[1:3]))
+    hits = []
+    shown = [s for s in salvos if s["raw"] not in ("fire", "flooding") and s["damage"] >= MAP_HIT_FLOOR]
+    for s in sorted(shown, key=lambda s: -s["damage"])[:MAP_HITS]:
+        me = _at(track, s["t"])
+        if not me:
+            continue
+        shooter = _seen(pos, s["entity"], s["t"])
+        hits.append({"at": xy(me[1:3]), "from": xy(shooter[1:3]) if shooter else None,
+                     "kind": "torp" if s["raw"] == "torpedoes" else "air" if s["raw"] == "aircraft" else "gun",
+                     "damage": round(s["damage"]), "clock": _clock(s["t"] - start_t),
+                     "text": f"{name(s['entity'])[0]}: {s['kind']} {_k(s['damage'])}"})
+    return {"size_km": size_km, "track": path, "sunk": sunk,
+            "hits": sorted(hits, key=lambda h: [int(x) for x in h["clock"].split(":")])}
 
 
 def trouble_of(source: dict, kind: dict | None) -> dict:
@@ -764,6 +807,7 @@ def write_aar(record: dict, client: OllamaClient, all_ship_names: set[str], time
         "goal_check": record.get("goal_check") or [],
         "practise": record.get("practise"),
         "short": record.get("short"),
+        "hitmap": record.get("hitmap"),
         "length": "long",
         "dropped": dropped,
         "filled": filled,
@@ -829,6 +873,7 @@ def deterministic(record: dict) -> dict:
         "goal_check": record.get("goal_check") or [],
         "practise": record.get("practise"),
         "short": record.get("short"),
+        "hitmap": record.get("hitmap"),
         "length": "short",
         "dropped": [], "filled": 0, "model": None, "seconds": 0,
     }

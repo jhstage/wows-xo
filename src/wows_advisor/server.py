@@ -313,7 +313,7 @@ class Feed:
             self.add_roster(roster, "replay")
         self._update(key, debrief=card)
         saved = aar.load(path.name)
-        if saved and "short" not in saved:  # written before the short report: add it, from this replay
+        if saved and ("short" not in saved or "hitmap" not in saved):  # written before these: add them
             saved = self._add_short(path, an, key, saved)
         if saved:
             self._update(key, aar={**{k: v for k, v in saved.items() if k not in ("facts", "meta")},
@@ -329,8 +329,8 @@ class Feed:
 
 
     def _add_short(self, path: Path, an, key: str, saved: dict) -> dict:
-        """An AAR saved before the short report: add it, and drop the costs and lesson a clean battle
-        was forced to have. Written back, so this happens once."""
+        """An AAR saved before the short report or the hit map: add them, and drop the costs and lesson a
+        clean battle was forced to have. Written back, so this happens once."""
         try:
             with self.lock:
                 battle = next((b for b in self.battles if b["key"] == key), None)
@@ -338,7 +338,12 @@ class Feed:
         except Exception as exc:
             print(f"Could not add the short report to {path.name}: {exc!r}", flush=True)
             return saved
-        saved = {**saved, "short": record["short"], "length": "long" if saved.get("model") else "short"}
+        if "short" in saved:  # only the hit map is new
+            saved = {**saved, "hitmap": record.get("hitmap")}
+            aar.save(path.name, saved)
+            return saved
+        saved = {**saved, "short": record["short"], "hitmap": record.get("hitmap"),
+                 "length": "long" if saved.get("model") else "short"}
         if record["short"]["clean"]:
             saved["cost"] = []
             if aar._clean_battle(record, record["facts"]):  # no goal missed either

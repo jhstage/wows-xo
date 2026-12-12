@@ -163,6 +163,25 @@
   .minimap .wavemark.next .contact.edge { fill: #001629; stroke: var(--amber); }
   .minimap .wavemark.next text { fill: var(--amber); }
   .minimap .wavemark.past { opacity: .35; }
+  /* The hit map (in port, from the finished replay): your track, each big hit, a line to its shooter. */
+  .minimap .track { fill: none; stroke: var(--foam); stroke-width: 2; stroke-linejoin: round; opacity: .85; }
+  .minimap .start { fill: #001629; stroke: var(--foam); stroke-width: 1.5; }
+  .minimap .end { fill: var(--foam); stroke: #001629; stroke-width: 1.5; }
+  .minimap .sunk { stroke: var(--flag); stroke-width: 3; stroke-linecap: round; }
+  .minimap .shot { stroke-width: 1; stroke-dasharray: 3 2; opacity: .7; }
+  .minimap .hit { stroke: #001629; stroke-width: 1; fill-opacity: .9; }
+  .minimap .gun { stroke: var(--amber); color: var(--amber); }
+  .minimap .hit.gun { fill: var(--amber); stroke: #001629; }
+  .minimap .torp { stroke: var(--flag); color: var(--flag); }
+  .minimap .hit.torp { fill: var(--flag); stroke: #001629; }
+  .minimap .air { stroke: var(--mist); color: var(--mist); }
+  .minimap .hit.air { fill: var(--mist); stroke: #001629; }
+  .minimap .hittime { fill: var(--foam); font: 700 3.6px var(--narrow); text-anchor: middle;
+                      paint-order: stroke; stroke: #001629; stroke-width: 2.5px; }
+  .minimap .key b.trk { font-weight: 700; color: var(--foam); }
+  .hitp { flex: 0 0 auto; }
+  .hitp .minimap { width: min(100%, 34vh); height: auto; aspect-ratio: 1 / 1; margin: .35rem auto 0; }
+  .minimap .key i.gun, .minimap .key i.torp, .minimap .key i.air { stroke: none; }
   .mapnotes { flex: 1 1 0; min-width: 0; min-height: 0; overflow: auto; }
   .mapnotes .why > span { display: block; padding-left: .9rem; text-indent: -.9rem; margin-bottom: .3rem; font-size: .84rem; }
   .mapnotes .about { color: var(--mist); font-size: .75rem; margin-top: .4rem; }

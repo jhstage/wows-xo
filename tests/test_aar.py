@@ -297,3 +297,26 @@ def test_session_is_the_latest_run_of_replays(tmp_path):
         (tmp_path / name).write_bytes(b"")
         os.utime(tmp_path / name, (t, t))
     assert [p.name for p in coach.session_replays(tmp_path)] == ["b.wowsreplay", "c.wowsreplay"]
+
+
+def test_the_hit_map_draws_our_track_and_each_big_hit():
+    track = [(t, 0.0, t * 2.0, 0.0) for t in range(0, 101)]  # north at 2 units a second
+    pos = {7: [(40.0, 300.0, 80.0)]}
+    salvos = [{"entity": 7, "kind": "406 mm AP", "raw": "AP", "t": 40.0, "damage": 9000.0},
+              {"entity": 8, "kind": "torpedo", "raw": "torpedoes", "t": 70.0, "damage": 12000.0},
+              {"entity": 7, "kind": "fire", "raw": "fire", "t": 75.0, "damage": 3000.0},  # no place: left out
+              {"entity": 7, "kind": "406 mm HE", "raw": "HE", "t": 90.0, "damage": 200.0}]  # too small
+    h = aar.hit_map(track, salvos, pos, 0.0, 100.0, 12.0, True, lambda e: ("Yamato", "BB"))
+    assert h["sunk"] and h["size_km"] == 12.0
+    assert h["track"][0] == [50.0, 50.0] and h["track"][-1][1] < 50  # starts mid-map, ends north
+    assert [x["kind"] for x in h["hits"]] == ["gun", "torp"]  # in time order
+    gun, torp = h["hits"]
+    assert gun["from"][0] > gun["at"][0] and torp["from"] is None  # shooter east of us; the torpedo boat unseen
+    assert gun["clock"] == "0:40" and gun["text"] == "Yamato: 406 mm AP 9.0k"
+    assert all(0 <= v <= 100 for p in h["track"] for v in p)
+    assert aar.hit_map(track, salvos, pos, 0.0, 100.0, None, False, lambda e: ("x", None)) is None  # no map size
+
+
+def test_the_report_carries_the_hit_map():
+    rec = aar.build_facts(analysis(), battle(), REGISTRY)
+    assert "hitmap" in rec and "hitmap" in aar.deterministic(rec)
