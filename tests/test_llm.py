@@ -143,3 +143,11 @@ def test_an_answer_cut_off_by_the_context_says_so():
     with pytest.raises(XOUnavailable, match=r"ran out of context \(24576 tokens\)"):
         client.chat("system", "user", {}, context=24576)
     assert sent["options"]["num_ctx"] == 24576
+
+
+def test_a_first_run_briefing_gets_the_pattern_as_shares():
+    b = dict(BATTLE, operation={"name": "Op", "runs": 0, "waves": [],
+                                "likely": {"classes": {"CA": 50, "DD": 38}, "types": {"gunboat destroyer": 4}}})
+    op = battle_facts(b)["operation"]
+    assert "First run" in op["note"]
+    assert op["other_operations_at_this_tier_sent"] == "50% cruisers, 38% destroyers, most often gunboat destroyer"

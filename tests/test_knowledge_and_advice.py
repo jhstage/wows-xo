@@ -76,3 +76,24 @@ def test_report_joins_registry_and_knowledge(tmp_path):
     assert "Severe threat to a BB: Radar Cruiser" in report.flags
     assert report.unresolved == len(roster.allies) + len(roster.enemies) - 1
     assert "You: Ipiranga (PVSB018)" in text
+
+
+def test_a_first_run_operation_gets_likely_threats_not_a_lineup(monkeypatch, tmp_path):
+    from collections import namedtuple
+
+    from wows_advisor import advice, operations
+    from wows_advisor.knowledge import KnowledgeBase
+
+    Roster = namedtuple("Roster", "ours scenario")
+    Ours = namedtuple("Ours", "ship_id")
+    registry = ShipRegistry({1: ShipInfo(1, "PASC001", "Ours", 8, "Cruiser", "usa")})
+    kb = load_knowledge(tmp_path)
+    assert isinstance(kb, KnowledgeBase)
+    ships = [{"key": f"E{n}", "ship_id": 100 + n, "cls": c, "tier": 8} for n, c in enumerate(["DD"] * 3 + ["CA"] * 4 + ["BB"])]
+    # Too few operations to call it a pattern: nothing shown.
+    monkeypatch.setattr(operations, "elsewhere", lambda scenario, tier: (ships, 1))
+    assert advice._likely(Roster(Ours(1), "OP_NEW"), registry, kb, {}) is None
+    monkeypatch.setattr(operations, "elsewhere", lambda scenario, tier: (ships, 3))
+    likely = advice._likely(Roster(Ours(1), "OP_NEW"), registry, kb, {})
+    assert likely["operations"] == 3 and likely["ships"] == 8 and likely["tiers"] == [7, 9]
+    assert likely["classes"] == {"CA": 50, "DD": 38, "BB": 12}

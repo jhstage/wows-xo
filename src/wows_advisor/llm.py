@@ -369,6 +369,9 @@ def _caps(b: dict) -> list[str]:
     return [f"{c['letter']} ({word.get(c.get('owner'), 'neutral')})" for c in layout.get("caps") or [] if c.get("letter")]
 
 
+CLASS_WORDS = {"DD": "destroyers", "CA": "cruisers", "BB": "battleships", "CV": "carriers", "SS": "submarines"}
+
+
 def _type_mix(types: dict | None) -> str:
     """{'gunboat destroyer': 2} -> '2 gunboat destroyers'."""
     return ", ".join(f"{n} {label}{'s' if n != 1 else ''}" for label, n in (types or {}).items())
@@ -474,6 +477,11 @@ def battle_facts(b: dict) -> dict:
                                           "the ships differ by tier.")
         if not op.get("runs"):
             facts["operation"]["note"] = "First run: the enemy force is unknown; plan around the objective."
+            if likely := op.get("likely"):
+                # Shares and the commonest types, not counts: a pattern across operations, not this lineup.
+                facts["operation"]["other_operations_at_this_tier_sent"] = ", ".join(
+                    [f"{p}% {CLASS_WORDS.get(c, c)}" for c, p in likely["classes"].items()]
+                    + [f"most often {', '.join(likely['types'])}"] * bool(likely.get("types")))
     return facts
 
 

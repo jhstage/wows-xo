@@ -29,8 +29,9 @@ gives feedback when there is something worth saying.
 
 Status (8 Dec): built. Types on the card, the enemy detail, the waves and the voice; the briefing names
 threats as "Kitakaze (gunboat destroyer)", gives 2–3 keys to victory and the captain's damage taken from
-each type in this ship lately; event battles say there's no intel. First-run operations still get no
-likely-types line.
+each type in this ship lately; event battles say there's no intel. First-run operations get a "likely
+threats" line: the class shares and commonest types your other operations within a tier of your ship
+sent, shown only once two operations and eight enemies are learned, and labelled as a pattern.
 
 ## 2. After-action report: names the ship, teaches the type
 

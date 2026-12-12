@@ -1,6 +1,8 @@
 import pickle
 import struct
 
+import yaml
+
 from wows_advisor import operations
 from wows_advisor.operations import (_bot_rows, contact_s, family, learn, load, load_intel, read_run, texts, waves)
 
@@ -95,3 +97,26 @@ def test_a_run_already_learned_backfills_missing_positions(tmp_path):
     again = load("OP_TEST_MEDIUM_LVL", tmp_path)
     assert again["runs"] == 1 and again["spawn"] == [0, -420] and all(e.get("at") for e in again["enemies"])
     assert not learn(run, directory=tmp_path, key="battle-1")  # nothing left to fill
+
+
+def write_op(directory, scenario, enemies):
+    (directory / f"{scenario}.yaml").write_text(
+        yaml.safe_dump({"scenario": scenario, "runs": 1, "enemies": enemies}), encoding="utf-8")
+
+
+def enemy(n, cls, tier):
+    return {"key": f"IDS_EN_{n}", "ship_id": 4000 + n, "cls": cls, "tier": tier}
+
+
+def test_a_first_run_draws_on_other_operations_at_this_tier(tmp_path):
+    write_op(tmp_path, "OP_A_MEDIUM_LVL", [enemy(1, "DD", 8), enemy(2, "CA", 9), enemy(3, "BB", 5)])
+    write_op(tmp_path, "OP_A_HIGH_LVL", [enemy(4, "CV", 8)])  # the same operation again: counted once
+    write_op(tmp_path, "OP_B", [enemy(5, "CA", 7)])
+    write_op(tmp_path, "OP_NEW_HARD", [enemy(6, "SS", 8)])  # another difficulty of this one: not "other"
+    ships, n_ops = operations.elsewhere("OP_NEW_EASY", 8, tmp_path)
+    assert n_ops == 2
+    assert sorted(e["key"] for e in ships) == ["IDS_EN_4", "IDS_EN_5"]  # OP_A's first file in name order
+    write_op(tmp_path, "OP_A_HIGH_LVL", [enemy(3, "BB", 5)])  # tier 5: outside the window, so OP_A's next file
+    ships, n_ops = operations.elsewhere("OP_NEW_EASY", 8, tmp_path)
+    assert n_ops == 2 and sorted(e["key"] for e in ships) == ["IDS_EN_1", "IDS_EN_2", "IDS_EN_5"]
+    assert operations.elsewhere("OP_NEW_EASY", 0, tmp_path) == ([], 0)

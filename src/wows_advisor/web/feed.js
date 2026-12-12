@@ -553,7 +553,22 @@ function learning(op, listed) {
     ${op.goal ? `<p class="goal-text">${esc(op.goal)}</p>` : ""}
     ${op.about ? `<p class="about">${esc(op.about)}</p>` : ""}
     <p class="roster">${roster}${friendly.length ? ` Friendly: <b>${friendly.map(esc).join(", ")}</b>.` : ""}</p>
+    ${likelyLine(op.likely)}
   </li>`;
+}
+
+// First run: what other operations at this tier sent, as shares. A pattern, not this lineup.
+function likelyLine(l) {
+  if (!l || !l.classes) return "";
+  const shares = Object.entries(l.classes).map(([c, p]) =>
+    `<span class="share" style="--p:${Number(p) || 0}%"><b>${Number(p) || 0}%</b> ${esc(CLASS_PLURAL[c] || c)}s</span>`).join("");
+  const types = Object.keys(l.types || {});
+  const t = l.tiers || [];
+  return `<div class="likely">
+    <p class="lead">Likely threats<span>your other ${l.operations} operations at tier ${esc(t[0])}–${esc(t[1])}, ${l.ships} enemies</span></p>
+    <p class="shares">${shares}</p>
+    ${types.length ? `<p class="types">Most often: <b>${types.map(esc).join(", ")}</b>.</p>` : ""}
+  </div>`;
 }
 
 function paragraphs(v) {

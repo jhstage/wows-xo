@@ -224,6 +224,14 @@
   .learning .about { color: var(--mist); font-size: .84rem; }
   .learning .roster { margin-bottom: 0; }
   .learning .roster b { font-weight: 600; }
+  .learning .likely { margin-top: .55rem; padding-top: .45rem; border-top: 1px dashed var(--rule); }
+  .learning .likely .lead { font: 700 .98rem/1.2 var(--narrow); margin-bottom: .3rem; }
+  .learning .likely .lead span { font: 400 .78rem var(--wide); color: var(--mist); margin-left: .5rem; }
+  .learning .likely .shares { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin-bottom: .3rem; }
+  .learning .likely .share { font-size: .88rem; padding-bottom: .15rem;
+    background: linear-gradient(var(--amber), var(--amber)) 0 100% / var(--p) 2px no-repeat; }
+  .learning .likely .share b { font-weight: 700; }
+  .learning .likely .types { font-size: .86rem; margin-bottom: 0; }
 
   /* Right column: the XO first */
   .xo { flex: 0 1 auto; border-top: 3px solid var(--glass); }

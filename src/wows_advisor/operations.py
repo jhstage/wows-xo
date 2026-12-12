@@ -220,6 +220,31 @@ def load_intel(scenario: str, directory: Path | None = None) -> tuple[dict | Non
     return None, False
 
 
+LIKELY_TIERS = 1  # enemies within this many tiers of our ship count as "at your tier"
+LIKELY_MIN_OPS, LIKELY_MIN_SHIPS = 2, 8  # less than this is too thin to call a pattern
+
+
+def elsewhere(scenario: str, tier: int, directory: Path | None = None) -> tuple[list[dict], int]:
+    """(enemies, operations): every enemy learned in *other* operations within LIKELY_TIERS of
+    ``tier``, and how many operations they came from. For a first run, before this operation's
+    own lineup is known: what operations at this tier have sent at you, not what this one will."""
+    directory = directory or OPS_DIR
+    if not directory.is_dir() or not tier:
+        return [], 0
+    fam, seen, ships = family(scenario), set(), []
+    for path in sorted(directory.glob("*.yaml")):
+        data = load(path.stem, directory)
+        other = family(data["scenario"]) if data and data.get("scenario") else None
+        if not other or other == fam or other in seen:  # one difficulty per operation, so none counts twice
+            continue
+        near = [e for e in data.get("enemies") or []
+                if e.get("tier") and abs(int(e["tier"]) - tier) <= LIKELY_TIERS]
+        if near:
+            seen.add(other)
+            ships.extend(near)
+    return ships, len(seen)
+
+
 def load(scenario: str, directory: Path = OPS_DIR) -> dict | None:
     path = _path(scenario, directory)
     if not scenario or not path.is_file():

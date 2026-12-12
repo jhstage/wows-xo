@@ -161,7 +161,31 @@ def _operation(roster: Roster, enemies: list[ShipRow], registry: ShipRegistry, k
                    "points": [{"x": e["at"][0], "z": e["at"][1], "cls": e.get("cls")}
                               for e in w if e.get("at")]} for w in waves],
     }
+    if not op["runs"]:
+        op["likely"] = _likely(roster, registry, kb, table)
     return rows, op
+
+
+def _likely(roster: Roster, registry: ShipRegistry, kb: KnowledgeBase, table: dict[str, str]) -> dict | None:
+    """First run of an operation: the enemy classes and types your other operations at this
+    tier sent, as shares. A pattern, not this operation's lineup; None when too few are learned."""
+    ours = registry.get(roster.ours.ship_id)
+    if not ours:
+        return None
+    ships, n_ops = operations.elsewhere(roster.scenario, ours.tier)
+    if n_ops < operations.LIKELY_MIN_OPS or len(ships) < operations.LIKELY_MIN_SHIPS:
+        return None
+    classes = Counter(e.get("cls") for e in ships if e.get("cls"))
+    total = sum(classes.values()) or 1
+    rows = [_row(Vehicle(player=e["key"], ship_id=int(e["ship_id"]), relation=2, vehicle_id=0), registry, kb)
+            for e in ships if e.get("ship_id")]
+    return {
+        "operations": n_ops,
+        "ships": len(ships),
+        "tiers": [max(1, ours.tier - operations.LIKELY_TIERS), ours.tier + operations.LIKELY_TIERS],
+        "classes": {c: round(100 * n / total) for c, n in classes.most_common()},  # percent, most first
+        "types": dict(list(_types(rows, table).items())[:3]),
+    }
 
 
 def build_report(roster: Roster, registry: ShipRegistry, kb: KnowledgeBase,
