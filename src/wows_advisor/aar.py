@@ -23,9 +23,9 @@ from collections import defaultdict
 from pathlib import Path
 
 from .config import DATA_DIR
-from .debrief import Analysis, Hit, _damages, _k, _kind_label, category
+from .debrief import Analysis, _damages, _k, _kind_label, category
 from . import roles
-from .llm import _GRID, OllamaClient, XOUnavailable, what_sinks_us
+from .llm import _GRID, OllamaClient, what_sinks_us
 from .replay import METRES_PER_UNIT, packets
 
 AAR_DIR = DATA_DIR / "aar"  # one JSON per battle, by replay name (git-ignored)
@@ -385,7 +385,7 @@ def build_facts(an: Analysis, battle: dict | None, registry, game_dir: Path | No
 
     timeline = []
     if track:
-        timeline.append(f"0:00 battle starts" + (f", we spawn in {region(track[0])}" if region(track[0]) else ""))
+        timeline.append("0:00 battle starts" + (f", we spawn in {region(track[0])}" if region(track[0]) else ""))
     if an.hits:
         h = min(an.hits, key=lambda h: h.t)
         timeline.append(f"{_clock(h.t - start_t)} first damage taken: {name(h.attacker)[0]}, {_kind_label(h.kind, h.mm)}")

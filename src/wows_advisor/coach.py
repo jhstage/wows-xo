@@ -24,7 +24,6 @@ import json
 import re
 import sys
 import threading
-import time
 from collections import Counter, defaultdict
 from datetime import date, datetime
 from pathlib import Path

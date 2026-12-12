@@ -1,10 +1,9 @@
 """The session report, all measured: the night's facts per ship, a trend line each, the drills from the hits."""
 
-import json
 import os
 from datetime import date, datetime
 
-from wows_advisor import aar, coach
+from wows_advisor import coach
 
 NAMES = {"Takahashi", "Ipiranga", "Gustav den Store", "Ibuki", "Izumo", "Duncan", "Musashi", "Richelieu"}
 

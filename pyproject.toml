@@ -4,12 +4,13 @@ version = "0.1.0"
 description = "Local World of Warships match advisor: reads the arena roster when a battle loads and scores the matchup."
 requires-python = ">=3.11"
 dependencies = [
-    "watchdog>=4.0",
-    "pyyaml>=6.0",
+    "watchdog>=4.0,<8",
+    "pyyaml>=6.0,<7",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+# Exact versions, with hashes, are in requirements.lock (see README, "Setup").
+dev = ["pytest>=8.0,<10", "ruff>=0.8,<1"]
 
 [project.scripts]
 wows-advisor = "wows_advisor.cli:main"
@@ -26,3 +27,14 @@ wows_advisor = ["web/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["tests/fixtures"]
+
+[tool.ruff.lint]
+# pyflakes, pycodestyle errors, bugbear's likely bugs, and leftover debugging.
+select = ["F", "E4", "E7", "E9", "B", "T10"]
+# Style only, used on purpose here: one-line `if x: y`, named lambdas, zip() of lists built to match.
+ignore = ["E701", "E731", "B905"]

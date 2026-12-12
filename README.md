@@ -19,7 +19,8 @@ You need Python 3.11 or later, and a free Wargaming application ID from
 git clone https://github.com/jhstage/wows-xo
 cd wows-xo
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+.\.venv\Scripts\python.exe -m pip install --require-hashes -r requirements.lock  # exact versions, checked
+.\.venv\Scripts\python.exe -m pip install --no-deps -e .
 Copy-Item config.example.toml config.toml   # then add your Wargaming application ID
 .\.venv\Scripts\wows-advisor.exe sync-ships # one-time: shipId -> name/tier/class
 .\.venv\Scripts\wows-advisor.exe sync-maps  # one-time, and after map updates: map entries + minimaps
@@ -284,7 +285,14 @@ tests/          fixtures are anonymized rosters from real battles
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\ruff.exe check .
 ```
+
+GitHub Actions runs both, and the leak scan, on Windows with Python 3.11 and 3.13 for every push and
+pull request (`.github/workflows/ci.yml`). Dependencies come from `requirements.lock`: exact versions
+with hashes, so a changed or substituted package fails the install. To update them, edit the bounds
+in `pyproject.toml` and run
+`uv pip compile pyproject.toml --extra dev --generate-hashes --python-version 3.11 --python-platform windows -o requirements.lock`.
 
 `tests/test_regression_dec08.py` runs the 13 battles of 8 Dec 2026 back through the advisor (the
 "done when" of `docs/goals.md`): every briefing names threats by type, Santander (870 taken) reads

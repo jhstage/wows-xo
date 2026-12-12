@@ -29,7 +29,7 @@ from pathlib import Path
 import yaml
 
 from .config import PROJECT_ROOT
-from .replay import CELL_PLAYER_CREATE, ENTITY_CREATE, METRES_PER_UNIT, VEHICLE, packets, read_layout, read_stream
+from .replay import ENTITY_CREATE, METRES_PER_UNIT, VEHICLE, packets, read_layout, read_stream
 
 OPS_DIR = PROJECT_ROOT / "knowledge" / "operations"
 HEADER = (

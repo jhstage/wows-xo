@@ -318,7 +318,7 @@ def read_hits(stream: bytes, roster: Roster, ammo: dict[int, dict],
         """The method (on ``entity``, or any) whose every call has this shape, naming ships we know;
         the one with most calls. Shapes, not numbers: the numbers change with game versions."""
         best = None
-        for (eid, mid), cs in calls.items():
+        for (eid, _mid), cs in calls.items():
             if entity is not None and eid != entity:
                 continue
             parsed = [parse(pl) for _t, pl in cs]
