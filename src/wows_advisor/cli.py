@@ -151,6 +151,18 @@ def cmd_extract_samples(args, cfg) -> None:
         print(out.relative_to(SAMPLES_DIR.parent))
 
 
+def cmd_setup(args, cfg) -> None:
+    """The one-time steps, in order; each is skipped once done. --check only reports."""
+    from . import firstrun
+
+    steps = firstrun.run(check=args.check)
+    left = [s for s in steps if s.state == "todo"]
+    print("\nSetup " + ("is complete. Start the feed with Battle Feed.cmd or wows-advisor ui."
+                         if not left else f"has {len(left)} step(s) left: run it again once they're sorted."))
+    if left:
+        sys.exit(1)
+
+
 def cmd_sync_ships(args, cfg) -> None:
     if not cfg.wg_app_id:
         sys.exit("No Wargaming application ID. Set wg_app_id in config.toml or WOWS_APP_ID.")
@@ -524,6 +536,8 @@ def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="wows-advisor", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
 
+    p = sub.add_parser("setup", help="the one-time setup steps, in order; each is skipped once done")
+    p.add_argument("--check", action="store_true", help="only say what's done and what's left")
     sub.add_parser("watch", help="watch for battles and print advice as each one loads")
     p = sub.add_parser("ui", help="open the battle feed window (for a second monitor)")
     p.add_argument("--port", type=int, default=8765)
@@ -579,6 +593,7 @@ def main(argv: list[str] | None = None) -> None:
     args = parser.parse_args(argv)
     cfg = load_config()
     {
+        "setup": cmd_setup,
         "watch": cmd_watch,
         "ui": cmd_ui,
         "show": cmd_show,

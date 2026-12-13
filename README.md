@@ -21,12 +21,16 @@ cd wows-xo
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --require-hashes -r requirements.lock  # exact versions, checked
 .\.venv\Scripts\python.exe -m pip install --no-deps -e .
-Copy-Item config.example.toml config.toml   # then add your Wargaming application ID
-.\.venv\Scripts\wows-advisor.exe sync-ships # one-time: shipId -> name/tier/class
-.\.venv\Scripts\wows-advisor.exe sync-maps  # one-time, and after map updates: map entries + minimaps
-.\.venv\Scripts\wows-advisor.exe kb-draft --wiki-text  # one-time: ships' pros and cons from the wiki
-.\.venv\Scripts\wows-advisor.exe learn-layouts  # optional: caps and spawns from your past replays
+.\.venv\Scripts\wows-advisor.exe setup
 ```
+
+`setup` does the one-time steps in order and skips any already done, so it's safe to run again:
+it copies `config.example.toml` to `config.toml`, asks for your free
+[Wargaming application ID](https://developers.wargaming.net/) at a hidden prompt, downloads the
+ship registry, reads the maps from the game's files, fetches the ships' pros and cons from the
+wiki, and checks the XO's local model. `setup --check` only says what's done and what's left.
+It waits while a battle is loaded. By hand, the same steps are `sync-ships`, `sync-maps`,
+`kb-draft --wiki-text` and, optionally, `learn-layouts` (caps and spawns from your past replays).
 
 The replays folder is found automatically for the Steam install. Replay saving must stay on,
 or the client never writes `tempArenaInfo.json`.
@@ -235,6 +239,7 @@ with no restart.
 | `wows-advisor ui [--voice] [--no-xo]` | battle feed window (see above); `--voice` turns on spoken callouts for this run |
 | `wows-advisor watch` | wait for battles; print advice in the terminal as each one loads |
 | `wows-advisor show [file]` | advice for a `tempArenaInfo.json` or `.wowsreplay` (default: newest replay) |
+| `wows-advisor setup` | the one-time setup steps, in order, each skipped once done (`--check`: report only) |
 | `wows-advisor sync-ships` | download the ship registry from the Wargaming API |
 | `wows-advisor sync-maps [--refresh]` | build `knowledge/maps/*.yaml` and `data/maps/*.png` from the game files, API and wiki |
 | `wows-advisor learn-layouts` | learn caps and spawns per map and mode, and operation waves, from your replays (`knowledge/layouts/`, `knowledge/operations/`); the feed also does this after each battle |
