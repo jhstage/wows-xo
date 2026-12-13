@@ -194,6 +194,15 @@ def read_stream(path: Path, max_bytes: int | None = None) -> bytes:
     return data[:max_bytes] if max_bytes else data  # live file: already plain packets
 
 
+def stream_time(path: Path) -> float | None:
+    """Seconds since the stream began, from its packets' timestamps (headers only).
+
+    The highest time, not the last packet's: a finished stream ends with a marker stamped 0.
+    """
+    times = [t for _kind, t, _body in packets(read_stream(path))]
+    return max(times) if times else None
+
+
 def layout_from_file(path: Path, max_bytes: int | None = 200_000) -> Layout:
     """The spawn-moment layout; the first ~200 KB of stream always covers it."""
     return read_layout(read_stream(path, max_bytes))
