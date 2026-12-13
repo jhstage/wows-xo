@@ -147,3 +147,28 @@ def test_finished_replay_stops_the_live_clock(tmp_path, monkeypatch):
     roster.scenario = ""
     feed.learn_replay(tmp_path / "x.wowsreplay")
     assert feed.battles[0]["source"] == "replay"
+
+
+def test_the_clock_starts_from_a_live_replay_whose_modified_time_lags(tmp_path, monkeypatch):
+    """Windows may leave an open file's modified time at its creation: the clock must not wait on it."""
+    import os
+
+    from wows_advisor import server
+
+    monkeypatch.setattr(server, "LAYOUT_POLL_SECONDS", 0.01)
+    monkeypatch.setattr(server, "mode_key", lambda scenario: None)
+    logged = []
+    monkeypatch.setattr(server, "clock_log", logged.append)
+    feed = server.Feed(tmp_path)
+    roster = type("R", (), {"key": ("13.12.2026 09:29:28", "me", "PBSC107"), "scenario": "", "map_name": "Estuary"})()
+    feed.battles = [{"key": "|".join(roster.key), "source": "live", "clock_t0": None, "started": "13.12.2026 09:29:28"}]
+    live, arena = tmp_path / server.LIVE_REPLAY, tmp_path / server.ARENA_FILENAME
+    live.write_bytes(b"stream")
+    arena.write_text("{}", encoding="utf-8")
+    now = time.time()
+    os.utime(live, (now - 60, now - 60))  # modified "a minute ago": born before the arena file, as the game does
+    os.utime(arena, (now, now))
+    feed._tracking = 1
+    feed._track(roster, 1)
+    assert feed.battles[0]["clock_t0"] is not None
+    assert logged and logged[0].startswith("clock started for Estuary")

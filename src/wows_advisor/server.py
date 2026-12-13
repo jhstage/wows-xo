@@ -38,6 +38,15 @@ KEEPALIVE_SECONDS = 15
 LIVE_REPLAY = "temp.wowsreplay"  # the client writes the battle's packet stream here as it plays
 LAYOUT_POLL_SECONDS = 2.0
 LAYOUT_GIVE_UP_SECONDS = 300  # loading screen plus countdown, with room to spare
+FRESH_SECONDS = 120  # a live replay born this long before the battle's arena file is a leftover
+
+
+def clock_log(text: str) -> None:
+    """Whether each battle got its clock, in data/voice.log beside the callouts that depend on it."""
+    from .voice import log
+
+    log(text)
+    print(text, flush=True)
 CAPS_GRACE_SECONDS = 60  # a domination battle with no caps read yet: keep looking this long
 
 
@@ -240,20 +249,28 @@ class Feed:
         key = "|".join(roster.key)
         sided = bool(mode_key(roster.scenario))  # operations: clock only
         began = time.monotonic()
-        clocked = False
+        clocked, why = False, "the live replay never appeared"
         while time.monotonic() - began < LAYOUT_GIVE_UP_SECONDS and ticket == self._tracking:
             time.sleep(LAYOUT_POLL_SECONDS)
             try:
                 if not arena.exists():
+                    if not clocked:
+                        clock_log(f"no clock for {roster.map_name}: the battle ended first ({why})")
                     return  # the battle is over
                 st = live.stat()
-                if st.st_mtime < arena.stat().st_mtime - 2:
-                    continue  # still the last battle's file
+                # The game deletes the live replay after each battle and creates it as the next one loads,
+                # so one born around this load is this battle's. (Not its modified time: Windows often
+                # doesn't update that while the game holds the file open, and then the clock never started.)
+                born = getattr(st, "st_birthtime", None) or st.st_ctime
+                if born < arena.stat().st_mtime - FRESH_SECONDS:
+                    why = "the live replay was an old one"
+                    continue
                 if not clocked:
                     # The stream's clock starts when the file is created, as the battle loads.
-                    born = getattr(st, "st_birthtime", None) or st.st_ctime
                     self._update(key, clock_t0=int(born * 1000))
                     clocked = True
+                    clock_log(f"clock started for {roster.map_name}: live replay born "
+                              f"{time.strftime('%H:%M:%S', time.localtime(born))}")
                 if not sided:
                     return
                 layout = layout_from_file(live)
@@ -271,6 +288,8 @@ class Feed:
             except Exception as exc:  # keep the feed alive
                 self.error(f"Could not read the battle start: {exc!r}")
             return
+        if not clocked and ticket == self._tracking:
+            clock_log(f"no clock for {roster.map_name}: {why}")
 
     # ------------------------------------------------------------ after a battle
 
