@@ -194,12 +194,21 @@ def cmd_talk_setup(args, cfg) -> None:
         if ready():
             print(f"{name}: ready")
             continue
-        if not args.yes and input(f"Download the {name}: {what}? [y/N] ").strip().lower() != "y":
+        if not args.yes and _ask(f"Download the {name}: {what}? [y/N] ") != "y":
             print(f"{name}: skipped")
             continue
         fetch()
         print(f"{name}: ready")
     print("Then in config.toml: voice = true, voice_engine = 'neural', talk_key = 'XBUTTON2' (or another key).")
+
+
+def _ask(prompt: str) -> str:
+    """A yes/no answer from the keyboard; no keyboard (run from a script) is a no."""
+    try:
+        return input(prompt).strip().lower()
+    except EOFError:
+        print()
+        return ""
 
 
 def _battle_loaded(cfg) -> bool:

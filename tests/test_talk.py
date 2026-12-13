@@ -109,3 +109,23 @@ def test_radio_filter_keeps_the_words_in_the_radio_band():
     assert len(out_mid) > len(mid)  # the squelch bursts at each end
     words = slice(int(rate * 0.13), -int(rate * 0.13))  # past the squelch bursts
     assert np.abs(out_low[words]).max() < 0.1 and np.abs(out_mid[words]).max() > 0.5
+
+
+def test_talk_setup_with_no_keyboard_downloads_nothing(monkeypatch, capsys):
+    import io
+    from types import SimpleNamespace
+
+    from wows_advisor import cli, neural
+
+    monkeypatch.setattr(talk, "missing", lambda: [])
+    monkeypatch.setattr("importlib.util.find_spec", lambda name: object())
+    monkeypatch.setattr(cli, "_battle_loaded", lambda cfg: False)
+    monkeypatch.setattr(talk, "model_ready", lambda: False)
+    monkeypatch.setattr(neural, "ready", lambda: False)
+    fetched = []
+    monkeypatch.setattr(talk, "download_model", lambda: fetched.append("stt"))
+    monkeypatch.setattr(neural, "download", lambda: fetched.append("voice"))
+    monkeypatch.setattr("sys.stdin", io.StringIO(""))
+    cli.cmd_talk_setup(SimpleNamespace(yes=False), None)
+    out = capsys.readouterr().out
+    assert fetched == [] and "speech model: skipped" in out and "neural voice: skipped" in out
