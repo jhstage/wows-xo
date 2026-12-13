@@ -89,17 +89,16 @@ def cmd_ui(args, cfg) -> None:
         if not args.no_window:
             _open_window(url)
         return
-    voice = None
+    voice = talk = None
     if cfg.voice or args.voice:
-        from .voice import Speaker, Voice
+        from .voice import Voice
 
-        voice = Voice(feed.newest, feed.in_battle,
-                      Speaker(cfg.voice_volume, cfg.voice_rate, cfg.voice_name, cfg.voice_device,
-                              on_result=lambda status, where, line: feed.error(f"Voice failed: {where}")
-                              if status == "error" else None),
-                      cfg.voice_phases, feed.said)
+        voice = Voice(feed.newest, feed.in_battle, _speaker(cfg, feed), cfg.voice_phases, feed.said)
         voice.start()
         feed.voice = True
+        talk = _start_talk(cfg, feed, voice)
+    elif cfg.talk_key:
+        print("Talk is off: it answers out loud, so it needs the voice on (voice = true).", flush=True)
 
     def on_battle(roster) -> None:
         print(f"Battle loaded: {feed.on_battle(roster)['map']}", flush=True)
@@ -118,8 +117,93 @@ def cmd_ui(args, cfg) -> None:
         observer.stop()
         feed.coach.stop()
         server.server_close()
+        if talk:
+            talk.stop()
         if voice:
             voice.stop()
+
+
+def _speaker(cfg, feed):
+    """The voice the config asks for: the neural one if it's set up, Windows' own otherwise."""
+    from .voice import Speaker
+
+    def failed(status, where, line):
+        if status == "error":
+            feed.error(f"Voice failed: {where}")
+
+    if cfg.voice_engine == "neural":
+        from . import neural
+
+        if not neural.ready():
+            print("Neural voice not set up (wows-advisor talk-setup); using Windows' voice.", flush=True)
+        else:
+            speaker = neural.NeuralSpeaker(cfg.voice_style, cfg.voice_volume, cfg.voice_rate, cfg.voice_device,
+                                           cfg.voice_radio, on_result=failed)
+            try:
+                speaker.start()
+                speaker.start = lambda: None  # loaded already; Voice.start calls it again
+                return speaker
+            except Exception as exc:
+                print(f"Neural voice failed to load ({exc}); using Windows' voice.", flush=True)
+    return Speaker(cfg.voice_volume, cfg.voice_rate, cfg.voice_name, cfg.voice_device, on_result=failed)
+
+
+def _start_talk(cfg, feed, voice):
+    """Push-to-talk, if a key is set and the parts are installed; otherwise say why not."""
+    if not cfg.talk_key:
+        return None
+    from . import talk
+
+    code = talk.key_code(cfg.talk_key)
+    need = talk.missing()
+    why = (f"talk_key {cfg.talk_key!r} isn't a key name I know (see talk.py)" if code is None else
+           f"missing packages: {', '.join(need)} (pip install -e .[talk])" if need else
+           "the speech model isn't downloaded (wows-advisor talk-setup)" if not talk.model_ready() else None)
+    if why:
+        print(f"Talk is off: {why}.", flush=True)
+        return None
+    try:
+        loop = talk.Talk(talk.key_reader(code), talk.Recorder(cfg.talk_mic), talk.Recognizer(), feed.newest,
+                         voice._say, on_heard=lambda heard, reply: print(f"[talk] heard: {heard!r}", flush=True))
+    except Exception as exc:
+        print(f"Talk is off: {exc}", flush=True)
+        return None
+    loop.start()
+    print(f"Talk on: hold {cfg.talk_key.upper()} and ask.", flush=True)
+    return loop
+
+
+def cmd_talk_setup(args, cfg) -> None:
+    """Install check and downloads for push-to-talk and the neural voice. Asks before each download."""
+    import importlib.util
+
+    from . import neural, talk
+
+    need = talk.missing() + (["kokoro_onnx"] if importlib.util.find_spec("kokoro_onnx") is None else [])
+    if need:
+        print(f"Missing packages: {', '.join(need)}. Install them first:\n  .venv\\Scripts\\pip install -e .[talk]")
+        raise SystemExit(1)
+    if _battle_loaded(cfg):
+        print("A battle is loaded; run talk-setup between battles (it downloads and loads models).")
+        raise SystemExit(1)
+    steps = [("speech model", f"faster-whisper {talk.STT_MODEL}, about 145 MB, from Hugging Face (Systran)",
+              talk.model_ready, talk.download_model),
+             ("neural voice", "Kokoro int8 model and voices, about 115 MB, from github.com/thewh1teagle/kokoro-onnx",
+              neural.ready, neural.download)]
+    for name, what, ready, fetch in steps:
+        if ready():
+            print(f"{name}: ready")
+            continue
+        if not args.yes and input(f"Download the {name}: {what}? [y/N] ").strip().lower() != "y":
+            print(f"{name}: skipped")
+            continue
+        fetch()
+        print(f"{name}: ready")
+    print("Then in config.toml: voice = true, voice_engine = 'neural', talk_key = 'XBUTTON2' (or another key).")
+
+
+def _battle_loaded(cfg) -> bool:
+    return (_replays_dir(cfg) / "tempArenaInfo.json").exists()
 
 
 def cmd_show(args, cfg) -> None:
@@ -604,6 +688,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--report-only", action="store_true", help="check only the report model")
     p.add_argument("--presets", action="store_true", help="only list the model presets by graphics-card memory")
     p.add_argument("--force", action="store_true", help="run even while a battle is loaded or the game runs")
+    p = sub.add_parser("talk-setup", help="check and download what push-to-talk and the neural voice need")
+    p.add_argument("--yes", action="store_true", help="download without asking")
     p = sub.add_parser("voice-test", help="speak a test line, and list the voices and output devices")
     p.add_argument("--device", help="part of an output device's name (default: voice_device from config)")
     p.add_argument("--list", action="store_true", help="only list the voices and output devices")
@@ -627,6 +713,7 @@ def main(argv: list[str] | None = None) -> None:
         "kb-check": cmd_kb_check,
         "kb-stubs": cmd_kb_stubs,
         "kb-draft": cmd_kb_draft,
+        "talk-setup": cmd_talk_setup,
         "voice-test": cmd_voice_test,
         "model-check": cmd_model_check,
     }[args.command](args, cfg)

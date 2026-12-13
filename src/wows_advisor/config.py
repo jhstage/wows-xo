@@ -38,6 +38,11 @@ class Config:
     voice_name: str = ""  # part of an installed voice's name, e.g. "Zira"; empty: Windows' default
     voice_device: str = ""  # part of an output device's name, e.g. "Headset"; empty: Windows' default, per line
     voice_phases: tuple[int, ...] = (8,)  # PvP: "about N minutes left" at each of these
+    voice_engine: str = "windows"  # "windows" (SAPI) or "neural" (neural.py: Kokoro, needs talk-setup)
+    voice_style: str = ""  # the neural voice, e.g. "bm_george" (British male); empty: neural.DEFAULT_STYLE
+    voice_radio: bool = True  # the neural voice through a ship's-radio filter
+    talk_key: str = ""  # push-to-talk key (talk.py), e.g. "XBUTTON2"; empty: talk off
+    talk_mic: str = ""  # part of a microphone's name; empty: Windows' default
 
 
 COACHING = ("short", "long", "short-then-long")
@@ -126,4 +131,9 @@ def load_config(path: Path = CONFIG_PATH) -> Config:
         voice_name=str(raw.get("voice_name") or ""),
         voice_device=str(raw.get("voice_device") or ""),
         voice_phases=tuple(int(m) for m in raw.get("voice_phases", [8])),
+        voice_engine="neural" if str(raw.get("voice_engine") or "").lower() == "neural" else "windows",
+        voice_style=str(raw.get("voice_style") or ""),
+        voice_radio=bool(raw.get("voice_radio", True)),
+        talk_key=str(raw.get("talk_key") or ""),
+        talk_mic=str(raw.get("talk_mic") or ""),
     )

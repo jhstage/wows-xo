@@ -11,6 +11,8 @@ dependencies = [
 [project.optional-dependencies]
 # Exact versions, with hashes, are in requirements.lock (see README, "Setup").
 dev = ["pytest>=8.0,<10", "ruff>=0.8,<1"]
+# Push-to-talk and the neural voice (talk.py, neural.py); the feed runs without them.
+talk = ["numpy>=1.26,<3", "sounddevice>=0.4,<1", "faster-whisper>=1.0,<2", "kokoro-onnx>=0.4,<1"]
 
 [project.scripts]
 wows-advisor = "wows_advisor.cli:main"

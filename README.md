@@ -233,6 +233,28 @@ line is logged in `data/voice.log` with the device it played on, or why it faile
 shows on the page. If it goes quiet, `wows-advisor voice-test` lists the voices and output devices
 and speaks a test line ("Said ... on default: Headset Earphone (...)"); `--device` tries another.
 
+**Talk to your XO.** Hold a key, ask, let go, and the XO answers out loud: "What about the
+Yamato?" ("Yamato: severe threat. A P overmatches your bow. Angle away and kite."), "Who has
+radar?", "Torpedoes?", "Who should I shoot?", "What's my job?", "How much time?", "Say again".
+Answers come from the battle on the page (the matchup facts and the orders), so they're instant
+and need no model. Speech recognition runs on your CPU (faster-whisper), primed with this
+battle's ship names so it hears "Kitakaze" rather than "kitty casey"; nothing leaves the PC and
+no audio is kept. The key is only checked, the way Discord's push-to-talk checks it, never taken
+from the game, so choose one the game doesn't use: a mouse side button is ideal.
+
+The same extras give the XO a better voice: a neural voice (Kokoro, on the CPU) over a ship's
+radio, squelch and all, in place of Windows' voice. To set both up, once:
+
+```powershell
+.venv\Scripts\pip install -e .[talk]
+.venv\Scripts\wows-advisor talk-setup
+```
+
+`talk-setup` asks before each download (the speech model, about 145 MB; the voice, about 115 MB)
+and puts them in `data/models`. Then set `voice_engine = 'neural'` and `talk_key = 'XBUTTON2'`
+in `config.toml` and restart the feed. Without the extras everything else works as before, and
+the feed says why talk is off.
+
 Distances marked `~` assume a typical build: permanent camo, Concealment Expert and, at tier VIII
 and up, the concealment upgrade. Hover a "seen at" value for the base number.
 
@@ -259,6 +281,7 @@ with no restart.
 | `wows-advisor kb-stubs` | create stub entries for the ships you meet most |
 | `wows-advisor kb-draft` | draft an entry for every ship that has none: API numbers plus the wiki (`--tiers 1-5`); run after `sync-ships` when a patch adds ships |
 | `wows-advisor kb-draft --game` | ships with no wiki page: consumables from the game's files, pros and cons from their numbers ranked against their class and tier |
+| `wows-advisor talk-setup` | checks and downloads what push-to-talk and the neural voice need, asking before each download |
 | `wows-advisor kb-draft --wiki-text` | fill in the drafted ships' gimmick and weaknesses (the wiki's pros and cons): a public clone ships without them |
 | `wows-advisor extract-samples` | save arena JSON from recent replays to `samples/` (git-ignored) |
 

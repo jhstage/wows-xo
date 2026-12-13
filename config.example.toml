@@ -42,3 +42,14 @@ realm = 'na'
 # voice_device = 'Headset'   # part of an output device's name; unset: Windows' default at each line
 #                            # (wows-advisor voice-test --list shows the names)
 # voice_phases = [8]         # PvP: minutes left to call out; [] for none
+
+# A better voice and push-to-talk (optional): install the extras and models once,
+#   .venv\Scripts\pip install -e .[talk]
+#   wows-advisor talk-setup
+# then hold talk_key, ask ("what about the Yamato", "who has radar", "what's my job"), let go.
+# The key is only checked, never taken from the game: pick one the game doesn't use.
+# voice_engine = 'neural'    # 'windows' (default) or 'neural' (Kokoro, on the CPU)
+# voice_style = 'bm_george'  # the neural voice: bm_george, bm_lewis (British), am_michael, af_heart ...
+# voice_radio = true         # the neural voice over a ship's radio; false for the clean voice
+# talk_key = 'XBUTTON2'      # a mouse side button (XBUTTON1/XBUTTON2), F13-F24, a letter, ...
+# talk_mic = 'Headset'       # part of a microphone's name; unset: Windows' default

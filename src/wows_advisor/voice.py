@@ -116,14 +116,15 @@ def plan(battle: dict, phases: list[int] | tuple[int, ...] = (8,)) -> list[Callo
     return sorted(out, key=lambda c: c.at_s)
 
 
-SPOKEN = {"DDs": "destroyers", "DD": "destroyer", "AA": "A A", "CV": "carrier"}
+SPOKEN = {"DDs": "destroyers", "DD": "destroyer", "AA": "A A", "CV": "carrier", "km": "kilometers",
+          "vs": "versus", "HE": "H E", "AP": "A P"}
 
 
 def spoken(text: str) -> str:
-    """Card shorthand said in full: "DDs" is "destroyers" out loud."""
+    """Card shorthand said in full: "DDs" is "destroyers" out loud, "15.7 km" is "15.7 kilometers"."""
     import re
 
-    return re.sub(r"\b(DDs|DD|AA|CV)\b", lambda m: SPOKEN[m.group(1)], text)
+    return re.sub(r"\b(DDs|DD|AA|CV|km|vs|HE|AP)\b", lambda m: SPOKEN[m.group(1)], text)
 
 
 def no_intel(battle: dict) -> bool:
