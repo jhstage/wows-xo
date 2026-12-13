@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PASD899
 name: "Frank Friday"
@@ -9,7 +10,7 @@ class: DD
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 127
@@ -27,6 +28,18 @@ concealment:
   surface_km: 7.2
   air_km: 3.2
 
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30s action, 160s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120s action, 120s cooldown (or Auxiliary and Torpedo Weaponry Coordination in the same slot)"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30s action, 120s cooldown (or Engine Boost in the same slot)"
+
+gimmick: "From its numbers: torpedoes reach 13.5 km: 4th best of 42 tier IX destroyers"
 threat:
   DD: 2
   CA: 2

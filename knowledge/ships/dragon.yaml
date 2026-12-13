@@ -1,6 +1,7 @@
 # Numbers: Wargaming API encyclopedia, top configuration, game 15.11 (2026-12-06).
 # Base values: no camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # Tactical fields left blank: no wiki page to draft them from yet.
 ship: PWSC014
 name: "Dragon"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 152

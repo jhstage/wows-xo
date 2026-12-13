@@ -26,7 +26,7 @@ is a number until the registry resolves it. Knowledge entries join on the ship c
 | `ship` | ship code, e.g. `PVSB018` | join key (required) |
 | `name` | text | display (required) |
 | `class` | `DD` `CA` `BB` `CV` `SS` | readability; the registry wins |
-| `verified.patch` / `.date` / `.source` | `"15.11"` / date / `port` `wiki` `api` `experience` | knowing when an entry is stale |
+| `verified.patch` / `.date` / `.source` | `"15.11"` / date / `port` `wiki` `api` `game` `experience` | knowing when an entry is stale |
 | `armor.citadel` | `none` `low` `normal` `high` `turtleback` `submerged` | how punishable it is broadside |
 | `armor.bow_mm` / `midship_mm` / `deck_mm` | mm | overmatch: caliber ≥ 14.3 × plating goes through |
 | `armor.bow_tank` | bool | whether it can face battleships nose-in |
@@ -51,6 +51,12 @@ only when they matter for this ship's advice or when the API value is wrong for 
   numbers from the API, armor/consumables/radar ranges from the wiki, `gimmick` from the wiki's
   first pro or combat instruction, `weaknesses` from the wiki's cons, `counters` from the numbers.
   The public copy leaves those two quoted fields out; `kb-draft --wiki-text` fetches them again.
+- **Ships with no wiki page** (new lines, event and special ships; `source: game`): consumables
+  from the game's own files (GameParams: range, charges, active time, cooldown), and `gimmick` and
+  `weaknesses` from the ship's numbers ranked against every ship of its class and tier ("spotted at
+  15 km: 2nd worst of 72 tier VIII cruisers"), written as "From its numbers: ...". Event and test
+  copies ("Iowa 2", "Odin TE") borrow their base ship's wiki page instead. `kb-draft` fills new ones
+  after drafting; `kb-draft --game` fills any left.
   `threat` is a rule-based estimate:
 
   | Enemy | vs DD | vs CA | vs BB | vs CV | vs SS |

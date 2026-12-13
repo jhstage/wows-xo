@@ -150,6 +150,27 @@ def fetch_wiki(name: str) -> dict:
     return {"missing": True, "error": "fetch failed"}
 
 
+CLONE = re.compile(r"\s+(?:2|TE|CLR)$")  # event and test copies: "Iowa 2", "Odin TE", "Conqueror CLR"
+
+
+def base_name(name: str) -> str | None:
+    """The ship a copy was made from, whose wiki page it can borrow; None for an original."""
+    base = CLONE.sub("", name)
+    return base if base != name else None
+
+
+def fetch_wiki_or_base(name: str, fetch=None) -> dict:
+    """The ship's wiki page, else its base ship's (event and test copies have none of their own).
+    A borrowed page is marked ``borrowed: <base>``, so the draft says whose words they are."""
+    fetch = fetch or fetch_wiki
+    w = fetch(name)
+    if w.get("missing") and (base := base_name(name)):
+        b = fetch(base)
+        if not b.get("missing"):
+            return {**b, "borrowed": base}
+    return w
+
+
 # ---------------------------------------------------------------- writing
 
 def _ystr(s: str) -> str:
@@ -206,7 +227,9 @@ def entry_yaml(rec: dict, today: str, patch: str | None) -> str:
     patch_note = f", game {patch}" if patch else ""
     lines = [f"# Auto-generated first draft ({today}). Numbers: Wargaming API, top configuration{patch_note};",
              "# base values without camouflage, skills or upgrades.",
-             (f"# Armor, consumables, pros/cons: {w['url']}" if has_wiki else "# No wiki page found; numbers only."),
+             (f"# Armor, consumables, pros/cons: {w['url']}" + (f" (the page of {w['borrowed']}, which this ship copies)"
+                                                                   if w.get("borrowed") else "")
+              if has_wiki else "# No wiki page found; numbers only."),
              "# threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.",
              f"ship: {rec['index']}", f"name: {_ystr(rec['name'])}", f"class: {cls}", "",
              "verified:"] + ([f'  patch: "{patch}"'] if patch else []) + [
@@ -356,7 +379,7 @@ def fill_wiki_text(text: str, w: dict) -> str:
 
 def fill_all(directory: Path = KNOWLEDGE_DIR, fetch=None, workers: int = 4, progress=print) -> tuple[int, int]:
     """Fetch the wiki's words for every marked draft. Returns (filled, pages not found)."""
-    fetch = fetch or fetch_wiki
+    fetch = fetch or fetch_wiki_or_base
     files = [f for f in sorted(directory.glob("*.yaml")) if WIKI_TEXT_MARK in f.read_text(encoding="utf-8")]
     filled, lost, lock = [], [], threading.Lock()
 
@@ -418,7 +441,7 @@ def draft(api: Api, ships: list[ShipInfo], directory: Path = KNOWLEDGE_DIR, work
 
     def one(s: ShipInfo) -> None:
         rec = {"index": s.index, "name": s.name, "cls": s.class_short,
-               "profile": api.top_profile(s.ship_id, trees.get(s.ship_id) or {}), "wiki": fetch_wiki(s.name)}
+               "profile": api.top_profile(s.ship_id, trees.get(s.ship_id) or {}), "wiki": fetch_wiki_or_base(s.name)}
         text = entry_yaml(rec, today, patch)
         with lock:
             if s.index in have:

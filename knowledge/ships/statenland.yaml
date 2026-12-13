@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PHSC998
 name: "Statenland"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 128
@@ -21,6 +22,18 @@ concealment:
   surface_km: 11.5
   air_km: 7.4
 
+consumables:
+  - name: engine_boost
+    duration_s: 60
+    notes: "Engine Boost: 4 charges, 60s action, 100s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28s action, 40s cooldown"
+  - name: smoke
+    duration_s: 20
+    notes: "Smoke Generator: 3 charges, 20s action, 160s cooldown"
+
+gimmick: "From its numbers: Smoke Generator"
 threat:
   DD: 2
   CA: 2
@@ -29,3 +42,6 @@ threat:
   SS: 1
 counters:
   - "Spotted at 11.5 km by ships (base)"
+weaknesses:
+  - "gun range 14.1 km: 2nd worst of 72 tier VIII cruisers"
+  - "128 mm guns: 3rd worst of 72 tier VIII cruisers"

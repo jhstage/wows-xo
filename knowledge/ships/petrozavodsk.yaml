@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PRSC990
 name: "Petrozavodsk"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 220
@@ -21,11 +22,29 @@ concealment:
   surface_km: 15.3
   air_km: 9.1
 
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30s action, 120s cooldown (or Hydroacoustic Search in the same slot)"
+  - name: hydro
+    range_km: 5
+    duration_s: 100
+    notes: "Hydroacoustic Search: 5 km, torpedoes at 3.5 km, 2 charges, 100s action, 120s cooldown (or Auxiliary and Torpedo Weaponry Coordination in the same slot)"
+  - name: radar
+    range_km: 12
+    duration_s: 15
+    notes: "Surveillance Radar: 12 km, 2 charges, 15s action, 120s cooldown"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28s action, 80s cooldown"
+
+gimmick: "From its numbers: Surveillance Radar 12 km"
 threat:
-  DD: 2
+  DD: 3
   CA: 2
   BB: 2
   CV: 1
-  SS: 1
+  SS: 2
 counters:
+  - "Radar 12 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 15.3 km by ships (base)"

@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PWSC017
 name: "Hel"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 152
@@ -27,6 +28,14 @@ concealment:
   surface_km: 10.5
   air_km: 6.4
 
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28s action, 80s cooldown"
+  - name: engine_boost
+    notes: "Engine Boost: 20s cooldown"
+
+gimmick: "From its numbers: spotted at 10.5 km: 4th best of 50 tier VII cruisers; torpedoes reach 12 km: 4th best of 37 tier VII cruisers"
 threat:
   DD: 2
   CA: 2

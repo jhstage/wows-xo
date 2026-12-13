@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PISC710
 name: "Varese"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 320
@@ -27,12 +28,28 @@ concealment:
   surface_km: 13.5
   air_km: 10
 
+consumables:
+  - name: heal
+    duration_s: 45
+    notes: "Repair Party: 3 charges, 45s action, 120s cooldown"
+  - name: hydro
+    range_km: 5
+    duration_s: 100
+    notes: "Hydroacoustic Search: 5 km, torpedoes at 3.5 km, 3 charges, 100s action, 120s cooldown (or Auxiliary and Torpedo Weaponry Coordination in the same slot)"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30s action, 120s cooldown (or Hydroacoustic Search in the same slot)"
+
+gimmick: "From its numbers: 320 mm guns: 7th best of 74 tier X cruisers"
 threat:
   DD: 2
   CA: 2
   BB: 2
   CV: 1
-  SS: 1
+  SS: 2
 counters:
   - "Torpedoes reach 8 km (72 kt, seen at 1.7 km)"
   - "Spotted at 13.5 km by ships (base)"
+weaknesses:
+  - "main guns reload in 25 s: 3rd worst of 74 tier X cruisers"
+  - "torpedoes reach 8 km: 5th worst of 47 tier X cruisers"

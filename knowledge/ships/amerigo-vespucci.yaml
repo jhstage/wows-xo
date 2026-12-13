@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PISB990
 name: "Amerigo Vespucci"
@@ -9,7 +10,7 @@ class: BB
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 381
@@ -21,6 +22,21 @@ concealment:
   surface_km: 17.3
   air_km: 10
 
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28s action, 80s cooldown"
+  - name: smoke
+    duration_s: 45
+    notes: "Smoke Generator: 3 charges, 45s action, 180s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100s action, 240s cooldown (or Fighters in the same slot)"
+  - name: fighter
+    duration_s: 60
+    notes: "Fighters: 3 charges, 60s action, 90s cooldown (or Spotting Aircraft in the same slot)"
+
+gimmick: "From its numbers: Smoke Generator; Fighters"
 threat:
   DD: 1
   CA: 3
@@ -29,3 +45,6 @@ threat:
   SS: 1
 counters:
   - "Spotted at 17.3 km by ships (base)"
+weaknesses:
+  - "gun range 18.9 km: 2nd worst of 62 tier X battleships"
+  - "main guns reload in 35.3 s: 4th worst of 62 tier X battleships"

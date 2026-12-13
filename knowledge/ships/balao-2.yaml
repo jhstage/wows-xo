@@ -1,15 +1,21 @@
-# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# Auto-generated first draft (2026-12-13). Numbers: Wargaming API, top configuration, game 15.11.0;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Balao (the page of Balao, which this ship copies)
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PASS910
 name: "Balao 2"
 class: SS
 
 verified:
-  patch: "15.11"
-  date: 2026-12-06
-  source: api
+  patch: "15.11.0"
+  date: 2026-12-13
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 16
+  notes: "Belt 25 mm; ends overmatched by 272 mm+ guns"
 
 torpedoes:
   range_km: 12
@@ -21,6 +27,15 @@ concealment:
   surface_km: 5.9
   air_km: 2.2
 
+consumables:
+  - name: other
+    duration_s: 60
+    notes: "Submarine Surveillance: 60.0s action, 330.0s preparation time, 120.0s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Enhanced Rudder Gears: 2 charges, 30.0s action, 120.0s cooldown"
+
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 2

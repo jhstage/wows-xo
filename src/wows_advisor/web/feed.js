@@ -322,6 +322,39 @@ function detail(b, sel) {
     ${ships.map(deep).join("")}`;
 }
 
+// Battle orders (orders.py): the plan in one glance. A job, a way to win, two ships to hunt, two
+// to react to, and one order per phase; the clock lights the phase you're in.
+const JOB_ICON = { radar: "radar", sonar: "hydro", eye: "eye", crosshair: "range", ripple: "torp", anchor: "armor",
+                   shield: "armor", swords: "range", flame: "range", plane: "eye", lifebuoy: "armor" };
+
+function orderPhase(o, now) {  // index of the phase the clock is in; -1 before the battle starts
+  if (!o || now == null) return -1;
+  let i = -1;
+  (o.phases || []).forEach((p, n) => { if (now >= p.from_s) i = n; });
+  return i;
+}
+
+function ordersPanel(b) {
+  const o = b.orders;
+  if (!o) return "";
+  const at = orderPhase(o, elapsed(b));
+  const line = (who, what, cls) => `<li class="${cls}"><b>${esc(who)}</b><span>${esc(what)}</span></li>`;
+  const phases = (o.phases || []).map((p, n) => {
+    const state = at < 0 ? (n === 0 ? "now" : "") : n < at ? "done" : n === at ? "now" : "";
+    return `<li class="${state}"><small>${esc(p.name)}<i>${esc(p.left)}</i></small><span>${esc(p.order)}</span></li>`;
+  }).join("");
+  return `<section class="panel orders">
+    <div class="job"><span class="badge">${ICON(JOB_ICON[o.icon] || "eye")}</span>
+      <p><small>Your job</small><b>${esc(o.job)}</b></p></div>
+    <p class="win"><small>Win by</small><b>${esc(o.win)}</b></p>
+    ${o.hunt.length || o.meet.length ? `<div class="pair">
+      ${o.hunt.length ? `<div class="hunt"><h3>Hunt</h3><ul>${o.hunt.map(h => line(h.ship, h.why, "")).join("")}</ul></div>` : ""}
+      ${o.meet.length ? `<div class="meet"><h3>If you meet</h3><ul>${o.meet.map(m => line(m.ship, m.do, m.threat >= 3 ? "severe" : "")).join("")}</ul></div>` : ""}
+    </div>` : ""}
+    <ol class="phases">${phases}</ol>
+  </section>`;
+}
+
 function xoPanel(b, compact = false) {
   const xo = b.xo;
   let body;
@@ -622,6 +655,7 @@ function renderBattle(b, isNewest, phase) {
     return `${threats}
     <div class="col">${map}</div>
     <div class="col">
+      ${ordersPanel(b)}
       ${xoPanel(b, true)}
       ${goalPanel(b)}
       ${read}
@@ -744,13 +778,17 @@ function connect() {
   es.onerror = () => setLink("off", "Not connected. Start the advisor with wows-advisor ui");
 }
 
-// The clock ticks every second; the board re-plots only when a wave falls behind.
-let lastNext = null;
+// The clock ticks every second; the board re-plots only when a wave falls behind or the orders
+// move to their next phase.
+let lastNext = null, lastPhase = null;
 setInterval(() => {
   const shown = battles.find(b => b.key === viewing) || battles[0];
   if (!shown || elapsed(shown) == null) return;
   document.getElementById("clockbox").innerHTML = clockBox(shown);
-  if (nextWave(shown, elapsed(shown)) !== lastNext) {
+  const now = elapsed(shown), next = nextWave(shown, now), phase = orderPhase(shown.orders, now);
+  if (next !== lastNext || phase !== lastPhase) {
+    lastNext = next;
+    lastPhase = phase;
     const ladder = document.querySelector(".ladder"), scroll = ladder ? ladder.scrollTop : 0;
     render();
     const again = document.querySelector(".ladder");

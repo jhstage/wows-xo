@@ -50,6 +50,14 @@ torpedoes, radar. The two biggest threats also get every fact, their gimmick and
 battles you can click any ship to put it first there. Until a battle loads it shows your last
 finished battle from its replay.
 
+**Battle orders.** Above the XO's briefing, one card holds the plan, built to read in three
+seconds: your job in this lineup ("Destroyer hunter"), the condition that wins it ("Their 4 DDs
+die by 10:30"), two ships to hunt with the reason ("Kitakaze: radar beats its 6.1 km"), two to
+react to wherever they show up ("Yamato: angle away and kite"), and one short order for each
+phase of the battle. The clock lights the phase you're in, and with the voice on, the XO says
+each phase's order as it begins. It comes from the same matchup facts as the threat board, with
+no local model involved, so it's there the moment the battle loads.
+
 The map panel shows the minimap (north up) with a compass grid: green cells have island cover,
 amber cells are open sea. Its notes put the matchups on the map: where your ship should fight,
 which open water favors the ships that outrange you, which islands hide torpedo launches or
@@ -250,6 +258,7 @@ with no restart.
 | `wows-advisor kb-check` | validate `knowledge/ships/*.yaml` |
 | `wows-advisor kb-stubs` | create stub entries for the ships you meet most |
 | `wows-advisor kb-draft` | draft an entry for every ship that has none: API numbers plus the wiki (`--tiers 1-5`); run after `sync-ships` when a patch adds ships |
+| `wows-advisor kb-draft --game` | ships with no wiki page: consumables from the game's files, pros and cons from their numbers ranked against their class and tier |
 | `wows-advisor kb-draft --wiki-text` | fill in the drafted ships' gimmick and weaknesses (the wiki's pros and cons): a public clone ships without them |
 | `wows-advisor extract-samples` | save arena JSON from recent replays to `samples/` (git-ignored) |
 

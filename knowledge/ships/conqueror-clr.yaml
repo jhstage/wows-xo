@@ -1,26 +1,39 @@
-# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# Auto-generated first draft (2026-12-13). Numbers: Wargaming API, top configuration, game 15.11.0;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Conqueror (the page of Conqueror, which this ship copies)
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PBSB920
 name: "Conqueror CLR"
 class: BB
 
 verified:
-  patch: "15.11"
-  date: 2026-12-06
-  source: api
+  patch: "15.11.0"
+  date: 2026-12-13
+  source: wiki
+
+armor:
+  bow_mm: 32
+  deck_mm: 32
+  notes: "Belt 406 mm; ends overmatched by 458 mm+ guns"
 
 firepower:
   main_caliber_mm: 419
   shells: [AP, HE]
+  he_pen_mm: 105
   reload_s: 30.0
   range_km: 24.3
+  notes: "Secondary range 7.3 km"
 
 concealment:
   surface_km: 15.2
   air_km: 10
 
+consumables:
+  - name: heal
+    duration_s: 20
+    notes: "Repair Party: 3 charges, 20.0s action, 80.0s cooldown, 1658 hp/s"
+
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3

@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PFSB909
 name: "Dark Corsair"
@@ -9,7 +10,7 @@ class: BB
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 380
@@ -21,6 +22,18 @@ concealment:
   surface_km: 15.9
   air_km: 10
 
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28s action, 80s cooldown"
+  - name: reload_booster
+    duration_s: 20
+    notes: "Main Battery Reload Booster: 4 charges, 20s action, 120s cooldown"
+  - name: engine_boost
+    duration_s: 180
+    notes: "Engine Boost: 3 charges, 180s action, 120s cooldown"
+
+gimmick: "From its numbers: gun range 24.5 km: 3rd best of 69 tier IX battleships; Main Battery Reload Booster"
 threat:
   DD: 1
   CA: 3
@@ -29,3 +42,5 @@ threat:
   SS: 1
 counters:
   - "Spotted at 15.9 km by ships (base)"
+weaknesses:
+  - "380 mm guns: 7th worst of 68 tier IX battleships"

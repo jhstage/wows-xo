@@ -9,7 +9,9 @@ What is said, for the battle on screen while it is live:
     (event ships it can't identify), "XO online. No intel for this mode." and nothing more;
   - once, when the briefing is ready: the XO's first target (or the top threat, with the XO off);
   - operations: 30 s and 10 s before each wave learned from earlier runs;
-  - other battles: "about N minutes left" at the minutes in ``voice_phases``.
+  - other battles: "about N minutes left" at the minutes in ``voice_phases``;
+  - the battle orders (orders.py): the job and opening order when the battle starts, then each
+    phase's order as it begins ("Mid game. Radar their destroyers out of caps.").
 
 Only what the page already shows: our roster, the XO's briefing and the waves learned from
 finished replays. Never live enemy positions.
@@ -104,7 +106,24 @@ def plan(battle: dict, phases: list[int] | tuple[int, ...] = (8,)) -> list[Callo
             if at > PREBATTLE_S:
                 out.append(Callout(f"left{minutes}",
                                    at, f"About {number(minutes)} minute{'s' if minutes != 1 else ''} left."))
+    orders = battle.get("orders")
+    if orders and not no_intel(battle):
+        for i, ph in enumerate(orders.get("phases") or []):
+            order = spoken(ph["order"])
+            text = f"Orders: {orders['job']}. {order}." if i == 0 else f"{ph['name']} game. {order}." \
+                if ph["name"] == "Mid" else f"{ph['name']}. {order}."
+            out.append(Callout(f"orders-{ph['name'].lower()}", ph["from_s"], text))
     return sorted(out, key=lambda c: c.at_s)
+
+
+SPOKEN = {"DDs": "destroyers", "DD": "destroyer", "AA": "A A", "CV": "carrier"}
+
+
+def spoken(text: str) -> str:
+    """Card shorthand said in full: "DDs" is "destroyers" out loud."""
+    import re
+
+    return re.sub(r"\b(DDs|DD|AA|CV)\b", lambda m: SPOKEN[m.group(1)], text)
 
 
 def no_intel(battle: dict) -> bool:

@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PWSD990
 name: "Södermanland"
@@ -9,7 +10,7 @@ class: DD
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 120
@@ -27,6 +28,18 @@ concealment:
   surface_km: 7.4
   air_km: 3.4
 
+consumables:
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 4 charges, 120s action, 120s cooldown"
+  - name: heal
+    duration_s: 14
+    notes: "Repair Party: 4 charges, 14s action, 80s cooldown"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30s action, 120s cooldown"
+
+gimmick: "From its numbers: nothing stands out among destroyers of its tier"
 threat:
   DD: 2
   CA: 2
@@ -36,3 +49,5 @@ threat:
 counters:
   - "Torpedoes reach 15 km (86 kt, seen at 1.8 km)"
   - "Spotted at 7.4 km by ships (base)"
+weaknesses:
+  - "gun range 10.4 km: 3rd worst of 50 tier X destroyers"

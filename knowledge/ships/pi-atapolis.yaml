@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PASA920
 name: "Piñatapolis"
@@ -9,12 +10,18 @@ class: CV
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 concealment:
   surface_km: 13.5
   air_km: 10
 
+consumables:
+  - name: fighter
+    duration_s: 600
+    notes: "Interceptors: 4 charges, 600s action, 40s cooldown"
+
+gimmick: "From its numbers: spotted at 13.5 km: 3rd best of 21 tier X carriers"
 threat:
   DD: 2
   CA: 2

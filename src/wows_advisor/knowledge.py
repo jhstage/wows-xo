@@ -19,7 +19,7 @@ from .config import KNOWLEDGE_DIR
 CLASSES = {"DD", "CA", "BB", "CV", "SS"}
 CITADEL = {"none", "low", "normal", "high", "turtleback", "submerged"}
 SHELLS = {"HE", "AP", "SAP"}
-SOURCES = {"port", "wiki", "api", "experience"}
+SOURCES = {"port", "wiki", "api", "game", "experience"}
 CONSUMABLES = {
     "radar", "hydro", "smoke", "heal", "super_heal", "dfaa", "fighter", "spotter",
     "engine_boost", "reload_booster", "sonar", "other",

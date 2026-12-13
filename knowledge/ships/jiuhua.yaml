@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PZSB710
 name: "Jiuhua"
@@ -9,7 +10,7 @@ class: BB
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 406
@@ -21,6 +22,16 @@ concealment:
   surface_km: 16.9
   air_km: 10
 
+consumables:
+  - name: heal
+    duration_s: 60
+    notes: "Repair Party: 3 charges, 60s action, 100s cooldown"
+  - name: hydro
+    range_km: 3
+    duration_s: 180
+    notes: "Hydroacoustic Search: 3 km, torpedoes at 3.0 km, 3 charges, 180s action, 120s cooldown"
+
+gimmick: "From its numbers: Hydroacoustic Search 3 km"
 threat:
   DD: 1
   CA: 3

@@ -111,3 +111,19 @@ def test_wiki_text_fills_every_marked_draft(tmp_path):
         assert (tmp_path / f"{name}.yaml").read_text(encoding="utf-8") == (tmp_path / f"{name}.want").read_text(
             encoding="utf-8")
     assert kbdraft.WIKI_TEXT_MARK in (tmp_path / "Gone.yaml").read_text(encoding="utf-8")  # kept for a later try
+
+
+def test_a_copy_borrows_its_base_ships_wiki_page_and_says_so():
+    from wows_advisor import kbdraft
+
+    pages = {"Iowa": {"url": "https://wiki.worldofwarships.com/Ship:Iowa", "pros": ["Fast"], "cons": []}}
+    fetch = lambda name: pages.get(name, {"missing": True})  # noqa: E731
+    assert kbdraft.base_name("Iowa 2") == "Iowa" and kbdraft.base_name("Odin TE") == "Odin"
+    assert kbdraft.base_name("Conqueror CLR") == "Conqueror" and kbdraft.base_name("Utah") is None
+    assert kbdraft.fetch_wiki_or_base("Iowa 2", fetch)["borrowed"] == "Iowa"
+    assert kbdraft.fetch_wiki_or_base("Iowa", fetch).get("borrowed") is None
+    assert kbdraft.fetch_wiki_or_base("Utah", fetch) == {"missing": True}
+    assert kbdraft.fetch_wiki_or_base("Montana 2", fetch) == {"missing": True}  # no base page either
+    text = kbdraft.entry_yaml({"index": "PASB919", "name": "Iowa 2", "cls": "BB", "profile": {},
+                               "wiki": kbdraft.fetch_wiki_or_base("Iowa 2", fetch)}, "2026-12-13", None)
+    assert "Ship:Iowa (the page of Iowa, which this ship copies)" in text and "source: wiki" in text

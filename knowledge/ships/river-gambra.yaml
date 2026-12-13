@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PUSC997
 name: "River Gambra"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 152
@@ -27,12 +28,31 @@ concealment:
   surface_km: 11.8
   air_km: 6.4
 
+consumables:
+  - name: hydro
+    range_km: 4
+    duration_s: 100
+    notes: "Hydroacoustic Search: 4 km, torpedoes at 3.0 km, 3 charges, 100s action, 120s cooldown (or Auxiliary and Torpedo Weaponry Coordination in the same slot)"
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30s action, 120s cooldown (or Hydroacoustic Search in the same slot)"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 2 charges, 28s action, 80s cooldown"
+  - name: smoke
+    duration_s: 10
+    notes: "Smoke Generator: 6 charges, 10s action, 70s cooldown"
+  - name: fighter
+    duration_s: 60
+    notes: "Fighters: 3 charges, 60s action, 90s cooldown"
+
+gimmick: "From its numbers: Smoke Generator"
 threat:
   DD: 2
   CA: 2
   BB: 2
   CV: 1
-  SS: 1
+  SS: 2
 counters:
   - "Torpedoes reach 7 km (64 kt, seen at 1.3 km)"
   - "Spotted at 11.8 km by ships (base)"

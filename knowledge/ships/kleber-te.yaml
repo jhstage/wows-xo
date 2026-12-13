@@ -1,19 +1,26 @@
-# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# Auto-generated first draft (2026-12-13). Numbers: Wargaming API, top configuration, game 15.11.0;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Kl%C3%A9ber (the page of Kléber, which this ship copies)
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PFSD820
 name: "Kléber TE"
 class: DD
 
 verified:
-  patch: "15.11"
-  date: 2026-12-06
-  source: api
+  patch: "15.11.0"
+  date: 2026-12-13
+  source: wiki
+
+armor:
+  citadel: none
+  bow_mm: 19
+  deck_mm: 19
+  notes: "Belt 19 mm; ends overmatched by 272 mm+ guns"
 
 firepower:
   main_caliber_mm: 139
   shells: [AP, HE]
+  he_pen_mm: 23
   reload_s: 7.0
   range_km: 8.5
 
@@ -27,6 +34,15 @@ concealment:
   surface_km: 8.3
   air_km: 5.4
 
+consumables:
+  - name: reload_booster
+    duration_s: 15
+    notes: "Main Battery Reload Booster: 4 charges, 15.0s action, 100.0s cooldown"
+  - name: engine_boost
+    duration_s: 180
+    notes: "Engine Boost: 3 charges, 180.0s action, 90.0s cooldown"
+
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 2
   CA: 2

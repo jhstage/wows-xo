@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PWSD729
 name: "Viking"
@@ -9,7 +10,7 @@ class: DD
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 152
@@ -21,6 +22,15 @@ concealment:
   surface_km: 8.3
   air_km: 3.4
 
+consumables:
+  - name: smoke
+    duration_s: 30
+    notes: "Smoke Generator: 3 charges, 30s action, 160s cooldown"
+  - name: engine_boost
+    duration_s: 120
+    notes: "Engine Boost: 3 charges, 120s action, 120s cooldown"
+
+gimmick: "From its numbers: gun range 13 km: best of 45 tier IX destroyers; 152 mm guns: best of 45 tier IX destroyers"
 threat:
   DD: 2
   CA: 1

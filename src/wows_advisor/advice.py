@@ -71,6 +71,7 @@ class MatchReport:
     sides: Sides | None = None  # caps and spawn sides, once known
     operation: dict | None = None  # operations and events: name, goal, waves learned from earlier runs
     roles: dict[str, str] = field(default_factory=dict)  # ship index -> the game's archetype (roles.py)
+    orders: dict | None = None  # the one-glance game plan (orders.py)
 
 
 def row_role(row: ShipRow, table: dict[str, str]) -> dict | None:
@@ -250,6 +251,9 @@ def build_report(roster: Roster, registry: ShipRegistry, kb: KnowledgeBase,
         report.flags.append("Enemy carrier present")
     if any(r.cls == "SS" for r in enemies):
         report.flags.append("Enemy submarine present")
+    from . import orders
+
+    report.orders = orders.build(report)
     return report
 
 
@@ -391,6 +395,7 @@ def report_to_dict(report: MatchReport, source: str = "live") -> dict:
         "map_notes": None,  # free text from a later layer (e.g. the local model); the page shows it under the map notes
         "plan": None,  # the local model's game plan: text or a list of paragraphs
         "operation": report.operation,
+        "orders": report.orders,
         "clock_t0": None,  # epoch ms when the battle loaded, once the live replay shows it
         "xo": None,  # the local model's briefing (llm.py), filled in after the battle loads
         "lessons": [],  # what hurt us in this ship in past battles (debrief.py), for the XO

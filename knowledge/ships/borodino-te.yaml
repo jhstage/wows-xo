@@ -1,26 +1,43 @@
-# Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
+# Auto-generated first draft (2026-12-13). Numbers: Wargaming API, top configuration, game 15.11.0;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# Armor, consumables, pros/cons: https://wiki.worldofwarships.com/Ship:Borodino (the page of Borodino, which this ship copies)
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PRSB818
 name: "Borodino TE"
 class: BB
 
 verified:
-  patch: "15.11"
-  date: 2026-12-06
-  source: api
+  patch: "15.11.0"
+  date: 2026-12-13
+  source: wiki
+
+armor:
+  bow_mm: 25
+  deck_mm: 50
+  notes: "Belt 220 mm; ends overmatched by 358 mm+ guns"
 
 firepower:
   main_caliber_mm: 406
   shells: [AP, HE]
+  he_pen_mm: 68
   reload_s: 20.0
   range_km: 20.3
+  notes: "Secondary range 6.6 km"
 
 concealment:
   surface_km: 15.3
   air_km: 10
 
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28.0s action, 80.0s cooldown, 321 hp/s"
+  - name: radar
+    range_km: 12
+    duration_s: 25
+    notes: "Surveillance Radar: 12km, 3 charges, 25.0s action, 120.0s cooldown"
+
+# gimmick and weaknesses: the wiki's text, fetched by `wows-advisor kb-draft --wiki-text`
 threat:
   DD: 1
   CA: 3
@@ -28,4 +45,5 @@ threat:
   CV: 1
   SS: 1
 counters:
+  - "Radar 12 km: a destroyer within that range behind cover can still be spotted"
   - "Spotted at 15.3 km by ships (base)"

@@ -417,6 +417,10 @@ def cmd_kb_draft(args, cfg) -> None:
         print(f"Filled {filled} entries" + (f"; {lost} could not be fetched (run it again later)" if lost else "")
               + ". Restart the battle feed to use them.")
         return
+    if args.game:
+        filled = _fill_from_game(cfg)
+        print(f"Filled {filled} ships that have no wiki page, from the game's files and their numbers.")
+        return
     if not cfg.wg_app_id:
         sys.exit("No Wargaming application ID. Set wg_app_id in config.toml or WOWS_APP_ID.")
     from . import kbdraft
@@ -431,8 +435,18 @@ def cmd_kb_draft(args, cfg) -> None:
         return
     print(f"Drafting {len(todo)} ship(s) without an entry: Wargaming API and the wiki, a few seconds each...")
     written = kbdraft.draft(kbdraft.Api(cfg.wg_app_id, cfg.realm), todo, KNOWLEDGE_DIR)
-    print(f"Wrote {len(written)} entries to {KNOWLEDGE_DIR.relative_to(KNOWLEDGE_DIR.parents[1])}. "
-          "Restart the battle feed to use them.")
+    filled = _fill_from_game(cfg) if cfg.replays_dir and cfg.replays_dir.is_dir() else 0
+    print(f"Wrote {len(written)} entries to {KNOWLEDGE_DIR.relative_to(KNOWLEDGE_DIR.parents[1])}"
+          + (f" ({filled} with no wiki page, filled from the game's files)" if filled else "")
+          + ". Restart the battle feed to use them.")
+
+
+def _fill_from_game(cfg) -> int:
+    """Ships with no wiki page: consumables from the game's files, pros and cons from their numbers."""
+    from .gamedata import fill_all
+    from .gamefiles import game_dir_from_replays
+
+    return fill_all(game_dir_from_replays(_replays_dir(cfg)))
 
 
 def cmd_model_check(args, cfg) -> None:
@@ -578,6 +592,8 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("kb-draft", help="draft entries for ships that have none (API numbers plus the wiki)")
     p.add_argument("--tiers", help="only these tiers, e.g. 1-5 or 11 (default: all)")
     p.add_argument("--limit", type=int, help="draft at most this many")
+    p.add_argument("--game", action="store_true",
+                   help="fill ships that have no wiki page from the game's files (consumables) and their numbers")
     p.add_argument("--wiki-text", action="store_true",
                    help="fill in the drafts' gimmick and weaknesses from the wiki (a fresh public clone has none)")
     p = sub.add_parser("model-check", help="run your models over sample battles and say whether they're good enough")

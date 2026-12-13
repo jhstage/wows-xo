@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PWSC010
 name: "Vanadis"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 152
@@ -27,6 +28,14 @@ concealment:
   surface_km: 11.7
   air_km: 8.5
 
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28s action, 80s cooldown"
+  - name: engine_boost
+    notes: "Engine Boost: 20s cooldown"
+
+gimmick: "From its numbers: torpedoes reach 15 km: 2nd best of 47 tier X cruisers"
 threat:
   DD: 2
   CA: 2
@@ -36,3 +45,5 @@ threat:
 counters:
   - "Torpedoes reach 15 km (86 kt, seen at 1.8 km)"
   - "Spotted at 11.7 km by ships (base)"
+weaknesses:
+  - "gun range 14.7 km: 7th worst of 74 tier X cruisers"

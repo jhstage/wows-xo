@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PJSC710
 name: "Yari"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 203
@@ -27,12 +28,30 @@ concealment:
   surface_km: 13
   air_km: 8
 
+consumables:
+  - name: other
+    duration_s: 30
+    notes: "Auxiliary and Torpedo Weaponry Coordination: 3 charges, 30s action, 120s cooldown (or Hydroacoustic Search in the same slot)"
+  - name: hydro
+    range_km: 5
+    duration_s: 100
+    notes: "Hydroacoustic Search: 5 km, torpedoes at 3.5 km, 3 charges, 100s action, 120s cooldown (or Auxiliary and Torpedo Weaponry Coordination in the same slot)"
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 3 charges, 28s action, 80s cooldown"
+  - name: spotter
+    duration_s: 60
+    notes: "Spotting Aircraft: 5 charges, 60s action, 60s cooldown"
+
+gimmick: "From its numbers: torpedoes reach 13.5 km: 4th best of 47 tier X cruisers"
 threat:
   DD: 2
   CA: 2
   BB: 2
   CV: 1
-  SS: 1
+  SS: 2
 counters:
   - "Torpedoes reach 13.5 km (69 kt, seen at 1.2 km)"
   - "Spotted at 13 km by ships (base)"
+weaknesses:
+  - "gun range 14.4 km: 5th worst of 74 tier X cruisers"

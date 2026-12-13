@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PBSC708
 name: "Sinann"
@@ -9,7 +10,7 @@ class: CA
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 152
@@ -27,12 +28,32 @@ concealment:
   surface_km: 11
   air_km: 7.2
 
+consumables:
+  - name: hydro
+    range_km: 5
+    duration_s: 100
+    notes: "Hydroacoustic Search: 5 km, torpedoes at 3.5 km, 2 charges, 100s action, 120s cooldown"
+  - name: smoke
+    duration_s: 15
+    notes: "Smoke Generator: 5 charges, 15s action, 70s cooldown"
+  - name: radar
+    range_km: 9
+    duration_s: 25
+    notes: "Surveillance Radar: 9 km, 3 charges, 25s action, 120s cooldown (or Fighters in the same slot)"
+  - name: fighter
+    duration_s: 60
+    notes: "Fighters: 3 charges, 60s action, 90s cooldown (or Surveillance Radar in the same slot)"
+
+gimmick: "From its numbers: spotted at 11 km: 5th best of 72 tier VIII cruisers; Smoke Generator; Surveillance Radar 9 km"
 threat:
-  DD: 2
+  DD: 3
   CA: 2
   BB: 2
   CV: 1
-  SS: 1
+  SS: 2
 counters:
+  - "Radar 9 km: a destroyer within that range behind cover can still be spotted"
   - "Torpedoes reach 8 km (61 kt, seen at 1.3 km)"
   - "Spotted at 11 km by ships (base)"
+weaknesses:
+  - "No Repair Party: damage taken stays taken"

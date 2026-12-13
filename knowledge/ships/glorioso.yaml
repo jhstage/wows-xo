@@ -1,6 +1,7 @@
 # Auto-generated first draft (2026-12-06). Numbers: Wargaming API, top configuration, game 15.11;
 # base values without camouflage, skills or upgrades.
-# No wiki page found; numbers only.
+# No wiki page. Consumables: the game's own files (GameParams); gimmick and weaknesses: this ship's
+# numbers ranked against every ship of its class and tier.
 # threat ratings are rule-based estimates from class, torpedoes, radar/hydro and guns: adjust from experience.
 ship: PSSB710
 name: "Glorioso"
@@ -9,7 +10,7 @@ class: BB
 verified:
   patch: "15.11"
   date: 2026-12-06
-  source: api
+  source: game
 
 firepower:
   main_caliber_mm: 406
@@ -21,6 +22,21 @@ concealment:
   surface_km: 15.4
   air_km: 10
 
+consumables:
+  - name: heal
+    duration_s: 28
+    notes: "Repair Party: 4 charges, 28s action, 80s cooldown"
+  - name: spotter
+    duration_s: 100
+    notes: "Spotting Aircraft: 4 charges, 100s action, 240s cooldown (or Fighters in the same slot)"
+  - name: fighter
+    duration_s: 60
+    notes: "Fighters: 3 charges, 60s action, 90s cooldown (or Spotting Aircraft in the same slot)"
+  - name: reload_booster
+    duration_s: 30
+    notes: "Main Battery Reload Booster: 2 charges, 30s action, 300s cooldown"
+
+gimmick: "From its numbers: Fighters; Main Battery Reload Booster"
 threat:
   DD: 1
   CA: 3
