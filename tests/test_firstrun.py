@@ -81,4 +81,13 @@ def test_nothing_runs_while_a_battle_is_loaded(fresh, monkeypatch):
     lines = []
     steps = firstrun.run(ask=lambda: None, log=lines.append)
     assert "Ship registry" not in states(steps)
+    assert states(steps)["The rest"] == "todo"  # so setup never calls itself complete mid-battle
     assert any("battle is loaded" in line for line in lines)
+
+
+def test_the_last_line_says_what_to_run(fresh, capsys):
+    from wows_advisor import cli
+
+    with pytest.raises(SystemExit):
+        cli.main(["setup", "--check"])
+    assert capsys.readouterr().out.rstrip().endswith("step(s) left: run wows-advisor setup to do them.")

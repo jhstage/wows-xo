@@ -157,8 +157,12 @@ def cmd_setup(args, cfg) -> None:
 
     steps = firstrun.run(check=args.check)
     left = [s for s in steps if s.state == "todo"]
-    print("\nSetup " + ("is complete. Start the feed with Battle Feed.cmd or wows-advisor ui."
-                         if not left else f"has {len(left)} step(s) left: run it again once they're sorted."))
+    if not left:
+        print("\nSetup is complete. Start the feed with Battle Feed.cmd or wows-advisor ui.")
+    elif args.check:
+        print(f"\n{len(left)} step(s) left: run wows-advisor setup to do them.")
+    else:
+        print(f"\n{len(left)} step(s) left: sort out what each one says, then run wows-advisor setup again.")
     if left:
         sys.exit(1)
 

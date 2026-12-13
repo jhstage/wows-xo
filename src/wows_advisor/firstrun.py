@@ -95,7 +95,7 @@ def run(check: bool = False, ask=_ask_app_id, log=print) -> list[Step]:
     else:
         say(Step("Replays folder", "ok", str(replays)))
     if battle_loaded(cfg):
-        log("A battle is loaded: setup waits until it ends, so nothing competes with the game.")
+        say(Step("The rest", "todo", "a battle is loaded: setup waits until it ends, so nothing competes with the game"))
         return steps
 
     # 4-6. Data from the Wargaming API, the game files and the wiki.
